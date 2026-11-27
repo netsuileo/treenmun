@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun sel</title>
+<desc id="description">want, desire. Redrawn from sel.png. Keeps the rising curved reach ending in a closed upper-right loop; shares the small loop with zum.</desc>
+<defs><g id="small-ring"><circle cx="64" cy="64" r="12"/></g><g id="word-sel"><g transform="matrix(0.9047619048 0 0 0.9047619048 6.0952380952 7.9047619048)" stroke-width="4.4210526316" data-ink-height="80"><use href="#small-ring" transform="translate(28 -32)"/><path d="M24 104 C24 64 48 32 80 32"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-sel"/></g>
+</svg>

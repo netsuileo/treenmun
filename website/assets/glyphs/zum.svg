@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun zum</title>
+<desc id="description">use. Redrawn from zum.png. Keeps the right-facing hook and its small loop at the lower left, not the earlier invented loop-and-tail glyph.</desc>
+<defs><g id="small-ring"><circle cx="64" cy="64" r="12"/></g><g id="word-zum"><g transform="matrix(0.9047619048 0 0 0.9047619048 7.9047619048 0.6666666667)" stroke-width="4.4210526316" data-ink-height="80"><use href="#small-ring" transform="translate(-32 36)"/><path d="M44 28 C76 28 104 44 104 64 S76 100 44 100"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-zum"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun maak</title>
+<desc id="description">make, create. Redrawn from maak.png. Keeps the two offset opposing chevrons without joining their tips; makes the pair rotationally symmetric with 45-degree strokes.</desc>
+<defs><g id="joining-chevron"><path d="M24 32 L64 72 L24 112"/></g><g id="word-maak"><g transform="matrix(0.7916666667 0 0 0.7916666667 13.3333333333 13.3333333333)" stroke-width="5.0526315789" data-ink-height="80"><use href="#joining-chevron"/><use href="#joining-chevron" transform="rotate(180 64 64)"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-maak"/></g>
+</svg>

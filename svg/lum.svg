@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun lum</title>
+<desc id="description">drink. Redrawn from lum.png. Keeps a compact flowing stroke above the same symmetric vessel curve used for kan and saam.</desc>
+<defs><g id="bowl"><path d="M24 48 C24 80 40 104 64 104 S104 80 104 48"/></g><g id="pour"><path d="M72 16 C48 16 48 28 64 32 C80 36 80 48 56 48"/></g><g id="word-lum"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 12.1818181818)" stroke-width="4.6315789474" data-ink-height="80"><use href="#bowl"/><use href="#pour"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-lum"/></g>
+</svg>

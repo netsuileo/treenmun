@@ -1,0 +1,264 @@
+{
+  "rang": {
+    "uses": [
+      {
+        "radical": "arch",
+        "transform": "translate(0 24)"
+      }
+    ],
+    "dots": [
+      [
+        64,
+        24
+      ]
+    ],
+    "note": "Keeps the upper arc with a detached centered dot above; the arc is shared with the setting and hearing signs."
+  },
+  "shen": {
+    "uses": [
+      {
+        "radical": "arch",
+        "transform": "translate(0 -24) rotate(180 64 64)"
+      }
+    ],
+    "dots": [
+      [
+        64,
+        104
+      ]
+    ],
+    "note": "A precise vertical reflection of rang, keeping the lower arc and the dot below."
+  },
+  "tsen": {
+    "uses": [
+      {
+        "radical": "wave",
+        "transform": "translate(0 -16)"
+      },
+      {
+        "radical": "wave",
+        "transform": "translate(0 16)"
+      }
+    ],
+    "note": "Keeps two separate flowing strokes; both reuse the identical wave at fixed vertical spacing."
+  },
+  "tok": {
+    "uses": [
+      {
+        "radical": "wave"
+      }
+    ],
+    "paths": [
+      "M24 104 L104 24"
+    ],
+    "note": "Keeps a wave crossed by an ascending stroke; straightens the crossing to exactly 45 degrees."
+  },
+  "zum": {
+    "uses": [
+      {
+        "radical": "small-ring",
+        "transform": "translate(-32 36)"
+      }
+    ],
+    "paths": [
+      "M44 28 C76 28 104 44 104 64 S76 100 44 100"
+    ],
+    "note": "Keeps the right-facing hook and its small loop at the lower left, not the earlier invented loop-and-tail glyph."
+  },
+  "len": {
+    "uses": [
+      {
+        "radical": "flow"
+      }
+    ],
+    "note": "Keeps the single S-shaped movement stroke; makes the two turns rotationally balanced."
+  },
+  "saam": {
+    "uses": [
+      {
+        "radical": "bowl"
+      }
+    ],
+    "paths": [
+      "M24 24 V48 M104 24 V48"
+    ],
+    "dots": [
+      [
+        64,
+        48
+      ]
+    ],
+    "note": "Keeps the tall receiving vessel with an internal dot; straight upper sides and a symmetric lower bowl."
+  },
+  "mun": {
+    "paths": [
+      "M40 104 H64 C88 104 104 88 104 64 C104 40 88 24 64 24 C40 24 24 40 24 64 C24 80 40 88 56 88 L72 72"
+    ],
+    "note": "Revised after the reading test: a single open coil with a short 45-degree inward finish, removing the tight inner turns."
+  },
+  "treen": {
+    "uses": [
+      {
+        "radical": "eye-upper"
+      },
+      {
+        "radical": "eye-small-lower"
+      }
+    ],
+    "paths": [
+      "M64 16 V48 M64 104 V112"
+    ],
+    "note": "Keeps the wide upper eye arc, narrower lower arc, and separate centered upper and lower ticks."
+  },
+  "kren": {
+    "uses": [
+      {
+        "radical": "support"
+      }
+    ],
+    "dots": [
+      [
+        64,
+        16
+      ]
+    ],
+    "note": "Revised after the reading test: a narrower crossbar and shorter 45-degree supports, keeping the centered conditioning dot."
+  },
+  "kan": {
+    "uses": [
+      {
+        "radical": "bowl"
+      }
+    ],
+    "paths": [
+      "M48 56 H80"
+    ],
+    "note": "Keeps the bowl-shaped mouth and a short interior horizontal stroke; reuses the same lower vessel curve as saam and lum."
+  },
+  "lum": {
+    "uses": [
+      {
+        "radical": "bowl"
+      },
+      {
+        "radical": "pour"
+      }
+    ],
+    "note": "Keeps a compact flowing stroke above the same symmetric vessel curve used for kan and saam."
+  },
+  "num": {
+    "uses": [
+      {
+        "radical": "arch",
+        "transform": "translate(0 -24) rotate(180 64 64)"
+      }
+    ],
+    "paths": [
+      "M36 68 L20 84 M92 68 L108 84 M64 80 V104"
+    ],
+    "note": "Keeps the closed lower eyelid with three downward lashes; mirrors the outer lashes and makes them 45 degrees."
+  },
+  "men": {
+    "uses": [
+      {
+        "radical": "eye-upper"
+      },
+      {
+        "radical": "eye-upper",
+        "transform": "rotate(180 64 64)"
+      }
+    ],
+    "dots": [
+      [
+        64,
+        64
+      ]
+    ],
+    "note": "Keeps the open gaps at both ends of the eye and the centered dot; the two eyelids are exact reflections."
+  },
+  "wen": {
+    "uses": [
+      {
+        "radical": "arch",
+        "transform": "rotate(90 64 64)"
+      }
+    ],
+    "dots": [
+      [
+        80,
+        64
+      ]
+    ],
+    "note": "Revised after the reading test: the enlarged dot sits inside the right-facing arc, shifted slightly left from the first revision."
+  },
+  "vak": {
+    "uses": [
+      {
+        "radical": "speech-wedge"
+      }
+    ],
+    "paths": [
+      "M88 40 L104 24 M88 64 H112 M88 88 L104 104"
+    ],
+    "note": "Keeps the left-facing open mouth and three separate rightward sound rays; makes all straight segments axial or 45 degrees."
+  },
+  "maak": {
+    "uses": [
+      {
+        "radical": "joining-chevron"
+      },
+      {
+        "radical": "joining-chevron",
+        "transform": "rotate(180 64 64)"
+      }
+    ],
+    "note": "Keeps the two offset opposing chevrons without joining their tips; makes the pair rotationally symmetric with 45-degree strokes."
+  },
+  "sel": {
+    "uses": [
+      {
+        "radical": "small-ring",
+        "transform": "translate(28 -32)"
+      }
+    ],
+    "paths": [
+      "M24 104 C24 64 48 32 80 32"
+    ],
+    "note": "Keeps the rising curved reach ending in a closed upper-right loop; shares the small loop with zum."
+  },
+  "drek": {
+    "paths": [
+      "M88 16 L56 48 H88 L40 96 H72 L56 112"
+    ],
+    "note": "Keeps the tall jagged stroke and its two sharp reversals; snaps all segments to horizontal or 45 degrees."
+  },
+  "suun": {
+    "paths": [
+      "M24 48 L64 88 L104 48"
+    ],
+    "dots": [
+      [
+        64,
+        24
+      ]
+    ],
+    "note": "Keeps the open V with a centered dot above, rather than the earlier invented hands; both arms are exactly 45 degrees."
+  },
+  "ka": {
+    "uses": [
+      {
+        "radical": "borrowing-corner"
+      }
+    ],
+    "note": "Keeps the opening top-left corner with equalized horizontal and vertical strokes."
+  },
+  "tu": {
+    "uses": [
+      {
+        "radical": "borrowing-corner",
+        "transform": "rotate(180 64 64)"
+      }
+    ],
+    "note": "Keeps the closing bottom-right corner as an exact 180-degree counterpart to ka."
+  }
+}

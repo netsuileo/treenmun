@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun -en</title>
+<desc id="description">relationship. Redrawn from suffix-en.png. Retains the single horizontal stroke above the shared lower ring; removes only the hand-drawn drift.</desc>
+<defs><g id="suffix-line"><path d="M32 24 H96"/></g><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="word-en"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/><use href="#suffix-line"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-en"/></g>
+</svg>

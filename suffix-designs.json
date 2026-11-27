@@ -1,0 +1,199 @@
+{
+  "-en": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-line"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Retains the single horizontal stroke above the shared lower ring; removes only the hand-drawn drift."
+  },
+  "-il": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-line",
+        "transform": "translate(0 20)"
+      },
+      {
+        "radical": "suffix-dot"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Retains the horizontal stroke with one centered dot above it and the separate lower ring."
+  },
+  "-at": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-line",
+        "transform": "translate(0 16)"
+      },
+      {
+        "radical": "suffix-line",
+        "transform": "translate(0 28)"
+      },
+      {
+        "radical": "suffix-dot"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Retains two closely spaced horizontal strokes and a centered dot above them; regularizes the slight sag and unequal widths."
+  },
+  "-ek": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-slash"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Retains the single rising diagonal above the lower ring, regularized to exactly 45 degrees."
+  },
+  "-om": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-wave"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Retains the continuous S-wave, with a left crest, right trough, and upturned ends; preserves curves rather than substituting a zigzag."
+  },
+  "-us": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      }
+    ],
+    "paths": [
+      "M44 44 L64 24 L84 44"
+    ],
+    "dots": [],
+    "note": "Revised after the reading test: two straight 45-degree strokes form the intention peak above the common ring."
+  },
+  "-am": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      }
+    ],
+    "paths": [
+      "M44 24 L64 44 L84 24 M64 44 V60"
+    ],
+    "dots": [],
+    "note": "New question-sign proposal: a symmetric fork above the common ring, suggesting alternative answers without borrowing a Latin question mark."
+  },
+  "-ed": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-ring",
+        "transform": "translate(0 -48)"
+      },
+      {
+        "radical": "suffix-dot",
+        "transform": "translate(0 20)"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Keeps two identical rings and the dot inside the upper ring, with upper center at (64,44); fits the common-height suffix frame."
+  },
+  "-ir": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      }
+    ],
+    "paths": [],
+    "dots": [
+      [
+        40,
+        24
+      ],
+      [
+        64,
+        24
+      ],
+      [
+        88,
+        24
+      ]
+    ],
+    "note": "Retains three separate dots in a horizontal row above the ring; gives them equal size and symmetric spacing."
+  },
+  "-ov": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-corner"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Retains the bottom-left corner opening upward and right: a rising diagonal meets a rightward horizontal base; the diagonal is exactly 45 degrees."
+  },
+  "-er": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-slash"
+      }
+    ],
+    "paths": [
+      "M48 24 H80 M48 56 H80"
+    ],
+    "dots": [],
+    "note": "Retains the Z-shaped upper mark with equal horizontal bars and an exact 45-degree diagonal, centered over the ring."
+  },
+  "-ul": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-corner",
+        "transform": "translate(0 80) scale(1 -1)"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Retains the top-left corner opening downward and right; its horizontal top and 45-degree descending diagonal mirror the geometry of -ov vertically."
+  },
+  "-um": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-cap"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Retains the rounded, open-bottom arch above the ring; regularizes it to a symmetric semicircle, distinct from the pointed arch of -us."
+  }
+}

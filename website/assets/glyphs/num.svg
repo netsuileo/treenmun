@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun num</title>
+<desc id="description">sleep, rest. Redrawn from num.png. Keeps the closed lower eyelid with three downward lashes; mirrors the outer lashes and makes them 45 degrees.</desc>
+<defs><g id="arch"><path d="M24 64 A40 40 0 0 1 104 64"/></g><g id="word-num"><g transform="matrix(1.1875000000 0 0 1.1875000000 -12.0000000000 -21.5000000000)" stroke-width="3.3684210526" data-ink-height="80"><use href="#arch" transform="translate(0 -24) rotate(180 64 64)"/><path d="M36 68 L20 84 M92 68 L108 84 M64 80 V104"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-num"/></g>
+</svg>

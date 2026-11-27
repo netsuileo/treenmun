@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun -ul</title>
+<desc id="description">reverse, undo effects. Redrawn from suffix-ul.png. Retains the top-left corner opening downward and right; its horizontal top and 45-degree descending diagonal mirror the geometry of -ov vertically.</desc>
+<defs><g id="suffix-corner"><path d="M80 24 L48 56 H88"/></g><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="word-ul"><g transform="matrix(0.8636363636 0 0 0.8636363636 7.0000000000 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/><use href="#suffix-corner" transform="translate(0 80) scale(1 -1)"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-ul"/></g>
+</svg>

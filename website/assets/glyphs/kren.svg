@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun kren</title>
+<desc id="description">condition, contribute to. Redrawn from kren.png. Revised after the reading test: a narrower crossbar and shorter 45-degree supports, keeping the centered conditioning dot.</desc>
+<defs><g id="dot"><circle cx="0" cy="0" r="4" fill="currentColor" stroke="none"/></g><g id="support"><path d="M32 64 H96 M48 64 L24 88 M80 64 L104 88"/></g><g id="word-kren"><g transform="matrix(1.0555555556 0 0 1.0555555556 -3.5555555556 9.1111111111)" stroke-width="3.7894736842" data-ink-height="80"><use href="#support"/></g><use href="#dot" transform="translate(64.0000000000 28.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-kren"/></g>
+</svg>

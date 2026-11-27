@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun -om</title>
+<desc id="description">possibility. Redrawn from suffix-om.png. Retains the continuous S-wave, with a left crest, right trough, and upturned ends; preserves curves rather than substituting a zigzag.</desc>
+<defs><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="suffix-wave"><path d="M28 40 C40 18.666667 52 18.666667 64 40 S88 61.333333 100 40"/></g><g id="word-om"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/><use href="#suffix-wave"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-om"/></g>
+</svg>

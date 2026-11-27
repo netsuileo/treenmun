@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun treen</title>
+<desc id="description">attend mindfully, awareness. Redrawn from treen.png. Keeps the wide upper eye arc, narrower lower arc, and separate centered upper and lower ticks.</desc>
+<defs><g id="eye-small-lower"><path d="M40 80 A24 16 0 0 0 88 80"/></g><g id="eye-upper"><path d="M24 56 A40 24 0 0 1 104 56"/></g><g id="word-treen"><g transform="matrix(0.7916666667 0 0 0.7916666667 13.3333333333 13.3333333333)" stroke-width="5.0526315789" data-ink-height="80"><use href="#eye-upper"/><use href="#eye-small-lower"/><path d="M64 16 V48 M64 104 V112"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-treen"/></g>
+</svg>

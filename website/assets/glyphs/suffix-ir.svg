@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun -ir</title>
+<desc id="description">inference. Redrawn from suffix-ir.png. Retains three separate dots in a horizontal row above the ring; gives them equal size and symmetric spacing.</desc>
+<defs><g id="suffix-dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="word-ir"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/></g><use href="#suffix-dot" transform="translate(43.2727272727 28.0000000000)"/><use href="#suffix-dot" transform="translate(64.0000000000 28.0000000000)"/><use href="#suffix-dot" transform="translate(84.7272727273 28.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-ir"/></g>
+</svg>
