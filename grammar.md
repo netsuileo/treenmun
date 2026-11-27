@@ -95,7 +95,25 @@ ROOT → [derivational modifier] → [aspect] → [negation]
      → [modality] → [evidence] → [question]
 ```
 
-`-en` has a separate relational function. See [combining suffixes](suffixes.md#combining-suffixes) for examples.
+`-en` has a separate relational function. The order above describes predicate endings; `-am` can also attach to another element to direct inquiry towards it. See [combining suffixes](suffixes.md#combining-suffixes) for examples.
+
+## Directional questions with -am
+
+The suffix **-am** directs inquiry towards the element it marks: **request information or clarification concerning this element**. It marks an existing phenomenon, process, or relationship rather than introducing an unknown participant. Separate basic interrogative words such as “who,” “what,” and “which” are unnecessary.
+
+Attach it to a root (`wenam`), an aspect-marked process (`wenilam`), a relational form (`wenenam`), or a name. For a borrowed concept, attach it after the closing `tu`: `ka music tuam`. Its scope is the entire enclosed expression.
+
+| Treenmun | Direction of inquiry |
+|---|---|
+| `Ka person tuam ka music tu wenil?` | Who is currently listening to music? |
+| `Ka person tu ka music tuam wenil?` | What music is the person currently listening to? |
+| `Ka person tu ka music tu wenilam?` | Is the person currently listening to music? |
+| `Ka food tuam sel?` | What food is wanted? |
+| `Ka band tu ka name tuam zumen?` | What name is used in relation to the band? |
+
+Only the direction of inquiry changes; the underlying expression keeps its structure. Participants may be omitted when understood, but omission does not itself ask a question or identify a participant. For example, `Ka music tuam wenil?` can mean “What music are you listening to?” when context supplies the listener.
+
+`-en` constructs a relationship; `-am` directs inquiry within it or towards it as a whole. Questions about location, time, conditions, method, or quantity likewise mark the relevant element. Multiple markers, nested relational scope, and the exact readings of questions about whole relationships are not specified here.
 
 ## Relationships instead of possession
 

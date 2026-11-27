@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Vocabulary](vocabulary.md) · [Grammar](grammar.md) · [Full specification](treenmun.md)
 
-Treenmun has thirteen grammatical suffixes. Each has the form **VC** (vowel + consonant) and follows a root or compound. All endings are optional. In the script, every suffix includes a common lower ring with a distinguishing mark above it.
+Treenmun has thirteen grammatical suffixes. Each has the form **VC** (vowel + consonant). Most follow a root or compound; `-am` can also mark names and entire borrowed expressions. All endings are optional. In the script, every suffix includes a common lower ring with a distinguishing mark above it.
 
 ## Suffixes
 
@@ -14,7 +14,7 @@ Treenmun has thirteen grammatical suffixes. Each has the form **VC** (vowel + co
 | ![-us](svg/suffix-us.svg) | `-us` | intention: intend to | `lenus` — intend to go |
 | ![-il](svg/suffix-il.svg) | `-il` | ongoing aspect | `kanil` — currently eating |
 | ![-at](svg/suffix-at.svg) | `-at` | completed aspect | `lumat` — finished drinking |
-| ![-am](svg/suffix-am.svg) | `-am` | question | `numam` — sleep? |
+| ![-am](svg/suffix-am.svg) | `-am` | direct inquiry towards the marked element | `numam` — sleep?; `ka music tuam` — what music? |
 | ![-ed](svg/suffix-ed.svg) | `-ed` | direct observation | `ranged` — arising, directly observed |
 | ![-ir](svg/suffix-ir.svg) | `-ir` | inference | `rangir` — arising, inferred |
 | ![-ov](svg/suffix-ov.svg) | `-ov` | counteract or prevent | `rangov` — prevent arising |
@@ -36,6 +36,12 @@ Use **A B Root-en**: `Anna ka guitar tu zumen.` considers Anna and the guitar to
 
 `-en` is temporally neutral and does not form a noun, adjective, or adverb. In `Ka music tu wenen suunil.`, ongoing aspect applies to the relief of suffering, not to the listening relationship.
 
+## The directional interrogative suffix -am
+
+`-am` requests information or clarification about the element it marks, without introducing an unknown participant. It can attach to a root, a name, a relational form (`wenenam`), or an ongoing process (`wenilam`). For a borrowed expression, attach it after the closing marker: `ka music tuam` asks about the entire enclosed concept.
+
+Its position distinguishes confirmation from clarification: `Ka music tu wenam?` asks whether listening occurs; `Ka music tuam wen?` asks what music is involved. Omitted participants are supplied by context, not by `-am`. Separate basic words for “who,” “what,” or “which” are unnecessary. See [directional questions](grammar.md#directional-questions-with--am) for examples.
+
 ## Combining suffixes
 
 The default suffix order is:
@@ -45,7 +51,7 @@ ROOT → [derivational modifier] → [aspect] → [negation]
      → [modality] → [evidence] → [question]
 ```
 
-`-en` has a separate relational function.
+`-en` has a separate relational function. The order above describes predicate endings; `-am` can instead follow the particular participant, concept, or relationship being questioned.
 
 | Form | Meaning |
 |---|---|
