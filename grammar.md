@@ -11,7 +11,7 @@ The normal order is **Subject – Object – Process (SOV)**. The process comes 
 | Treenmun | English |
 |---|---|
 | `Anna ka bread tu kan.` | Anna eats bread. |
-| `Ka music tu wen.` | Listening to music. |
+| `Ka music tu wensaam.` | Hearing music. |
 | `Ka home tu len.` | Going home. |
 | `Ka fear tu rang.` | Fear arises. |
 | `Ka fear tu tsen.` | Fear changes. |
@@ -67,7 +67,7 @@ Native words can combine roots followed by VC suffixes:
 ROOT + ROOT + … + SUFFIX + SUFFIX + …
 ```
 
-Compounds are **head-final**: earlier roots specify the final root. `treen + mun → treenmun` means mindful thinking. Roots have flexible grammatical functions.
+Compounds are **head-final**: earlier roots specify the final root. `treen + mun → treenmun` means mindful thinking. Roots have flexible grammatical functions. `men` (sight, visual modality) and `wen` (sound, auditory modality) combine with `saam` (experience, perceive, feel) to form `mensaam` (perceive visually, see) and `wensaam` (perceive auditorily, hear). The modality roots alone do not mean see or hear, and hearing does not imply intentional listening.
 
 Every root is one syllable, begins with a consonant, and ends in exactly one consonant. Initial clusters and long vowels are permitted. Stress falls on the first syllable of a native word, including compounds. Borrowing markers `ka` and `tu` are independent CV exceptions.
 
@@ -105,23 +105,23 @@ ROOT → [derivational modifier] → [aspect] → [negation]
 
 The suffix **-am** directs inquiry towards the element it marks: **request information or clarification concerning this element**. It marks an existing phenomenon, process, or relationship rather than introducing an unknown participant. Separate basic interrogative words such as “who,” “what,” and “which” are unnecessary.
 
-Attach it to a root (`wenam`), an aspect-marked process (`wenilam`), a relational form (`wenenam`), or a name. For a borrowed concept, attach it after the closing `tu`: `ka music tuam`. Its scope is the entire enclosed expression.
+Attach it to a root or compound (`wensaamam`), an aspect-marked process (`wensaamilam`), a relational form (`wensaamenam`), or a name. For a borrowed concept, attach it after the closing `tu`: `ka music tuam`. Its scope is the entire enclosed expression.
 
 | Treenmun | Direction of inquiry |
 |---|---|
-| `Ka person tuam ka music tu wenil?` | Who is currently listening to music? |
-| `Ka person tu ka music tuam wenil?` | What music is the person currently listening to? |
-| `Ka person tu ka music tu wenilam?` | Is the person currently listening to music? |
+| `Ka person tuam ka music tu wensaamil?` | Who is currently hearing music? |
+| `Ka person tu ka music tuam wensaamil?` | What music is the person currently hearing? |
+| `Ka person tu ka music tu wensaamilam?` | Is the person currently hearing music? |
 | `Ka food tuam sel?` | What food is wanted? |
 | `Ka band tu ka name tuam zumen?` | What name is used in relation to the band? |
 
-Only the direction of inquiry changes; the underlying expression keeps its structure. Participants may be omitted when understood, but omission does not itself ask a question or identify a participant. For example, `Ka music tuam wenil?` can mean “What music are you listening to?” when context supplies the listener.
+Only the direction of inquiry changes; the underlying expression keeps its structure. Participants may be omitted when understood, but omission does not itself ask a question or identify a participant. For example, `Ka music tuam wensaamil?` can mean “What music are you hearing?” when context supplies the hearer.
 
 `-en` constructs a relationship; `-am` directs inquiry within it or towards it as a whole. Questions about location, time, conditions, method, or quantity likewise mark the relevant element. Multiple markers, nested relational scope, and the exact readings of questions about whole relationships are not specified here.
 
 ## Relationships instead of possession
 
-Treenmun has no grammatical possessive. The suffix **-en** constructs a relationship whose nature is defined by its root: **consider these phenomena together through this relationship**.
+Treenmun has no grammatical possessive. The suffix **-en** constructs a relationship whose nature is defined by its root or compound: **consider these phenomena together through this relationship**.
 
 ```text
 [Participant A] + [Participant B] + [Root-en]
@@ -133,8 +133,8 @@ For example, `Anna ka guitar tu zumen.` connects Anna and the guitar through use
 | Form | Meaning |
 |---|---|
 | `zumen` | relationship through use |
-| `wenen` | relationship through listening |
-| `menen` | relationship through seeing |
+| `wensaamen` | relationship through hearing |
+| `mensaamen` | relationship through seeing |
 | `saamen` | relationship through experience |
 | `munen` | relationship through thinking |
 | `treenen` | relationship through mindful attention |
@@ -152,11 +152,11 @@ A relationship can itself be treated as a phenomenon that arises, changes, cease
 | `Anna ka guitar tu zumil.` | Anna is currently using a guitar. |
 | `Anna ka guitar tu zumat.` | Anna has finished using a guitar. |
 | `Anna ka guitar tu zumen.` | Anna and the guitar are considered together through use. |
-| `Ka music tu wenen suun.` | Listening to music relieves suffering. |
+| `Ka music tu wensaamen suun.` | Hearing music relieves suffering. |
 | `Ka fear tu treenen suunom.` | Mindfully attending to fear may relieve suffering. |
 | `Anna ka guitar tu zumen suunil.` | Anna’s use of the guitar is currently relieving suffering. |
 
-**-en is temporally neutral:** it neither asserts nor denies current activity, duration, permanence, or habituality. In `wenen suunil`, `-il` modifies relief of suffering, not the listening relationship.
+**-en is temporally neutral:** it neither asserts nor denies current activity, duration, permanence, or habituality. In `wensaamen suunil`, `-il` modifies relief of suffering, not the hearing relationship.
 
 The construction may translate into an English phrase, relative clause, or statement, but `-en` is not a noun-, adjective-, or adverb-forming suffix or an identity copula. It always constructs a relationship, rather than selecting one participant.
 

@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Suffixes](suffixes.md) · [Grammar](grammar.md) · [Full specification](treenmun.md)
 
-Treenmun has twenty native roots. Roots describe processes and can have flexible grammatical functions: `mun`, for example, can mean thought or thinking.
+Treenmun has twenty native roots. Roots describe processes or modalities and can have flexible grammatical functions: `mun`, for example, can mean thought or thinking.
 
 ## Roots
 
@@ -14,15 +14,15 @@ Treenmun has twenty native roots. Roots describe processes and can have flexible
 | ![tok](svg/tok.svg) | `tok` | do, act; affirmative response: yes, indeed | invented from scratch |
 | ![zum](svg/zum.svg) | `zum` | use | invented from scratch |
 | ![len](svg/len.svg) | `len` | go, move | invented from scratch |
-| ![saam](svg/saam.svg) | `saam` | experience, feel | invented from scratch |
+| ![saam](svg/saam.svg) | `saam` | experience, perceive, feel | invented from scratch |
 | ![mun](svg/mun.svg) | `mun` | think, thought | invented from scratch |
 | ![treen](svg/treen.svg) | `treen` | attend mindfully, awareness | invented from scratch |
 | ![kren](svg/kren.svg) | `kren` | condition, contribute to | invented from scratch |
 | ![kan](svg/kan.svg) | `kan` | eat | invented from scratch |
 | ![lum](svg/lum.svg) | `lum` | drink | invented from scratch |
 | ![num](svg/num.svg) | `num` | sleep, rest | invented from scratch |
-| ![men](svg/men.svg) | `men` | see, look | invented from scratch |
-| ![wen](svg/wen.svg) | `wen` | hear, listen | invented from scratch |
+| ![men](svg/men.svg) | `men` | sight, visual modality | invented from scratch |
+| ![wen](svg/wen.svg) | `wen` | sound, auditory modality | invented from scratch |
 | ![vak](svg/vak.svg) | `vak` | speak | invented from scratch |
 | ![maak](svg/maak.svg) | `maak` | make, create | invented from scratch |
 | ![sel](svg/sel.svg) | `sel` | want, desire | invented from scratch |
@@ -32,6 +32,8 @@ Treenmun has twenty native roots. Roots describe processes and can have flexible
 As a standalone response, **`Tok!`** affirms the preceding question or statement: “Yes!” or “Indeed!” Its process meaning remains “do, act.”
 
 `kren` describes a contributing condition, not necessarily a sole or sufficient cause.
+
+`men` and `wen` name sensory modalities, not acts of seeing or hearing. Combine them with `saam` (experience, perceive, feel) to form `mensaam` (perceive visually, see) and `wensaam` (perceive auditorily, hear). Hearing does not imply intentional listening. The existing root glyphs are unchanged.
 
 **`shen` and `suun` are distinct roots:** ceasing is not the same as relieving suffering.
 
@@ -55,6 +57,8 @@ Compounds are head-final: earlier roots specify the final root. Their signs are 
 | ![treenmun](svg/treenmun.svg) | `treenmun` | mindful thinking; the language’s name | invented from scratch; `treen` + `mun` |
 | ![munrang](svg/munrang.svg) | `munrang` | thought-arising | invented from scratch; `mun` + `rang` |
 | ![tokkren](svg/tokkren.svg) | `tokkren` | action-conditioning | invented from scratch; `tok` + `kren` |
+| ![mensaam](svg/mensaam.svg) | `mensaam` | perceive visually, see | invented from scratch; `men` + `saam` |
+| ![wensaam](svg/wensaam.svg) | `wensaam` | perceive auditorily, hear | invented from scratch; `wen` + `saam` |
 
 ## Etymology and heritage
 

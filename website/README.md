@@ -21,7 +21,7 @@ The website title is **Treenmun, version 26.11.2026**. Native glyph examples use
 - `reading.html`: the full reading sample, with navigation back to the guide.
 - `styles.css`: responsive main-page styles and print layout.
 - `site.js`: optional vocabulary search/filter behavior; no network requests.
-- `assets/glyphs/`: 38 local standalone SVGs, including compound examples.
+- `assets/glyphs/`: 40 local standalone SVGs, including compound examples. `mensaam.svg` and `wensaam.svg` combine unchanged local root definitions with namespaced IDs.
 - `content/grammar.html`: editable grammar-reference fragment used by the optional builder.
 - `build.py`: optional refresh script.
 
@@ -33,7 +33,9 @@ Upload the whole folder to any static web host, keeping the relative paths intac
 
 ## Optional refresh
 
-To rebuild from the current artwork and reading sample in the sibling `../treenmun-svg/` directory:
+The optional builder currently points to `../treenmun-svg/`, which is absent from this checkout. Regeneration is blocked until that source directory (including `build-reading-sample.py`, `manifest.json`, and `reading-sample.html`) is available. The static pages and local SVGs have been updated directly for the modality semantics: `men` = sight, visual modality; `wen` = sound, auditory modality; `saam` = experience, perceive, feel. Verbs use `mensaam` (see) and `wensaam` (hear, not inherently intentional listening), with endings following the complete compound. The modality root cards still show single root signs. PNG previews have not been refreshed.
+
+When the source directory is restored, ensure its vocabulary and reading examples use these semantics before rebuilding:
 
 ```sh
 python3 build.py

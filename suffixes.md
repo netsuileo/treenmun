@@ -32,17 +32,19 @@ Treenmun has thirteen grammatical suffixes. Each has the form **VC** (vowel + co
 
 ## The relational suffix -en
 
-Use **A B Root-en**: `Anna ka guitar tu zumen.` considers Anna and the guitar together through use. Participants may be implicit. The relationship is a phenomenon in its own right: **[A B Root-en] Process** applies a process to the whole relationship. For example, `Ka music tu wenen suun.` means “Listening to music relieves suffering.”
+`-en` can follow a root or compound: `mensaamen` constructs a relationship through seeing, and `wensaamen` one through hearing, without implying intentional listening. Here `men` and `wen` specify modalities, while `saam` supplies the perception process.
+
+Use **A B Root-en**: `Anna ka guitar tu zumen.` considers Anna and the guitar together through use. Participants may be implicit. The relationship is a phenomenon in its own right: **[A B Root-en] Process** applies a process to the whole relationship. For example, `Ka music tu wensaamen suun.` means “Hearing music relieves suffering.”
 
 Participants need not be literal actor/object arguments of the root: `ka coffee tu ka anxiety tu lumen` connects coffee and anxiety through drinking, with the drinker and other connections supplied by context. The root organizes the relationship without asserting an inherent or direct connection between its participants.
 
-`-en` is temporally neutral and does not form a noun, adjective, or adverb. In `Ka music tu wenen suunil.`, ongoing aspect applies to the relief of suffering, not to the listening relationship.
+`-en` is temporally neutral and does not form a noun, adjective, or adverb. In `Ka music tu wensaamen suunil.`, ongoing aspect applies to the relief of suffering, not to the hearing relationship.
 
 ## The directional interrogative suffix -am
 
-`-am` requests information or clarification about the element it marks, without introducing an unknown participant. It can attach to a root, a name, a relational form (`wenenam`), or an ongoing process (`wenilam`). For a borrowed expression, attach it after the closing marker: `ka music tuam` asks about the entire enclosed concept.
+`-am` requests information or clarification about the element it marks, without introducing an unknown participant. It can attach to a root or compound, a name, a relational form (`wensaamenam`), or an ongoing process (`wensaamilam`). For a borrowed expression, attach it after the closing marker: `ka music tuam` asks about the entire enclosed concept.
 
-Its position distinguishes confirmation from clarification: `Ka music tu wenam?` asks whether listening occurs; `Ka music tuam wen?` asks what music is involved. Omitted participants are supplied by context, not by `-am`. Separate basic words for “who,” “what,” or “which” are unnecessary. See [directional questions](grammar.md#directional-questions-with--am) for examples.
+Its position distinguishes confirmation from clarification: `Ka music tu wensaamam?` asks whether hearing occurs; `Ka music tuam wensaam?` asks what music is involved. Omitted participants are supplied by context, not by `-am`. Separate basic words for “who,” “what,” or “which” are unnecessary. See [directional questions](grammar.md#directional-questions-with--am) for examples.
 
 ## Combining suffixes
 
