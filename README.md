@@ -22,9 +22,12 @@ Ka fear tu shen.    Fear ceases.
 
 ## Explore
 
-- [Language specification](treenmun.md) — vocabulary, grammar, pronunciation, and examples.
+- [Vocabulary](vocabulary.md) — illustrated roots, borrowing markers, and compounds.
+- [Suffixes](suffixes.md) — all thirteen endings, their signs, meanings, and examples.
+- [Grammar](grammar.md) — clause structure, borrowing, relationships, and examples.
+- [Language specification](treenmun.md) — complete working specification and design discussion.
 - [Symbol SVGs](svg/) — root signs, grammatical signs, and compounds.
 - [Radicals](radicals/README.md) — illustrated graphical building blocks of the script.
 - [Website](website/index.html) — a local language guide and reading sample.
 
-Treenmun is a work in progress. The current specification covers Lessons 1–2; some pronunciations and grammatical details remain provisional.
+The reference pages collect Treenmun’s vocabulary, suffixes, and grammar in one place.
