@@ -99,26 +99,44 @@ ROOT → [derivational modifier] → [aspect] → [negation]
 
 ## Relationships instead of possession
 
-Treenmun has no grammatical possessive. Attach **-en** to a process, then place the described concept after it:
+Treenmun has no grammatical possessive. The suffix **-en** constructs a relationship whose nature is defined by its root: **consider these phenomena together through this relationship**.
 
 ```text
-[optional participant] + [process-en] + [concept]
+[Participant A] + [Participant B] + [Root-en]
+[Participants + Root-en] + [Process]
 ```
+
+For example, `Anna ka guitar tu zumen.` connects Anna and the guitar through use. It does not assert ownership, identity, inherent qualities, or that use is occurring now. Participants may be omitted when understood or intentionally unspecified; `-en` does not determine their identity or number.
+
+| Form | Meaning |
+|---|---|
+| `zumen` | relationship through use |
+| `wenen` | relationship through listening |
+| `menen` | relationship through seeing |
+| `saamen` | relationship through experience |
+| `munen` | relationship through thinking |
+| `treenen` | relationship through mindful attention |
+| `maaken` | relationship through creation |
+| `selen` | relationship through desire |
+| `krenen` | relationship through conditioning |
+
+A relationship can itself be treated as a phenomenon that arises, changes, ceases, or participates in another process. The process following the construction applies to the relationship as a whole.
 
 | Treenmun | English |
 |---|---|
-| `Zumen ka computer tu.` | Computer being used. |
-| `Anna zumen ka guitar tu.` | Guitar Anna uses. |
-| `Munen ka problem tu.` | Problem being thought about. |
-| `Saamen ka feeling tu.` | Feeling being experienced. |
-| `Treenen ka breath tu.` | Breath being mindfully attended to. |
-| `Rangen ka thought tu.` | Thought that arises. |
+| `Anna ka guitar tu zum.` | Anna uses a guitar. |
+| `Anna ka guitar tu zumil.` | Anna is currently using a guitar. |
+| `Anna ka guitar tu zumat.` | Anna has finished using a guitar. |
+| `Anna ka guitar tu zumen.` | Anna and the guitar are considered together through use. |
+| `Ka music tu wenen suun.` | Listening to music relieves suffering. |
+| `Ka fear tu treenen suunom.` | Mindfully attending to fear may relieve suffering. |
+| `Anna ka guitar tu zumen suunil.` | Anna’s use of the guitar is currently relieving suffering. |
 
-Compare `Ka guitar tu zum` (using a guitar, a clause) with `Zumen ka guitar tu` (guitar being used, a description).
+**-en is temporally neutral:** it neither asserts nor denies current activity, duration, permanence, or habituality. In `wenen suunil`, `-il` modifies relief of suffering, not the listening relationship.
 
-A description can appear in a larger clause: `Saamen ka fear tu tsenom.` — The fear being experienced may change.
+The construction may translate into an English phrase, relative clause, or statement, but `-en` is not a noun-, adjective-, or adverb-forming suffix or an identity copula. It always constructs a relationship, rather than selecting one participant.
 
-Use context or explicit descriptions to identify which participant `-en` describes—agent, patient, place, or another role. The absence of grammatical possession is not a prohibition on expressing custody, permission, consent, or responsibility.
+Relationships can participate in further relationships. Formal grouping of nested constructions, explicit participant selection, more than two explicit participants, and attachment of other suffixes to the same relational root are not specified here.
 
 ## Negation and related operations
 

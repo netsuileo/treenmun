@@ -57,7 +57,7 @@ A general root template is `C(C…)V(ː)C`. Most current roots use no more than 
 | CVːC | saam | experience |
 | CCVC | kren | condition |
 | CCVːC | treen | attend mindfully |
-| VC | -en | relational modifier |
+| VC | -en | relational constructor |
 | CV | ka, tu | borrowing delimiters |
 
 `sh`, `ts` and `ng` each represent a single consonant sound, not a cluster. `aa`, `ee`, `ii`, `oo`, `uu` represent long vowels rather than two syllables.
@@ -189,7 +189,7 @@ Four additional endings—`-ov`, `-er`, `-ul` and `-um`—are confirmed forms an
 
 | Current working form | Previous form | Function |
 |---|---|---|
-| -en | -en | relationship / relative description |
+| -en | -en | construct a relationship defined by the root |
 | -ek | -ne | negation: not |
 | -om | -mo | possibility: may, can |
 | -us | -su | intention: intend to |
@@ -214,7 +214,7 @@ Four additional endings—`-ov`, `-er`, `-ul` and `-um`—are confirmed forms an
 | ranged | arising, directly observed |
 | rangir | arising, inferred |
 | rangilomir | inferred to be possibly arising now |
-| zumen | which is used |
+| zumen | relationship through use |
 
 Aspect is not the same as tense: `-il` marks an unfolding process and `-at` a completed one. Evidence markers describe the basis for a statement, not its guaranteed truth. All endings are optional; a learner can use a bare root wherever additional detail is unnecessary.
 
@@ -231,26 +231,44 @@ ROOT → [derivational modifier] → [aspect] → [negation]
 
 ## 8. Relationships instead of possession
 
-Treenmun has no grammatical possessive. Instead, a relationship is expressed explicitly using **-en** after a process, followed by the concept it describes.
+Treenmun has no grammatical possessive. The suffix **-en** constructs a relationship whose nature is defined by its root: **consider these phenomena together through this relationship**.
 
 ```text
-[optional participant] + [process-en] + [concept]
+[Participant A] + [Participant B] + [Root-en]
+[Participants + Root-en] + [Process]
 ```
+
+For example, `Anna ka guitar tu zumen.` connects Anna and the guitar through use. It does not assert ownership, identity, inherent qualities, or that use is occurring now. Participants may be omitted when understood or intentionally unspecified; `-en` does not determine their identity or number.
+
+| Form | Meaning |
+|---|---|
+| `zumen` | relationship through use |
+| `wenen` | relationship through listening |
+| `menen` | relationship through seeing |
+| `saamen` | relationship through experience |
+| `munen` | relationship through thinking |
+| `treenen` | relationship through mindful attention |
+| `maaken` | relationship through creation |
+| `selen` | relationship through desire |
+| `krenen` | relationship through conditioning |
+
+A relationship can itself be treated as a phenomenon that arises, changes, ceases, or participates in another process. The process following the construction applies to the relationship as a whole.
 
 | Treenmun | English |
 |---|---|
-| Zumen ka computer tu. | Computer being used. |
-| Anna zumen ka guitar tu. | Guitar Anna uses. |
-| Munen ka problem tu. | Problem being thought about. |
-| Saamen ka feeling tu. | Feeling being experienced. |
-| Treenen ka breath tu. | Breath being mindfully attended to. |
-| Rangen ka thought tu. | Thought that arises. |
+| `Anna ka guitar tu zum.` | Anna uses a guitar. |
+| `Anna ka guitar tu zumil.` | Anna is currently using a guitar. |
+| `Anna ka guitar tu zumat.` | Anna has finished using a guitar. |
+| `Anna ka guitar tu zumen.` | Anna and the guitar are considered together through use. |
+| `Ka music tu wenen suun.` | Listening to music relieves suffering. |
+| `Ka fear tu treenen suunom.` | Mindfully attending to fear may relieve suffering. |
+| `Anna ka guitar tu zumen suunil.` | Anna’s use of the guitar is currently relieving suffering. |
 
-Compare `Ka guitar tu zum` (using a guitar, a clause) with `Zumen ka guitar tu` (guitar being used, a description).
+**-en is temporally neutral:** it neither asserts nor denies current activity, duration, permanence, or habituality. In `wenen suunil`, `-il` modifies relief of suffering, not the listening relationship.
 
-The relationship can be used in a larger clause: `Saamen ka fear tu tsenom` — the fear being experienced may change.
+The construction may translate into an English phrase, relative clause, or statement, but `-en` is not a noun-, adjective-, or adverb-forming suffix or an identity copula. It always constructs a relationship, rather than selecting one participant.
 
-The exact rule for resolving which participant is described by `-en` (agent, patient, place, etc.) is open. For now, context or explicit descriptions disambiguate. Possession as a grammatical category is absent, but custody, permission, consent and responsibility should be expressible.
+Relationships can participate in further relationships. Formal grouping of nested constructions, explicit participant selection, more than two explicit participants, and attachment of other suffixes to the same relational root are not specified here.
 
 ## 9. Negation and related operations
 
@@ -404,7 +422,7 @@ Learn the ten roots of Lesson 1 and the five basic grammatical constructions (th
 
 **Established:** monosyllabic roots with optional initial clusters and one final consonant; long vowels; initial stress; VC suffix structure; `ka … tu`; SOV default; absence of personal pronouns, possessive grammar, titles and unrestricted equative copula; the twenty root meanings and the change `shent → shen`; the nine lesson suffix functions; and the forms and functions of `-ov`, `-er`, `-ul` and `-um`.
 
-**Still provisional:** the eight lesson VC suffix pronunciations other than `-en`; detailed phoneme inventory, onset restrictions and compound linking rules; generalized scope and ordering of stacked suffixes; precise relative-clause interpretation; argument and location markers; quantification and time reference; explicit ethical vocabulary for karma and consequences; exact digital glyph outlines and the dedicated phonetic script.
+**Still provisional:** the eight lesson VC suffix pronunciations other than `-en`; detailed phoneme inventory, onset restrictions and compound linking rules; generalized scope and ordering of stacked suffixes; grouping of nested relationships, participant selection and interaction of -en with other suffixes; argument and location markers; quantification and time reference; explicit ethical vocabulary for karma and consequences; exact digital glyph outlines and the dedicated phonetic script.
 
 ---
 
