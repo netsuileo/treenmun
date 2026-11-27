@@ -6,28 +6,28 @@ Treenmun has twenty native roots. Roots describe processes and can have flexible
 
 ## Roots
 
-| Sign | Root | Core meaning |
-|---|---|---|
-| ![rang](svg/rang.svg) | `rang` | arise, emerge |
-| ![shen](svg/shen.svg) | `shen` | cease, end |
-| ![tsen](svg/tsen.svg) | `tsen` | change, transform |
-| ![tok](svg/tok.svg) | `tok` | do, act |
-| ![zum](svg/zum.svg) | `zum` | use |
-| ![len](svg/len.svg) | `len` | go, move |
-| ![saam](svg/saam.svg) | `saam` | experience, feel |
-| ![mun](svg/mun.svg) | `mun` | think, thought |
-| ![treen](svg/treen.svg) | `treen` | attend mindfully, awareness |
-| ![kren](svg/kren.svg) | `kren` | condition, contribute to |
-| ![kan](svg/kan.svg) | `kan` | eat |
-| ![lum](svg/lum.svg) | `lum` | drink |
-| ![num](svg/num.svg) | `num` | sleep, rest |
-| ![men](svg/men.svg) | `men` | see, look |
-| ![wen](svg/wen.svg) | `wen` | hear, listen |
-| ![vak](svg/vak.svg) | `vak` | speak |
-| ![maak](svg/maak.svg) | `maak` | make, create |
-| ![sel](svg/sel.svg) | `sel` | want, desire |
-| ![drek](svg/drek.svg) | `drek` | harm, cause harm |
-| ![suun](svg/suun.svg) | `suun` | relieve suffering, alleviate pain or distress |
+| Sign | Root | Core meaning | Etymology |
+|---|---|---|---|
+| ![rang](svg/rang.svg) | `rang` | arise, emerge | invented from scratch |
+| ![shen](svg/shen.svg) | `shen` | cease, end | invented from scratch |
+| ![tsen](svg/tsen.svg) | `tsen` | change, transform | invented from scratch |
+| ![tok](svg/tok.svg) | `tok` | do, act | invented from scratch |
+| ![zum](svg/zum.svg) | `zum` | use | invented from scratch |
+| ![len](svg/len.svg) | `len` | go, move | invented from scratch |
+| ![saam](svg/saam.svg) | `saam` | experience, feel | invented from scratch |
+| ![mun](svg/mun.svg) | `mun` | think, thought | invented from scratch |
+| ![treen](svg/treen.svg) | `treen` | attend mindfully, awareness | invented from scratch |
+| ![kren](svg/kren.svg) | `kren` | condition, contribute to | invented from scratch |
+| ![kan](svg/kan.svg) | `kan` | eat | invented from scratch |
+| ![lum](svg/lum.svg) | `lum` | drink | invented from scratch |
+| ![num](svg/num.svg) | `num` | sleep, rest | invented from scratch |
+| ![men](svg/men.svg) | `men` | see, look | invented from scratch |
+| ![wen](svg/wen.svg) | `wen` | hear, listen | invented from scratch |
+| ![vak](svg/vak.svg) | `vak` | speak | invented from scratch |
+| ![maak](svg/maak.svg) | `maak` | make, create | invented from scratch |
+| ![sel](svg/sel.svg) | `sel` | want, desire | invented from scratch |
+| ![drek](svg/drek.svg) | `drek` | harm, cause harm | invented from scratch |
+| ![suun](svg/suun.svg) | `suun` | relieve suffering, alleviate pain or distress | invented from scratch |
 
 `kren` describes a contributing condition, not necessarily a sole or sufficient cause.
 
@@ -37,10 +37,10 @@ Treenmun has twenty native roots. Roots describe processes and can have flexible
 
 These independent CV markers enclose words, phrases, names, or quotations from any language. They are not suffixes.
 
-| Sign | Form | Function |
-|---|---|---|
-| ![ka](svg/ka.svg) | `ka` | open a borrowed or conventionally defined concept |
-| ![tu](svg/tu.svg) | `tu` | close that concept |
+| Sign | Form | Function | Etymology |
+|---|---|---|---|
+| ![ka](svg/ka.svg) | `ka` | open a borrowed or conventionally defined concept | invented from scratch |
+| ![tu](svg/tu.svg) | `tu` | close that concept | invented from scratch |
 
 Example: `Ka computer tu zum.` — Using a computer.
 
@@ -48,11 +48,15 @@ Example: `Ka computer tu zum.` — Using a computer.
 
 Compounds are head-final: earlier roots specify the final root. Their signs are placed side by side in pronunciation order.
 
-| Signs | Compound | Meaning |
-|---|---|---|
-| ![treenmun](svg/treenmun.svg) | `treenmun` | mindful thinking; the language’s name |
-| ![munrang](svg/munrang.svg) | `munrang` | thought-arising |
-| ![tokkren](svg/tokkren.svg) | `tokkren` | action-conditioning |
+| Signs | Compound | Meaning | Etymology |
+|---|---|---|---|
+| ![treenmun](svg/treenmun.svg) | `treenmun` | mindful thinking; the language’s name | invented from scratch; `treen` + `mun` |
+| ![munrang](svg/munrang.svg) | `munrang` | thought-arising | invented from scratch; `mun` + `rang` |
+| ![tokkren](svg/tokkren.svg) | `tokkren` | action-conditioning | invented from scratch; `tok` + `kren` |
+
+## Etymology and heritage
+
+The existing roots and borrowing markers were invented from scratch. Compound entries also record their constituent roots. For future words borrowed from Pali, Sanskrit, or other languages, the Etymology column should preserve the source language, original word (including its original script where available), transliteration, source meaning, and any changes in form or meaning. Record an intermediate borrowing language or a source reference when known, so the word’s heritage remains traceable.
 
 ## Reading native words
 
