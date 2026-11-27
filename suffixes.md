@@ -34,6 +34,8 @@ Treenmun has thirteen grammatical suffixes. Each has the form **VC** (vowel + co
 
 Use **A B Root-en**: `Anna ka guitar tu zumen.` considers Anna and the guitar together through use. Participants may be implicit. The relationship is a phenomenon in its own right: **[A B Root-en] Process** applies a process to the whole relationship. For example, `Ka music tu wenen suun.` means “Listening to music relieves suffering.”
 
+Participants need not be literal actor/object arguments of the root: `ka coffee tu ka anxiety tu lumen` connects coffee and anxiety through drinking, with the drinker and other connections supplied by context. The root organizes the relationship without asserting an inherent or direct connection between its participants.
+
 `-en` is temporally neutral and does not form a noun, adjective, or adverb. In `Ka music tu wenen suunil.`, ongoing aspect applies to the relief of suffering, not to the listening relationship.
 
 ## The directional interrogative suffix -am

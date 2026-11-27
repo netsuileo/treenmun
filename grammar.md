@@ -42,6 +42,10 @@ The enclosed material is exempt from native grammar and sound rules. It can func
 
 There are no native personal pronouns, grammatical gender, or first-/second-/third-person agreement. Use names when clarification is needed; otherwise omit understood participants. There are no articles, irregular conjugations, or irregular declensions. Titles and honorific hierarchies are avoided.
 
+## Affirmative responses
+
+Use **`Tok!`** as a standalone affirmative response: “Yes!” or “Indeed!” It affirms the preceding question or statement; the root also retains its meaning “do, act.”
+
 ## Processes rather than fixed identities
 
 Treenmun avoids an unrestricted “X is Y” copula. Describe properties and classifications through observable behavior, experience, function, or conventional designation instead.
@@ -137,6 +141,8 @@ For example, `Anna ka guitar tu zumen.` connects Anna and the guitar through use
 | `maaken` | relationship through creation |
 | `selen` | relationship through desire |
 | `krenen` | relationship through conditioning |
+
+Relational participants need not be literal actor/object arguments of the root. The root gives the relationship its organizing process; context supplies unstated participants and connections. For example, `Ka coffee tu ka anxiety tu lumen drekir.` brings coffee and anxiety together through drinking and infers harm from that relationship. It does not say that coffee drinks anxiety, require a direct connection between them, or require the drinker to be named. Such constructions express relationships considered together in thought, without asserting an inherent connection between their participants.
 
 A relationship can itself be treated as a phenomenon that arises, changes, ceases, or participates in another process. The process following the construction applies to the relationship as a whole.
 

@@ -11,7 +11,7 @@ Treenmun has twenty native roots. Roots describe processes and can have flexible
 | ![rang](svg/rang.svg) | `rang` | arise, emerge | invented from scratch |
 | ![shen](svg/shen.svg) | `shen` | cease, end | invented from scratch |
 | ![tsen](svg/tsen.svg) | `tsen` | change, transform | invented from scratch |
-| ![tok](svg/tok.svg) | `tok` | do, act | invented from scratch |
+| ![tok](svg/tok.svg) | `tok` | do, act; affirmative response: yes, indeed | invented from scratch |
 | ![zum](svg/zum.svg) | `zum` | use | invented from scratch |
 | ![len](svg/len.svg) | `len` | go, move | invented from scratch |
 | ![saam](svg/saam.svg) | `saam` | experience, feel | invented from scratch |
@@ -28,6 +28,8 @@ Treenmun has twenty native roots. Roots describe processes and can have flexible
 | ![sel](svg/sel.svg) | `sel` | want, desire | invented from scratch |
 | ![drek](svg/drek.svg) | `drek` | harm, cause harm | invented from scratch |
 | ![suun](svg/suun.svg) | `suun` | relieve suffering, alleviate pain or distress | invented from scratch |
+
+As a standalone response, **`Tok!`** affirms the preceding question or statement: “Yes!” or “Indeed!” Its process meaning remains “do, act.”
 
 `kren` describes a contributing condition, not necessarily a sole or sufficient cause.
 

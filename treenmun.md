@@ -101,7 +101,7 @@ The following twenty roots are the current lesson vocabulary. The latest revisio
 | rang | arise, emerge |
 | shen | cease, end |
 | tsen | change, transform |
-| tok | do, act |
+| tok | do, act; affirmative response: yes, indeed |
 | zum | use |
 | len | go, move |
 | saam | experience, feel |
@@ -141,6 +141,10 @@ The normal clause order is **Subject – Object – Process (SOV)**. The process
 | Ka music tu ka joy tu kren. | Music contributes to joy. |
 
 `kren` expresses a contributing condition, not necessarily a sole or sufficient cause. Bare predicates do not specify tense or aspect unless context does so.
+
+### Affirmative responses
+
+**`Tok!`** is a standalone affirmative response meaning “Yes!” or “Indeed!” It affirms the preceding question or statement; its process meaning remains “do, act.”
 
 ### No pronouns or grammatical person
 
@@ -269,6 +273,8 @@ For example, `Anna ka guitar tu zumen.` connects Anna and the guitar through use
 | `maaken` | relationship through creation |
 | `selen` | relationship through desire |
 | `krenen` | relationship through conditioning |
+
+Relational participants need not be literal actor/object arguments of the root. The root gives the relationship its organizing process; context supplies unstated participants and connections. For example, `Ka coffee tu ka anxiety tu lumen drekir.` brings coffee and anxiety together through drinking and infers harm from that relationship. It does not say that coffee drinks anxiety, require a direct connection between them, or require the drinker to be named. Such constructions express relationships considered together in thought, without asserting an inherent connection between their participants.
 
 A relationship can itself be treated as a phenomenon that arises, changes, ceases, or participates in another process. The process following the construction applies to the relationship as a whole.
 
