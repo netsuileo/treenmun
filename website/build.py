@@ -145,6 +145,7 @@ def render_text(text):
 def reading_page():
     template = (BASE / "content" / "reading.html").read_text(encoding="utf-8")
     template = template.replace("{{DEFINITIONS}}", sprite())
+    template = re.sub(r"\{\{text:([^}]+)\}\}", lambda m: render_text(m[1]), template)
     reading = re.sub(r"\{\{word:([^}]+)\}\}", lambda m: native(m[1]), template)
     glyph_count = reading.count('class="glyph ')
     return reading.replace("{{GLYPH_COUNT}}", f"{glyph_count:,}")

@@ -31,7 +31,7 @@ Only Python's standard library is used. The builder reads the actual repository 
 - `../root-designs.json` and `../suffix-designs.json`: the root and suffix inventories.
 - `../vocabulary.md`: root/compound meanings and full etymologies, with Pali spelling preserved.
 - `content/grammar.html`: maintained grammar fragment. Empty examples with `data-treenmun`, `data-roman`, and `data-english` attributes are rendered at build time. Use `[[borrowed text]]` for borrowing, native root compounds followed by suffixes, and `[[music]]am` (or explicit `tuam`) for a directional inquiry on borrowed material.
-- `content/reading.html`: maintained reader template, including its original controls, layout, and all 60 paragraphs. `{{word:passaamil}}` regenerates a native word's glyphs, romanization, and accessible meaning; `{{DEFINITIONS}}` inserts the current SVG sprite.
+- `content/reading.html`: maintained reader template with all 60 paragraphs and the original controls/layout. Paragraphs use `{{text:hat [[Leo]] muul [[smoking]] dreken.}}` to generate glyphs, borrowing signs, and romanization from readable text. `[[music]]am` directs inquiry towards the borrowed concept; `{{word:passaamil}}` renders a single native word, and `{{DEFINITIONS}}` inserts the SVG sprite.
 
 The builder writes `index.html`, `reading.html`, and synchronizes `assets/glyphs/*.svg` byte-for-byte with the source SVG set, removing obsolete SVG filenames. Sprite definitions are imported from those same source files, with namespaced internal IDs and stable `tm-word-*` references so compound and suffix paths cannot collide. Source SVGs and language documents are never rewritten.
 
