@@ -25,11 +25,11 @@ All fourteen suffixes are optional and have the form **VC**. They follow a root 
 
 ## The relational suffix -en
 
-**A B Root-en** connects participants through the root’s meaning, not possession or identity. The relationship can itself participate in another process. `-en` is temporally neutral and does not form a noun, adjective, or adverb. See [relationships](grammar.md#relationships-instead-of-possession) and optional [directional roles](grammar.md#directional-roles-muul-and-hat).
+**A B Root-en** connects participants through the root’s meaning, not possession or identity. A relationship can be grouped with parentheses and used in another process: `([music] sotsaamen) suunil.` `-en` is temporally neutral and does not form a noun, adjective, or adverb. See [relationships](grammar.md#relationships-instead-of-possession) and optional [directional roles](grammar.md#directional-roles-muul-and-hat).
 
 ## The directional interrogative suffix -am
 
-Marks what is being asked about, including a participant, process, or relationship. `Ka music tuam sotsaam?` asks what music is heard; `Ka music tu sotsaamam?` asks whether hearing occurs. After borrowed material, `-am` follows closing `tu`. See [questions](grammar.md#directional-questions-with--am).
+Marks what is being asked about, including a participant, process, or relationship. `[music]am sotsaam?` asks what music is heard; `[music] sotsaamam?` asks whether hearing occurs. Write `am` after a closing bracket to question the whole borrowing (`]am`) or native group (`)am`). If the bracket word is spoken, say `tuam` or `loam`. See [questions](grammar.md#directional-questions-with--am).
 
 ## The perspectival suffix -an
 

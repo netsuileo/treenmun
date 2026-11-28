@@ -267,6 +267,31 @@
     ],
     "note": "Vertical reflection of the entire hat glyph: a pointed peak with a centered dot below, suggesting a source of influence."
   },
+  "tram": {
+    "uses": [
+      {
+        "radical": "flow",
+        "transform": "translate(28.8 12.8) scale(0.55)"
+      },
+      {
+        "radical": "support",
+        "transform": "translate(0 14)"
+      }
+    ],
+    "note": "The len movement curve above the support radical: supported movement."
+  },
+  "lang": {
+    "uses": [
+      {
+        "radical": "speech-wedge",
+        "transform": "translate(24.4 6.4) scale(0.9)"
+      }
+    ],
+    "paths": [
+      "M50 26 L62 38 M50 102 L62 90"
+    ],
+    "note": "Left-pointing speech wedge with two detached 45-degree strokes on its left side, mirrored above and below."
+  },
   "ka": {
     "uses": [
       {

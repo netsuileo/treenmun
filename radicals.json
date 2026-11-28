@@ -11,6 +11,7 @@
   "speech-wedge": "<path d=\"M64 24 L24 64 L64 104\"/>",
   "small-ring": "<circle cx=\"64\" cy=\"64\" r=\"12\"/>",
   "borrowing-corner": "<path d=\"M104 24 H24 V104\"/>",
+  "grouping-parenthesis": "<path d=\"M76 26 Q28 64 76 102\"/>",
   "suffix-ring": "<circle cx=\"64\" cy=\"92\" r=\"20\"/>",
   "suffix-line": "<path d=\"M32 24 H96\"/>",
   "suffix-slash": "<path d=\"M48 56 L80 24\"/>",

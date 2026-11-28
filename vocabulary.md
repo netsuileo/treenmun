@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Suffixes](suffixes.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
 
-Twenty-two roots describe processes, modalities, and relational roles. Meanings are flexible: `mun` can mean thought or thinking.
+Twenty-four roots describe processes, concepts, modalities, and relational roles. Meanings are flexible: `mun` can mean thought or thinking.
 
 ## Roots
 
@@ -30,6 +30,8 @@ Twenty-two roots describe processes, modalities, and relational roles. Meanings 
 | ![suun](svg/suun.svg) | `suun` | relieve suffering, alleviate pain or distress | invented from scratch |
 | ![muul](svg/muul.svg) | `muul` | source, origin of an influence | Pali **mūla** — source; `ū → uu`, final vowel dropped |
 | ![hat](svg/hat.svg) | `hat` | affected, undergo an influence or effect | Pali **āhata** — affected, stricken; initial/final vowels dropped |
+| ![tram](svg/tram.svg) | `tram` | transport, convey | International; compare English and French *tram*. The Treenmun sense is not limited to rail transport. |
+| ![lang](svg/lang.svg) | `lang` | language, sign system | International; compare English *language* and French *langue*. |
 
 - **`Tok!`** affirms a question or statement: “Yes!” / “Indeed!”
 - `kren` expresses contribution, not necessarily sole or sufficient cause.
@@ -37,15 +39,16 @@ Twenty-two roots describe processes, modalities, and relational roles. Meanings 
 - `shen` (cease) differs from `suun` (relieve suffering).
 - `muul` and `hat` precede the participant they accent, with forward scope only; see [directional roles](grammar.md#directional-roles-muul-and-hat).
 
-## Borrowing markers
+## Bracket markers
 
-Independent CV markers enclose foreign expressions; they are not suffixes.
+Independent CV markers are written as brackets (or their glyphs). Pronounce them when needed for clarity; see [borrowing and grouping](grammar.md#borrowing-and-grouping).
 
-| Sign | Form | Function | Etymology |
-|---|---|---|---|
-| ![ka](svg/ka.svg) | `ka` | open a borrowed or conventionally defined concept | invented from scratch |
-| ![tu](svg/tu.svg) | `tu` | close that concept | invented from scratch |
-
+| Sign | Written | Spoken | Function | Etymology |
+|---|---|---|---|---|
+| ![ka](svg/ka.svg) | `[` | `ka` | open borrowed material | invented from scratch |
+| ![tu](svg/tu.svg) | `]` | `tu` | close borrowed material | invented from scratch |
+| ![sha](svg/sha.svg) | `(` | `sha` | open a Treenmun expression group | invented from scratch |
+| ![lo](svg/lo.svg) | `)` | `lo` | close an expression group | invented from scratch |
 
 ## Compounds
 
@@ -61,7 +64,7 @@ Compounds are head-final: earlier roots specify the final root. Their signs are 
 
 ## Etymology and heritage
 
-Pali-derived roots retain their source forms, meanings, and adaptations above. Preserve each borrowing’s source language, original spelling/script, transliteration, meaning, adaptations, and references where known. Compounds record their constituent roots.
+Borrowed roots retain their source forms or international parallels, meanings, and adaptations above. Preserve each borrowing’s source language, original spelling/script, transliteration, meaning, adaptations, and references where known. Compounds record their constituent roots.
 
 ## Reading native words
 

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun tram</title>
+<desc id="description">Transport, convey. The len movement curve above the support radical.</desc>
+<defs><g id="flow"><path d="M104 24 C24 24 24 56 64 64 C104 72 104 104 24 104"/></g><g id="support"><path d="M32 64 H96 M48 64 L24 88 M80 64 L104 88"/></g><g id="word-tram" data-ink-height="80"><use href="#flow" transform="translate(28.8 12.8) scale(0.55)" stroke-width="7.2727272727"/><use href="#support" transform="translate(0 14)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-tram"/></g>
+</svg>

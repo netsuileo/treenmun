@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun sha</title>
+<desc id="description">Open a Treenmun expression group. A single rounded parenthesis opening to the right.</desc>
+<defs><g id="grouping-parenthesis"><path d="M76 26 Q28 64 76 102"/></g><g id="word-sha"><use href="#grouping-parenthesis"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-sha"/></g>
+</svg>

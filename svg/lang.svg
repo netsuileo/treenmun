@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun lang</title>
+<desc id="description">Language, sign system. Left-pointing speech wedge with two detached, mirrored 45-degree strokes on its left side.</desc>
+<defs><g id="speech-wedge"><path d="M64 24 L24 64 L64 104"/></g><g id="word-lang" data-ink-height="80"><use href="#speech-wedge" transform="translate(24.4 6.4) scale(0.9)" stroke-width="4.4444444444"/><path d="M50 26 L62 38 M50 102 L62 90"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-lang"/></g>
+</svg>

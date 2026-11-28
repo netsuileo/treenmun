@@ -13,13 +13,14 @@ Each SVG shows one component on the original 128 × 128 design grid, using the s
 | ![Small lower eye arc](eye-small-lower.svg) | `eye-small-lower` | Narrow lower eyelid; used in `treen`. |
 | ![Bowl](bowl.svg) | `bowl` | Open-topped rounded vessel shared by `saam`, `kan`, `lum`, and `suun`; suun adds outward release strokes. |
 | ![Wave](wave.svg) | `wave` | Horizontal wave; doubled in `tsen` and crossed by a diagonal in `tok`. |
-| ![Flow](flow.svg) | `flow` | Tall S-shaped movement stroke forming `len`. |
+| ![Flow](flow.svg) | `flow` | Tall S-shaped movement stroke forming `len`; placed above `support` in `tram`. |
 | ![Pour](pour.svg) | `pour` | Compact S-shaped pouring stroke above the bowl in `lum`. |
-| ![Support](support.svg) | `support` | Crossbar with downward, outward diagonal supports; used in `kren`. |
+| ![Support](support.svg) | `support` | Crossbar with downward, outward diagonal supports; used in `kren` and `tram`. |
 | ![Joining chevron](joining-chevron.svg) | `joining-chevron` | Right-pointing chevron; paired with its rotated counterpart in `maak`. |
-| ![Speech wedge](speech-wedge.svg) | `speech-wedge` | Left-pointing mouth chevron; combined with sound rays in `vak`. |
+| ![Speech wedge](speech-wedge.svg) | `speech-wedge` | Left-pointing mouth chevron; combined with right-side sound rays in `vak` and two left-side diagonal strokes in `lang`. |
 | ![Small ring](small-ring.svg) | `small-ring` | Small closed loop shared by `zum` and `sel`. |
 | ![Borrowing corner](borrowing-corner.svg) | `borrowing-corner` | Top-left enclosure corner for `ka`; rotated 180 degrees for `tu`. |
+| ![Grouping parenthesis](grouping-parenthesis.svg) | `grouping-parenthesis` | Rounded opening bracket for `sha`; reflected horizontally for `lo`. |
 | ![Dot](dot.svg) | `dot` | Filled circular dot, 12 units in diameter, used in root signs; the same size as the suffix dot. |
 
 ## Suffix components

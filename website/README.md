@@ -5,11 +5,11 @@ An offline-ready static website. Open `index.html` directly in a browser, or upl
 ## Contents
 
 - **About:** introduction, design principles, and a first example.
-- **Reading:** an excerpt from the first two paragraphs and the full `reading.html` specimen: 12 sections and 60 paragraphs using relational constructions, forward role accents, directional questions, and perspectival `-an`. Text-size, romanization, and night-paper controls are preserved. This is a visual specimen, not a normative grammar reference.
-- **Vocabulary:** all **22 roots**, current meanings, and an etymology on every card, including the Pali originals **passati**, **sota**, **mūla**, and **āhata** and their adaptations. Optional local search includes etymologies; all cards remain visible without JavaScript. There are no lesson labels or lesson filters.
+- **Reading:** an excerpt from the first two paragraphs and the full `reading.html` specimen: 12 sections and 60 paragraphs using nested expression groups, forward role accents, directional questions, and perspectival `-an`. Text-size, romanization, and night-paper controls are preserved. This is a visual specimen, not a normative grammar reference.
+- **Vocabulary:** all **24 roots**, current meanings, and an etymology on every card, including international `tram` and `lang` and the four Pali-derived roots. Optional local search includes etymologies; all cards remain visible without JavaScript. There are no lesson labels or lesson filters.
 - **Grammar:** the current reference maintained in `content/grammar.html`, with generated glyph examples.
 
-The core has **38 morphemes: 22 roots + 14 suffixes + 2 borrowing markers**. `pas` and `sot` are modalities; `passaam` and `sotsaam` express seeing and hearing. `saam` means experience, perceive, feel. `muul` marks the source of an influence; `hat` marks the affected participant. `Tok!` affirms “Yes!” / “Indeed!” The perspectival suffix `-an` selects a lens: source (`muulan`), affected (`hatan`), eating (`kanan`), creation (`maakan`), and more. Its glyph is the common suffix ring with one centered dot above. A perspective does not inherently assert causation or consequence.
+The core has **42 morphemes: 24 roots + 14 suffixes + 4 bracket markers**. Write `[ … ]` for borrowed material (`ka … tu`) and `( … )` for native expression groups (`sha … lo`). Say the bracket words when needed for clarity; spoken chains can omit predictable opening `sha` markers. `pas` and `sot` are modalities; `passaam` and `sotsaam` express seeing and hearing. `saam` means experience, perceive, feel. `muul` marks the source of an influence; `hat` marks the affected participant. `Tok!` affirms “Yes!” / “Indeed!” The perspectival suffix `-an` selects a lens: source (`muulan`), affected (`hatan`), eating (`kanan`), creation (`maakan`), and more. Its glyph is the common suffix ring with one centered dot above. A perspective does not inherently assert causation or consequence.
 
 ## Rebuild
 
@@ -30,8 +30,8 @@ Only Python's standard library is used. The builder reads the actual repository 
 - `../svg/*.svg`: approved standalone artwork, including current `hat`, reflected `muul`, and bowl-release `suun`.
 - `../root-designs.json` and `../suffix-designs.json`: the root and suffix inventories.
 - `../vocabulary.md`: root/compound meanings and full etymologies, with Pali spelling preserved.
-- `content/grammar.html`: maintained grammar fragment. Empty examples with `data-treenmun`, `data-roman`, and `data-english` attributes are rendered at build time. Use `[[borrowed text]]` for borrowing, native root compounds followed by suffixes, and `[[music]]am` (or explicit `tuam`) for a directional inquiry on borrowed material.
-- `content/reading.html`: maintained reader template with all 60 paragraphs and the original controls/layout. Paragraphs use `{{text:hat [[Leo]] muul [[smoking]] dreken.}}` to generate glyphs, borrowing signs, and romanization from readable text. `[[music]]am` directs inquiry towards the borrowed concept; `{{word:passaamil}}` renders a single native word, and `{{DEFINITIONS}}` inserts the SVG sprite.
+- `content/grammar.html`: maintained grammar fragment. Empty examples with `data-treenmun`, `data-roman`, and `data-english` attributes are rendered at build time. Use `[borrowed text]` for borrowing, `( … )` for grouping, and `]am` or `)am` to question a whole borrowing or group.
+- `content/reading.html`: maintained reader template with all 60 paragraphs and the original controls/layout. Paragraphs use `{{text:([music] sotsaamen) suunil.}}` to generate glyphs, brackets, and romanization from readable text. `{{word:passaamil}}` renders a single native word, and `{{DEFINITIONS}}` inserts the SVG sprite.
 
 The builder writes `index.html`, `reading.html`, and synchronizes `assets/glyphs/*.svg` byte-for-byte with the source SVG set, removing obsolete SVG filenames. Sprite definitions are imported from those same source files, with namespaced internal IDs and stable `tm-word-*` references so compound and suffix paths cannot collide. Source SVGs and language documents are never rewritten.
 
