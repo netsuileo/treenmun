@@ -32,7 +32,7 @@ All current suffix signs have a common lower ring and a distinguishing mark abov
 | ![Suffix line](suffix-line.svg) | `suffix-line` | Horizontal stroke used in `-en`, `-il`, and `-at`. |
 | ![Suffix slash](suffix-slash.svg) | `suffix-slash` | Rising 45-degree diagonal used in `-ek` and the Z-shaped mark of `-er`. |
 | ![Suffix corner](suffix-corner.svg) | `suffix-corner` | Lower-left angle for `-ov`; reflected vertically for `-ul`. |
-| ![Suffix dot](suffix-dot.svg) | `suffix-dot` | Filled circular dot, 12 units in diameter (the same size as the root dot), used in `-il`, `-at`, `-ed`, and `-ir`. Rendered at a fixed size so suffix normalization does not shrink it. |
+| ![Suffix dot](suffix-dot.svg) | `suffix-dot` | Filled circular dot, 12 units in diameter (the same size as the root dot), used in `-an`, `-il`, `-at`, `-ed`, and `-ir`. Rendered at a fixed size so suffix normalization does not shrink it. |
 | ![Suffix cap](suffix-cap.svg) | `suffix-cap` | Rounded semicircular cap in `-um`, distinct from the straight-sided peak of `-us`. |
 | ![Suffix wave](suffix-wave.svg) | `suffix-wave` | Shallow horizontal S-wave used in `-om`. |
 

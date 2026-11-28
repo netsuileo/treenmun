@@ -55,7 +55,7 @@ Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create c
 
 ## 4. Vocabulary
 
-**Core inventory: 22 roots + 13 suffixes + 2 borrowing markers = 37 morphemes.** See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
+**Core inventory: 22 roots + 14 suffixes + 2 borrowing markers = 38 morphemes.** See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
 
 Roots can serve different grammatical functions according to construction. `pas` and `sot` name visual and auditory modalities; compounds with `saam` express seeing and hearing, without implying intentional listening.
 
@@ -92,6 +92,12 @@ A following process applies to the relationship as a whole: **[A B Root-en] Proc
 All suffixes are optional. Aspect is not tense; evidence markers state a claim’s basis, not certainty. Logical negation, counteraction, semantic opposition, undoing effects and absence are distinct; not every root has an unambiguous opposite. See [suffixes](suffixes.md) for the complete inventory and default ordering.
 
 `-am` requests information or clarification about its marked element without introducing an unknown participant. It can follow roots, compounds, names, aspect-marked processes and relational forms. After a borrowing’s closing marker, it scopes over the whole enclosure: `ka music tuam`. Omission supplies no question by itself; separate basic “who/what/which” words are unnecessary.
+
+### Perspectives with -an
+
+**Expression + Root-an + perspective focus** means “view this concept, process, or relationship through the root’s lens.” `muulan` views through a source, `hatan` through the affected, `lenan` through movement, `kanan` through eating, and `maakan` through creation. A lens is non-exclusive and does not itself assert causation, means, or consequence: “because / because of” can translate `muulan` contextually, but `hatan` does not inherently mean “therefore.”
+
+`-en` constructs a relationship; `muul`/`hat` before participants accent their roles; `-an` selects a perspective. See [grammar](grammar.md#perspectives-with--an) for examples. Simple perspective scope ends at a sentence boundary; nested grouping and suffix interactions need further rules.
 
 ### Open grammar limits
 
@@ -145,11 +151,12 @@ The five compound SVGs (`treenmun`, `munrang`, `tokkren`, `passaam`, `sotsaam`) 
 
 ### Suffix and borrowing signs
 
-Every suffix includes a **common lower ring**; descriptions below specify its distinguishing upper mark unless stated otherwise. Borrowing corners are not ring-based suffixes.
+Suffix glyphs include a **common lower ring**; descriptions below specify the distinguishing upper mark unless stated otherwise. Borrowing corners are not ring-based suffixes.
 
 | Form | Glyph description |
 |---|---|
 | -en | One horizontal stroke |
+| -an | One detached centered dot; no horizontal stroke |
 | -il | One horizontal stroke with a centered dot above |
 | -at | Two closely spaced horizontal strokes with a centered dot above |
 | -ek | One rising 45-degree diagonal |

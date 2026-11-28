@@ -12,6 +12,19 @@
     "dots": [],
     "note": "Retains the single horizontal stroke above the shared lower ring; removes only the hand-drawn drift."
   },
+  "-an": {
+    "uses": [
+      {
+        "radical": "suffix-ring"
+      },
+      {
+        "radical": "suffix-dot"
+      }
+    ],
+    "paths": [],
+    "dots": [],
+    "note": "Perspectival sign: the common lower suffix ring with one detached centered dot above, without a horizontal stroke."
+  },
   "-il": {
     "uses": [
       {

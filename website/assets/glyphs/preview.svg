@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1128" height="2439" viewBox="0 0 1128 2439" role="img" aria-labelledby="title description">
 <title id="title">Treenmun geometric redraw overview</title>
-<desc id="description">Forty-two symbols, including the paired directional roots and redesigned relief sign. Lower rings, arcs, waves, and other radicals are reused consistently.</desc>
+<desc id="description">Forty-three symbols, including the paired directional roots and redesigned relief sign. Lower rings, arcs, waves, and other radicals are reused consistently.</desc>
 <rect width="1128" height="2439" fill="#f4f3ed"/><g font-family="sans-serif" fill="#172c29">
 <text x="26" y="46" font-size="28" font-weight="bold">Treenmun — geometric redraws</text>
 <text x="26" y="75" font-size="14">Based on your drawings · shared radicals · uniform strokes · original PNGs untouched</text>
@@ -140,6 +140,10 @@
 <svg x="734.0" y="1699" width="96" height="96" viewBox="0 0 128 128" color="#172c29"><defs><g id="preview-ir-suffix-dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="preview-ir-suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="preview-ir-word-ir"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#preview-ir-suffix-ring"/></g><use href="#preview-ir-suffix-dot" transform="translate(43.2727272727 28.0000000000)"/><use href="#preview-ir-suffix-dot" transform="translate(64.0000000000 28.0000000000)"/><use href="#preview-ir-suffix-dot" transform="translate(84.7272727273 28.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#preview-ir-word-ir"/></g></svg>
 <text x="782.0" y="1833" text-anchor="middle" font-size="20" font-weight="bold">-ir</text>
 <text x="782.0" y="1854" text-anchor="middle" font-size="12">inference</text>
+<rect x="898" y="1693" width="204" height="192" rx="10" fill="white" stroke="#d3ddd7"/>
+<svg x="952" y="1699" width="96" height="96" viewBox="0 0 128 128" color="#172c29"><defs><g id="preview-an-suffix-dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="preview-an-suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="preview-an-word-an"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#preview-an-suffix-ring"/></g><use href="#preview-an-suffix-dot" transform="translate(64.0000000000 28.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#preview-an-word-an"/></g></svg>
+<text x="1000" y="1833" text-anchor="middle" font-size="20" font-weight="bold">-an</text>
+<text x="1000" y="1854" text-anchor="middle" font-size="12">perspective</text>
 <text x="26" y="1927" font-size="19" font-weight="bold">Suffixes — continued</text>
 <rect x="26" y="1946" width="204" height="192" rx="10" fill="white" stroke="#d3ddd7"/>
 <svg x="80.0" y="1952" width="96" height="96" viewBox="0 0 128 128" color="#172c29"><defs><g id="preview-ov-suffix-corner"><path d="M80 24 L48 56 H88"/></g><g id="preview-ov-suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="preview-ov-word-ov"><g transform="matrix(0.8636363636 0 0 0.8636363636 7.0000000000 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#preview-ov-suffix-ring"/><use href="#preview-ov-suffix-corner"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#preview-ov-word-ov"/></g></svg>

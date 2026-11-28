@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun -an</title>
+<desc id="description">perspective. Common lower suffix ring with one detached centered dot above; no horizontal stroke. Uses the same ring placement and 12-unit dot as the other suffix signs.</desc>
+<defs><g id="suffix-dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="word-an"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/></g><use href="#suffix-dot" transform="translate(64.0000000000 28.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-an"/></g>
+</svg>

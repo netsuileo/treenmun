@@ -28,7 +28,7 @@ Roots are monosyllabic, consonant-initial and single-consonant-final. Initial cl
 
 ## Grammatical endings
 
-All thirteen [suffixes](suffixes.md) are optional. Aspect is not tense; evidence markers state the basis of a claim, not its guaranteed truth. Negation, counteraction, semantic opposition, undoing, and absence are distinct; not every root has an unambiguous opposite.
+All fourteen [suffixes](suffixes.md) are optional. Aspect is not tense; evidence markers state the basis of a claim, not its guaranteed truth. Negation, counteraction, semantic opposition, undoing, and absence are distinct; not every root has an unambiguous opposite.
 
 Default predicate-ending order:
 
@@ -37,7 +37,7 @@ ROOT → [derivational modifier] → [aspect] → [negation]
      → [modality] → [evidence] → [question]
 ```
 
-`-en` constructs relationships separately; `-am` can mark elements other than predicates.
+`-en` constructs relationships and `-an` introduces perspectives separately from this predicate template; `-am` can mark elements other than predicates.
 
 ## Directional questions with -am
 
@@ -81,6 +81,35 @@ Place **muul** (source) or **hat** (affected) immediately **before the participa
 The relationship stays primary. Roles are optional and non-exclusive; marking one does not assign the opposite to others. Source does not imply intention or sole causation; affected does not imply passivity, conscious experience, harm, or greater impact than on others.
 
 A role root directly before a participant does **not** act backwards as the preceding participant’s predicate. To express independent predication followed by another statement, use an explicit boundary: `Ka Leo tu muul. Ka smoking tu dreken.` — Leo is a source. Smoking participates in a harmful relationship.
+
+## Perspectives with -an
+
+**-an means: view this phenomenon through the perspective supplied by the root.** It can frame a concept, process, or relationship; it is not inherently a causal connective or an instrumental case.
+
+```text
+[Expression being considered] + [Root-an] + [Perspective focus]
+```
+
+| Form | Perspective |
+|---|---|
+| `muulan` | through the source or sourcing |
+| `hatan` | through what is affected or undergoing influence |
+| `lenan` | through movement |
+| `kanan` | through eating |
+| `maakan` | through creation |
+| `saaman` | through experience |
+| `treenan` | through mindful attention |
+| `zuman` | through use |
+
+`Ka hunger tu shenil kanan ka bread tu.` — Hunger is ceasing, viewed through eating bread.
+
+`Ka room tu tsenil maakan ka table tu.` — The room is changing, viewed through creating a table.
+
+`Ka fear tu tsenil muulan ka breath tu treenen.` — Fear is changing, viewed through mindful attention to the breath as a source; context may translate this as “because of mindful attention to the breath.”
+
+The root defines the lens. `muulan` may express “because / because of” in context, but does not assert sole causation or certainty; `hatan` does not inherently mean “therefore.” The same phenomenon can be considered through several non-exclusive perspectives. Use a sentence boundary to end a simple perspectival expression; nested grouping and interaction with other suffixes need further rules.
+
+**-en constructs a relationship; role roots before participants accent their roles within it; -an chooses a lens through which to consider an expression.**
 
 ## Scope limits
 

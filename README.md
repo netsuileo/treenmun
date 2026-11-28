@@ -7,6 +7,7 @@ Treenmun is a Buddhist-inspired constructed language for reflection, meditation,
 ## Core ideas
 
 - Describe processes rather than fixed identities, and relationships rather than ownership.
+- Use `-an` to consider a phenomenon through different perspectives: source, affected, movement, creation, and more.
 - Distinguish observation, inference, desire, intention, and action.
 - Start with a small native vocabulary and borrow words from any language between `ka` and `tu`.
 - Use predominantly subject–object–process word order and regular grammatical endings.
@@ -23,7 +24,7 @@ Ka fear tu shen.    Fear ceases.
 ## Explore
 
 - [Vocabulary](vocabulary.md) — illustrated roots, borrowing markers, and compounds.
-- [Suffixes](suffixes.md) — all thirteen endings, their signs, meanings, and examples.
+- [Suffixes](suffixes.md) — all fourteen endings, their meanings, available signs, and examples.
 - [Grammar](grammar.md) — clause structure, borrowing, relationships, and examples.
 - [Language specification](treenmun.md) — complete working specification and design discussion.
 - [Symbol SVGs](svg/) — root signs, grammatical signs, and compounds.

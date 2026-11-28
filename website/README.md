@@ -5,11 +5,11 @@ An offline-ready static website. Open `index.html` directly in a browser, or upl
 ## Contents
 
 - **About:** introduction, design principles, and a first example.
-- **Reading:** an excerpt from the first two paragraphs and the full `reading.html` specimen: 12 sections and 60 paragraphs, preserving text-size, romanization, and night-paper controls. This is a visual specimen, not a normative grammar reference.
+- **Reading:** an excerpt from the first two paragraphs and the full `reading.html` specimen: 12 sections and 60 paragraphs using relational constructions, forward role accents, directional questions, and perspectival `-an`. Text-size, romanization, and night-paper controls are preserved. This is a visual specimen, not a normative grammar reference.
 - **Vocabulary:** all **22 roots**, current meanings, and an etymology on every card, including the Pali originals **passati**, **sota**, **mūla**, and **āhata** and their adaptations. Optional local search includes etymologies; all cards remain visible without JavaScript. There are no lesson labels or lesson filters.
 - **Grammar:** the current reference maintained in `content/grammar.html`, with generated glyph examples.
 
-The core has **37 morphemes: 22 roots + 13 suffixes + 2 borrowing markers**. `pas` and `sot` are modalities; `passaam` and `sotsaam` express seeing and hearing. `saam` means experience, perceive, feel. `muul` marks the source of an influence; `hat` marks the affected participant. `Tok!` affirms “Yes!” / “Indeed!”
+The core has **38 morphemes: 22 roots + 14 suffixes + 2 borrowing markers**. `pas` and `sot` are modalities; `passaam` and `sotsaam` express seeing and hearing. `saam` means experience, perceive, feel. `muul` marks the source of an influence; `hat` marks the affected participant. `Tok!` affirms “Yes!” / “Indeed!” The perspectival suffix `-an` selects a lens: source (`muulan`), affected (`hatan`), eating (`kanan`), creation (`maakan`), and more. Its glyph is the common suffix ring with one centered dot above. A perspective does not inherently assert causation or consequence.
 
 ## Rebuild
 

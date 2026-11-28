@@ -2,13 +2,14 @@
 
 [Overview](README.md) · [Vocabulary](vocabulary.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
 
-All thirteen suffixes are optional and have the form **VC**. They follow a root or compound; `-am` can also mark names and borrowed expressions. Each sign includes a common lower ring.
+All fourteen suffixes are optional and have the form **VC**. They follow a root or compound; `-am` can also mark names and borrowed expressions. Suffix signs share a lower ring; `-an` adds one centered dot above it.
 
 ## Suffixes
 
 | Sign | Form | Function | Example |
 |---|---|---|---|
 | ![-en](svg/suffix-en.svg) | `-en` | construct a relationship | `zumen` — relationship through use |
+| ![-an](svg/suffix-an.svg) | `-an` | view through the root’s perspective | `zuman` — through use |
 | ![-ek](svg/suffix-ek.svg) | `-ek` | logical negation | `drekek` — not harm |
 | ![-om](svg/suffix-om.svg) | `-om` | possibility | `tokom` — may / can act |
 | ![-us](svg/suffix-us.svg) | `-us` | intention | `lenus` — intend to go |
@@ -30,8 +31,12 @@ All thirteen suffixes are optional and have the form **VC**. They follow a root 
 
 Marks what is being asked about, including a participant, process, or relationship. `Ka music tuam sotsaam?` asks what music is heard; `Ka music tu sotsaamam?` asks whether hearing occurs. After borrowed material, `-am` follows closing `tu`. See [questions](grammar.md#directional-questions-with--am).
 
+## The perspectival suffix -an
+
+**Expression + Root-an + perspective focus** means “view this expression through the root’s lens.” It applies to concepts, processes, and relationships: `muulan` through the source, `hatan` through the affected, `kanan` through eating, `maakan` through creation. It does not inherently assert causation, means, or consequence; “because / because of” is a contextual reading of `muulan`, not the universal meaning of `-an`. `hatan` is not inherently “therefore.” See [perspectives](grammar.md#perspectives-with--an).
+
 ## Combining suffixes
 
-Default predicate order: **root → derivation → aspect → negation → modality → evidence → question**. `-en` has a separate relational function; `-am` may instead mark another element.
+Default predicate order: **root → derivation → aspect → negation → modality → evidence → question**. `-en` and `-an` have separate relational and perspectival functions, outside this predicate template; `-am` may instead mark another element.
 
 `rangilomir` — inferred to be possibly arising now. Aspect is not tense; evidence is not certainty. Negation, counteraction, opposition, undoing, and absence have distinct meanings.

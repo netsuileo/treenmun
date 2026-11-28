@@ -27,7 +27,7 @@ for line in (BASE.parent / "vocabulary.md").read_text(encoding="utf-8").splitlin
         VOCABULARY[form] = dict(form=form, meaning=meaning.strip(), etymology=etymology.strip(), file=f"{form}.svg")
 if set(ROOTS) - VOCABULARY.keys():
     raise ValueError("Every root design needs a vocabulary entry")
-SUFFIX_MEANINGS = dict(en="construct a relationship", ek="logical negation", om="possibility",
+SUFFIX_MEANINGS = dict(en="construct a relationship", an="view through the root’s perspective", ek="logical negation", om="possibility",
     us="intention", il="ongoing aspect", at="completed aspect", am="inquiry towards the marked element",
     ed="direct observation", ir="inference", ov="counteract or prevent", er="semantic opposite",
     ul="undo effects", um="absence / without")
@@ -148,7 +148,17 @@ def reading_page():
     template = re.sub(r"\{\{text:([^}]+)\}\}", lambda m: render_text(m[1]), template)
     reading = re.sub(r"\{\{word:([^}]+)\}\}", lambda m: native(m[1]), template)
     glyph_count = reading.count('class="glyph ')
-    return reading.replace("{{GLYPH_COUNT}}", f"{glyph_count:,}")
+    counts = {
+        "GLYPH_COUNT": glyph_count,
+        "NATIVE_COUNT": reading.count('class="word"'),
+        "SENTENCE_COUNT": reading.count('class="glyph sentence-end"'),
+        "ROOT_COUNT": len(ROOTS),
+        "SUFFIX_COUNT": len(SUFFIXES),
+        "CORE_COUNT": len(ROOTS) + len(SUFFIXES) + len(MARKERS),
+    }
+    for name, count in counts.items():
+        reading = reading.replace("{{" + name + "}}", f"{count:,}")
+    return reading
 
 
 def markdown_inline(text):
@@ -233,13 +243,13 @@ def main():
 <p class="hero-copy">A few roots for the things that happen. A place for any word you need. A language for noticing experience, expressing intention, and speaking with care.</p>
 <div class="actions"><a class="button" href="#about">Meet the language</a><a class="button secondary" href="reading.html">Read the script →</a></div>
 </div><div class="hero-signs"><div class="sign-trio">{trio}</div><p>Let the language grow through experience.</p></div></section>
-<dl class="stats" aria-label="Language at a glance"><div><dt>22</dt><dd>native roots</dd></div><div><dt>13</dt><dd>grammar endings</dd></div><div><dt>2</dt><dd>borrowing markers</dd></div><div><dt>37</dt><dd>core morphemes</dd></div></dl>
+<dl class="stats" aria-label="Language at a glance"><div><dt>22</dt><dd>native roots</dd></div><div><dt>{len(SUFFIXES)}</dt><dd>grammar endings</dd></div><div><dt>2</dt><dd>borrowing markers</dd></div><div><dt>{len(ROOTS) + len(SUFFIXES) + len(MARKERS)}</dt><dd>core morphemes</dd></div></dl>
 <section id="about" class="section"><header class="section-heading"><p class="eyebrow">01 / Introduction</p><h2>A language of unfolding things</h2>
 <p class="lede">Treenmun is a Buddhist-inspired constructed language for mindful reflection, everyday conversation, journaling, and compassionate expression. It complements your ordinary language rather than replacing it.</p></header>
 <p>Its name joins <code>treen</code>, “attend mindfully,” with <code>mun</code>, “think”: <em>thinking with awareness</em>, pronounced /ˈtreːn.mun/ under the working phonology. Learn a small vocabulary of processes, then borrow everything else between <code>ka</code> and <code>tu</code>. You can start using it before learning a large dictionary.</p>
 <div class="principles"><article><h3>Processes, not fixed labels</h3><p>Notice what arises, changes, and ceases. Express experience and behavior without turning a moment into a permanent identity.</p></article><article><h3>Relationships, not ownership</h3><p>Describe the guitar being used or the feeling being experienced. Make the relationship explicit rather than relying on a grammatical possessive.</p></article><article><h3>Care, not certainty</h3><p>Distinguish wanting, intending, and acting; distinguish direct observation from inference. Describe harm and relief without declaring an inherent moral essence.</p></article></div>
 {introduction}
-<p class="small">Current core: 37 morphemes—22 native roots, 13 grammar endings, and two borrowing markers. <code>Tok!</code> affirms: “Yes!” / “Indeed!” The script shown here includes the latest equal-height glyphs, enlarged dots, and centered-dot sentence endings.</p></section>
+<p class="small">Current core: {len(ROOTS) + len(SUFFIXES) + len(MARKERS)} morphemes—22 native roots, {len(SUFFIXES)} grammar endings, and two borrowing markers. <code>Tok!</code> affirms: “Yes!” / “Indeed!” The script shown here includes the latest equal-height glyphs, enlarged dots, and centered-dot sentence endings.</p></section>
 <section id="reading" class="section"><header class="section-heading"><p class="eyebrow">02 / Reading</p><h2>Between rain and lamplight</h2><p class="lede">English words sit inside the opening and closing borrowing signs. Native roots and grammar appear as glyphs, with a centered dot at each sentence ending.</p></header>
 <div class="reading-excerpt">{excerpt}</div>
 <p class="small">A visual specimen, not an authoritative grammar exercise. The full text has 12 sections and 60 paragraphs; some constructions are exploratory. Hover over native words for their readings and morpheme meanings.</p>
