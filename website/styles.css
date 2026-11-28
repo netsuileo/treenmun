@@ -93,7 +93,7 @@ select { min-width: 140px; }
 .vocab-card h3 a { text-decoration: none; }
 .vocab-card h3 a:hover { text-decoration: underline; }
 .vocab-card p { font-size: 14px; line-height: 1.5; margin-bottom: 12px; }
-.vocab-card .badge { margin-top: auto; }
+.vocab-card .etymology { width: 100%; margin: auto 0 0; padding-top: 10px; border-top: 1px solid var(--rule); font-size: 12px; text-align: left; }
 .badge { display: inline-block; padding: 3px 8px; background: var(--soft); border-radius: 4px; color: var(--accent); font: 10px/1.5 var(--sans); white-space: nowrap; }
 .badge-proposed { background: #ece4ce; color: #67542c; }
 .borrowing-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }

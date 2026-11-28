@@ -158,7 +158,7 @@
     ],
     "note": "Keeps the closed lower eyelid with three downward lashes; mirrors the outer lashes and makes them 45 degrees."
   },
-  "men": {
+  "pas": {
     "uses": [
       {
         "radical": "eye-upper"
@@ -176,7 +176,7 @@
     ],
     "note": "Keeps the open gaps at both ends of the eye and the centered dot; the two eyelids are exact reflections."
   },
-  "wen": {
+  "sot": {
     "uses": [
       {
         "radical": "arch",
@@ -233,6 +233,17 @@
     "note": "Keeps the tall jagged stroke and its two sharp reversals; snaps all segments to horizontal or 45 degrees."
   },
   "suun": {
+    "uses": [
+      {
+        "radical": "bowl"
+      }
+    ],
+    "paths": [
+      "M24 48 L8 32 M104 48 L120 32"
+    ],
+    "note": "Open bowl with two short 45-degree release strokes extending outward and upward from its upper ends; no dot."
+  },
+  "hat": {
     "paths": [
       "M24 48 L64 88 L104 48"
     ],
@@ -242,7 +253,19 @@
         24
       ]
     ],
-    "note": "Keeps the open V with a centered dot above, rather than the earlier invented hands; both arms are exactly 45 degrees."
+    "note": "Takes the former suun glyph unchanged: an open V with a centered dot above, suggesting reception of an influence."
+  },
+  "muul": {
+    "paths": [
+      "M24 80 L64 40 L104 80"
+    ],
+    "dots": [
+      [
+        64,
+        104
+      ]
+    ],
+    "note": "Vertical reflection of the entire hat glyph: a pointed peak with a centered dot below, suggesting a source of influence."
   },
   "ka": {
     "uses": [

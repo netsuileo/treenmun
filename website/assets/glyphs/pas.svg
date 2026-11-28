@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<title id="title">Treenmun pas</title>
+<desc id="description">sight, visual modality. Redrawn from men.png. Keeps the open gaps at both ends of the eye and the centered dot; the two eyelids are exact reflections.</desc>
+<defs><g id="dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="eye-upper"><path d="M24 56 A40 24 0 0 1 104 56"/></g><g id="word-pas"><g transform="matrix(1.1875000000 0 0 1.1875000000 -12.0000000000 -12.0000000000)" stroke-width="3.3684210526" data-ink-height="80"><use href="#eye-upper"/><use href="#eye-upper" transform="rotate(180 64 64)"/></g><use href="#dot" transform="translate(64.0000000000 64.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-pas"/></g>
+</svg>
