@@ -1,0 +1,21 @@
+# Local deployment and one-off generation work
+/deploy.py
+/.generate-*.py
+/.extend-*.py
+/.refresh-*.py
+/scratch/
+
+# Python caches, environments, and build outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
