@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Vocabulary](vocabulary.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
 
-All fourteen suffixes are optional and have the form **VC**. They follow a root or compound; `-am` can also mark names and borrowed expressions. Suffix signs share a lower ring; `-an` adds one centered dot above it.
+Suffixes are optional and have the form **VC**. Their signs share a lower ring.
 
 ## Suffixes
 
@@ -23,20 +23,10 @@ All fourteen suffixes are optional and have the form **VC**. They follow a root 
 | ![-ul](svg/suffix-ul.svg) | `-ul` | undo effects | `drekul` — repair the effects of harm |
 | ![-um](svg/suffix-um.svg) | `-um` | absence / without | — |
 
-## The relational suffix -en
-
-**A B Root-en** connects participants through the root’s meaning, not possession or identity. A relationship can be grouped with parentheses and used in another process: `([music] sotsaamen) suunil.` `-en` is temporally neutral and does not form a noun, adjective, or adverb. See [relationships](grammar.md#relationships-instead-of-possession) and optional [directional roles](grammar.md#directional-roles-muul-and-hat).
-
-## The directional interrogative suffix -am
-
-Marks what is being asked about, including a participant, process, or relationship. `[music]am sotsaam?` asks what music is heard; `[music] sotsaamam?` asks whether hearing occurs. Write `am` after a closing bracket to question the whole borrowing (`]am`) or native group (`)am`). If the bracket word is spoken, say `tuam` or `loam`. See [questions](grammar.md#directional-questions-with--am).
-
-## The perspectival suffix -an
-
-**Expression + Root-an + perspective focus** means “view this expression through the root’s lens.” It applies to concepts, processes, and relationships: `muulan` through the source, `hatan` through the affected, `kanan` through eating, `maakan` through creation. It does not inherently assert causation, means, or consequence; “because / because of” is a contextual reading of `muulan`, not the universal meaning of `-an`. `hatan` is not inherently “therefore.” See [perspectives](grammar.md#perspectives-with--an).
+See the grammar for [relationships with `-en`](grammar.md#relationships-instead-of-possession), [questions with `-am`](grammar.md#directional-questions-with--am), and [perspectives with `-an`](grammar.md#perspectives-with--an).
 
 ## Combining suffixes
 
 Default predicate order: **root → derivation → aspect → negation → modality → evidence → question**. `-en` and `-an` have separate relational and perspectival functions, outside this predicate template; `-am` may instead mark another element.
 
-`rangilomir` — inferred to be possibly arising now. Aspect is not tense; evidence is not certainty. Negation, counteraction, opposition, undoing, and absence have distinct meanings.
+`rangilomir` — inferred to be possibly arising now. Aspect is not tense; evidence is not certainty. A semantic opposite is not necessarily the logical complement, and not every root has one.

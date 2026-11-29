@@ -57,53 +57,11 @@ Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create c
 
 **Core inventory: 24 roots + 14 suffixes + 4 bracket markers = 42 morphemes.** See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
 
-Roots can serve different grammatical functions according to construction. `pas` and `sot` name visual and auditory modalities; compounds with `saam` express seeing and hearing, without implying intentional listening.
-
-Pali heritage is recorded in [vocabulary](vocabulary.md): `pas` from *passati* (sees), `sot` from *sota* (ear, hearing faculty), `muul` from *mūla* (source), and `hat` from *āhata* (affected, stricken). The directional glyphs `muul` and `hat` form a vertically reflected pair.
-
 ## 5. Grammar
 
-### Clauses and brackets
+See the [grammar reference](grammar.md) for rules and examples, including [spoken chaining](grammar.md#nested-expressions-and-spoken-chaining) and [perspectives](grammar.md#perspectives-with--an).
 
-Normal order is **Subject – Object – Process (SOV)**. Understood participants may be omitted; a process need not have an agent. Bare predicates leave tense and aspect to context. `kren` expresses a contributing condition, not necessarily a sole or sufficient cause. `Tok!` means “Yes!” or “Indeed!” as well as retaining the process meaning “do, act.”
-
-There are no native personal pronouns, grammatical person or gender, possessive grammar, articles, agreement markers or irregular conjugations/declensions. Use names or omission; titles and honorific hierarchies are avoided. An unrestricted equative copula is avoided in favor of behavior, experience, function or conventional designation, without forbidding accurate descriptions of properties or social and legal relationships.
-
-Write `[ … ]` (`ka … tu`) around borrowed material and `( … )` (`sha … lo`) around a native expression to be used as one unit. Borrowed material is not parsed as Treenmun; native groups are parsed internally and can nest. Write the boundaries of every borrowing and explicit group, but pronounce their bracket words only when needed for clarity.
-
-Postfix grouping lets one result feed into the next expression: `(([music] sotsaamen) [joy] krenen) tsenil.` In speech, omit predictable opening markers in a chain and use `lo` to complete each unit. Say `sha` when starting a separate branch, or use full delimiters if the shortened form is ambiguous. See [spoken chaining](grammar.md#nested-expressions-and-spoken-chaining).
-
-### Relationships and forward roles
-
-**A B Root-en** considers participants together through the root’s process. `-en` is neutral about direction, ownership, identity, inherent qualities, tense, aspect, duration and habituality. It constructs a relationship, not a noun, adjective, adverb or selected participant; participants need not be literal actor/object arguments. Context supplies unstated connections without asserting an inherent or direct connection.
-
-**`muul` = source; `hat` = affected.** Place either immediately **before the following participant**: scope runs forwards over that participant, including an entire `[ … ]` borrowing or `( … )` group, never backwards.
-
-> Hat [Leo] muul [smoking] dreken.
-
-Leo is affected and smoking is a source within the harm relationship. `-en` itself stays neutral; marking one role assigns no role to the others. A source need not be exclusive, intentional or sufficient; an affected participant need not be conscious, passive or harmed.
-
-An independent `muul` predicate requires an explicit sentence boundary, rather than running into a following participant:
-
-> [Leo] muul. [smoking] dreken.
-
-A following process applies to the relationship as a whole: **(A B Root-en) Process**. Aspect on that process does not add aspect to the relationship itself. See [grammar](grammar.md) for relational constructions and examples.
-
-### Endings and inquiry
-
-All suffixes are optional. Aspect is not tense; evidence markers state a claim’s basis, not certainty. Logical negation, counteraction, semantic opposition, undoing effects and absence are distinct; not every root has an unambiguous opposite. See [suffixes](suffixes.md) for the complete inventory and default ordering.
-
-`-am` requests information or clarification about its marked element without introducing an unknown participant. It can follow roots, compounds, names, aspect-marked processes and relational forms. After a closing delimiter, it scopes over the whole borrowing or group: `[music]am` or `([music] sotsaamen)am`. With the closing word spoken, use `tuam` or `loam`. Omission supplies no question by itself; separate basic “who/what/which” words are unnecessary.
-
-### Perspectives with -an
-
-**Expression + Root-an + perspective focus** means “view this concept, process, or relationship through the root’s lens.” `muulan` views through a source, `hatan` through the affected, `lenan` through movement, `kanan` through eating, and `maakan` through creation. A lens is non-exclusive and does not itself assert causation, means, or consequence: “because / because of” can translate `muulan` contextually, but `hatan` does not inherently mean “therefore.”
-
-`-en` constructs a relationship; `muul`/`hat` before participants accent their roles; `-an` selects a perspective. See [grammar](grammar.md#perspectives-with--an) for examples. A simple perspective ends at the sentence boundary; parentheses make nested scope explicit. Suffix interactions need further rules.
-
-### Open grammar limits
-
-Generalized stacked-suffix scope and ordering; participant selection, more than two explicit relational participants and other suffixes on relational roots; multiple inquiry markers and nested inquiry scope; detailed nominalization and argument structure; location, quantification and time reference; and borrowing-delimiter escaping/nesting remain unspecified. Precise property/designation constructions and explicit ethical vocabulary for karma and consequences also need development.
+Still open: argument structure and nominalization; participant selection and larger relationships; suffix stacking and question scope; location, quantity, and time reference; escaping or nesting borrowing delimiters; precise designation and ethical vocabulary.
 
 <a id="10-writing-system"></a>
 

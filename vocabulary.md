@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Suffixes](suffixes.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
 
-Twenty-four roots describe processes, concepts, modalities, and relational roles. Meanings are flexible: `mun` can mean thought or thinking.
+Roots are flexible: `mun` can mean thought or thinking.
 
 ## Roots
 
@@ -33,11 +33,7 @@ Twenty-four roots describe processes, concepts, modalities, and relational roles
 | ![tram](svg/tram.svg) | `tram` | transport, convey | International; compare English and French *tram*. The Treenmun sense is not limited to rail transport. |
 | ![lang](svg/lang.svg) | `lang` | language, sign system | International; compare English *language* and French *langue*. |
 
-- **`Tok!`** affirms a question or statement: “Yes!” / “Indeed!”
-- `kren` expresses contribution, not necessarily sole or sufficient cause.
-- `pas` and `sot` are modalities; `passaam` and `sotsaam` express perception. Hearing does not imply intentional listening.
-- `shen` (cease) differs from `suun` (relieve suffering).
-- `muul` and `hat` precede the participant they accent, with forward scope only; see [directional roles](grammar.md#directional-roles-muul-and-hat).
+`kren` marks contribution, not necessarily sole or sufficient cause. See [directional roles](grammar.md#directional-roles-muul-and-hat) for how `muul` and `hat` mark participants.
 
 ## Bracket markers
 
@@ -60,12 +56,8 @@ Compounds are head-final: earlier roots specify the final root. Their signs are 
 | ![munrang](svg/munrang.svg) | `munrang` | thought-arising | invented from scratch; `mun` + `rang` |
 | ![tokkren](svg/tokkren.svg) | `tokkren` | action-conditioning | invented from scratch; `tok` + `kren` |
 | ![passaam](svg/passaam.svg) | `passaam` | perceive visually, see | `pas` (Pali-derived) + `saam` (invented from scratch) |
-| ![sotsaam](svg/sotsaam.svg) | `sotsaam` | perceive auditorily, hear | `sot` (Pali-derived) + `saam` (invented from scratch) |
+| ![sotsaam](svg/sotsaam.svg) | `sotsaam` | hear, without implying intentional listening | `sot` (Pali-derived) + `saam` (invented from scratch) |
 
 ## Etymology and heritage
 
-Borrowed roots retain their source forms or international parallels, meanings, and adaptations above. Preserve each borrowing’s source language, original spelling/script, transliteration, meaning, adaptations, and references where known. Compounds record their constituent roots.
-
-## Reading native words
-
-Roots are monosyllabic; doubled vowels mark length. Stress falls on the first syllable. See [phonology](treenmun.md#3-phonology) for sound rules and [radicals](radicals/README.md) for graphical components.
+For borrowings, preserve source language, spelling or script, transliteration, meaning, adaptations, and references where known. See [phonology](treenmun.md#3-phonology) for sound rules.
