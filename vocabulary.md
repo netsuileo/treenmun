@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Selectors](selectors.md) · [Suffixes](suffixes.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
 
-Roots are flexible: `mun` can mean thought or thinking.
+Roots are flexible: `mun` can mean “thought” or “think,” depending on context. No nominalizer is needed to use a native form as a participant.
 
 ## Roots
 
@@ -33,14 +33,14 @@ Roots are flexible: `mun` can mean thought or thinking.
 | ![tram](svg/tram.svg) | `tram` | transport, convey | International; compare English and French *tram*. The Treenmun sense is not limited to rail transport. |
 | ![lang](svg/lang.svg) | `lang` | language, sign system | International; compare English *language* and French *langue*. |
 | ![nim](svg/nim.svg) | `nim` | notice, register without necessarily attending deliberately | invented from scratch |
-| ![duuk](svg/duuk.svg) | `duuk` | be in pain or distress | Pali **dukkha** — suffering, distress; shortened to one syllable with a long `uu` |
+| ![duuk](svg/duuk.svg) | `duuk` | be in pain or distress; pain, distress | Pali **dukkha** — suffering, distress; shortened to one syllable with a long `uu` |
 | ![hep](svg/hep.svg) | `hep` | help someone do something | English **help** — assist; `l` dropped to leave a single final consonant. |
 | ![pel](svg/pel.svg) | `pel` | request an act or an item | invented from scratch |
 | ![gem](svg/gem.svg) | `gem` | agree to, consent to a particular act | invented from scratch |
 | ![dap](svg/dap.svg) | `dap` | decline, refuse a proposal | invented from scratch |
 | ![rin](svg/rin.svg) | `rin` | remember, recall | invented from scratch |
 | ![dom](svg/dom.svg) | `dom` | be at a place | Slavic; compare Polish **dom** and Russian **дом** (*dom*) — house, home. Treenmun generalizes the sense beyond being at home. |
-| ![huum](svg/huum.svg) | `huum` | breathe | invented from scratch |
+| ![huum](svg/huum.svg) | `huum` | breathe, breath | invented from scratch |
 | ![ves](svg/ves.svg) | `ves` | touch, make contact | invented from scratch |
 | ![zim](svg/zim.svg) | `zim` | recognize, identify | invented from scratch |
 | ![guun](svg/guun.svg) | `guun` | wait for | invented from scratch |
@@ -70,6 +70,8 @@ Independent CV markers are written as brackets (or their glyphs). Pronounce them
 | ![tu](svg/tu.svg) | `]` | `tu` | close borrowed material | invented from scratch |
 | ![sha](svg/sha.svg) | `(` | `sha` | open a Treenmun expression group | invented from scratch |
 | ![lo](svg/lo.svg) | `)` | `lo` | close an expression group | invented from scratch |
+
+The spoken punctuation forms `ey` (sentence dot) and `ye` (explicit word break) are outside the 65-item core inventory. See [word and sentence boundaries](grammar.md#word-and-sentence-boundaries).
 
 ## Compounds
 

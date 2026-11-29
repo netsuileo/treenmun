@@ -155,8 +155,9 @@ def bracket(written):
 
 def render_text(text):
     rendered = []
-    end = ('<svg class="glyph sentence-end" viewBox="0 0 20 80" role="img" aria-label="Sentence end" '
-           'focusable="false"><circle cx="10" cy="40" r="4" fill="currentColor" stroke="none"></circle></svg>')
+    separator = ('<svg class="glyph word-separator" viewBox="0 0 20 80" role="img" '
+                 'aria-label="Word boundary, spoken ye" focusable="false"><title>Word boundary · ye</title>'
+                 '<use href="#tm-ye-separator"></use></svg>')
     depth = 0
     for match in re.finditer(r"\[([^\[\]]*)\](am\b)?|\)am\b|[A-Za-z]+|[^\w\s]", text):
         token = match[0]
@@ -172,8 +173,14 @@ def render_text(text):
             rendered.append(bracket(token))
         elif token in ("[", "]"):
             raise ValueError(f"Unmatched or nested borrowing bracket in {text!r}")
+        elif token == "|":
+            rendered.append(separator)
         elif token in ".?!":
             if rendered:
+                label = "Sentence dot; optionally spoken ey" if token == "." else "Sentence end"
+                end = (f'<svg class="glyph sentence-end" viewBox="0 0 20 80" role="img" aria-label="{label}" '
+                       f'focusable="false"><title>{label}</title>'
+                       '<circle cx="10" cy="40" r="4" fill="currentColor" stroke="none"></circle></svg>')
                 rendered[-1] = f'<span class="sentence-tail">{rendered[-1]}{end}</span>'
         elif token.isalpha():
             rendered.append(native(token))

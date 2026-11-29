@@ -21,10 +21,10 @@
     "explanation": "Kush keeps a dot and adds a slash. Nil has the slash alone."
   },
   {
-    "prompt": "Which clause uses the default order for ‘Anna eats bread’ and names both participants?",
-    "answer": "[Anna] mok [bread].",
-    "distractors": ["[bread] mok [Anna].", "[Anna] [bread] mok.", "Mok [Anna] [bread]."],
-    "explanation": "Put the eater before the process mok and the food after it. Swapping the two borrowings reverses who is eating what."
+    "prompt": "Which clause uses the default order for ‘Sound contributes to thought’ and names both participants?",
+    "answer": "Sot kren mun.",
+    "distractors": ["Mun kren sot.", "Sot mun kren.", "Kren sot mun."],
+    "explanation": "Sot is the subject, kren is the process, and mun is the object. Both native participants are bare roots; neither needs a noun marker."
   },
   {
     "prompt": "In ‘[Anna] dom [the station]. Guunil [the train].’, how do we know Anna is the one waiting?",
@@ -33,13 +33,13 @@
     "explanation": "Dom means ‘be at a place’ and comes before the location. The second clause omits Anna, leaving process–object. The ending -il marks ongoing waiting, not person agreement."
   },
   {
-    "prompt": "The bread is already understood. Which clause says Anna eats without naming the food?",
-    "answer": "[Anna] mok.",
-    "distractors": ["Mok [bread].", "[Anna] mok [bread].", "Mok."],
-    "explanation": "Omitting the object leaves subject–process. Mok [bread] omits the subject instead, while Mok alone names neither participant."
+    "prompt": "The sound is already understood. Which clause says Anna is hearing without naming what she hears?",
+    "answer": "[Anna] sotsaamil.",
+    "distractors": ["Sotsaamil sot.", "[Anna] sotsaamil sot.", "Sotsaamil."],
+    "explanation": "Omitting the object leaves subject–process. Sotsaamil sot omits the listener instead, while Sotsaamil alone names neither participant."
   },
   {
-    "prompt": "What timing does the bare predicate in ‘[fear] rang.’ specify on its own?",
+    "prompt": "What timing does the bare predicate in ‘Mun rang.’ specify on its own?",
     "answer": "Neither tense nor aspect is specified.",
     "distractors": ["The arising is necessarily ongoing.", "The arising is necessarily complete.", "The arising is necessarily in the future."],
     "explanation": "Rang names the process of arising. Context can locate it in time; a speaker can add -il or -at to make aspect explicit."
@@ -93,10 +93,10 @@
     "explanation": "-um marks absence. Negating a claim (-ek), preventing a process (-ov), and naming a defined opposite (-er) are distinct operations."
   },
   {
-    "prompt": "Which spoken sequence gives every delimiter in ([Anna] sotsaamen [music])?",
-    "answer": "sha ka Anna tu sotsaamen ka music tu lo",
-    "distractors": ["sha ka Anna tu sotsaamen ka music lo tu", "ka Anna tu sha sotsaamen ka music tu lo", "sha ka Anna tu sotsaamen lo ka music tu"],
-    "explanation": "Sha and lo enclose the entire relation. Each ka … tu pair encloses only one borrowed label, with sotsaamen between the two borrowings."
+    "prompt": "Which spoken sequence gives every delimiter in ([Anna] sotsaamen sot)?",
+    "answer": "sha ka Anna tu sotsaamen sot lo",
+    "distractors": ["sha ka Anna tu sotsaamen ka sot tu lo", "ka Anna tu sha sotsaamen sot lo", "sha ka Anna tu sotsaamen lo sot"],
+    "explanation": "Sha and lo enclose the entire relation. Ka and tu enclose only the borrowed name Anna; sot is a native word."
   },
   {
     "prompt": "A speaker can tell from pauses where a borrowed name ends. What happens to its square brackets?",
@@ -117,19 +117,19 @@
     "explanation": "Bracketing lets a label keep its own script and sounds without parsing its internal grammar as Treenmun. It is not an ethical judgment on the label."
   },
   {
-    "prompt": "You know which music is playing and want to ask who is hearing it now. Which question targets the listener?",
-    "answer": "[person]am sotsaamil [music]?",
-    "distractors": ["[person] sotsaamil [music]am?", "[person] sotsaamilam [music]?", "Sotsaamilam [music]?"],
+    "prompt": "You know which sound is being made and want to ask who is hearing it now. Which question targets the listener?",
+    "answer": "[person]am sotsaamil sot?",
+    "distractors": ["[person] sotsaamil sotam?", "[person] sotsaamilam sot?", "Sotsaamilam sot?"],
     "explanation": "Attach -am to the participant you want identified. Omitting the listener leaves the listener implicit; it does not turn a predicate question into ‘who?’"
   },
   {
-    "prompt": "Compare ‘Sotsaamil [music]am?’ with ‘Sotsaamilam [music]?’ What does only the first ask?",
-    "answer": "What music is being heard now?",
-    "distractors": ["Is music being heard now?", "Who is hearing the music now?", "Has the hearing already finished?"],
-    "explanation": "Both have ongoing -il. In the first, -am targets the borrowed label; in the second, it targets the ongoing process."
+    "prompt": "Compare ‘Sotsaamil sotam?’ with ‘Sotsaamilam sot?’ What does only the first ask?",
+    "answer": "What sound is being heard now?",
+    "distractors": ["Is a sound being heard now?", "Who is hearing the sound now?", "Has the hearing already finished?"],
+    "explanation": "Both have ongoing -il. In the first, -am targets the native participant sot; in the second, it targets the ongoing process."
   },
   {
-    "prompt": "When all delimiters are spoken, how does ([music] sotsaamen)am end?",
+    "prompt": "When all delimiters are spoken, how does (sot sotsaamen)am end?",
     "answer": "sotsaamen loam",
     "distractors": ["sotsaamen tuam", "sotsaamenam lo", "sotsaamen lo tu"],
     "explanation": "The questioned element is the whole parenthesized group, so -am attaches to closing lo. Tuam would correspond to ]am on a borrowing."
@@ -141,15 +141,15 @@
     "explanation": "Lum-en constructs a relationship through drinking. The drinker may remain implicit, and -en does not specify possession or ongoing aspect."
   },
   {
-    "prompt": "In ‘[music] sotsaamen’, what does putting the only explicit participant before the relation word tell you about its role?",
-    "answer": "Music participates in a hearing relationship; its role is not marked.",
-    "distractors": ["Music must be the hearer because it comes first.", "Music must be the source because no other participant is named.", "Music must follow sotsaamen to be part of the relationship."],
+    "prompt": "In ‘sot sotsaamen’, what does putting the only explicit participant before the relation word tell you about its role?",
+    "answer": "Sound participates in a hearing relationship; its role is not marked.",
+    "distractors": ["Sound must be the hearer because it comes first.", "Sound must be the source because no other participant is named.", "Sound must follow sotsaamen to be part of the relationship."],
     "explanation": "A lone participant may precede Root-en without being assigned a role. Sotsaamen is a relationship word, not the ordinary process sotsaam."
   },
   {
-    "prompt": "In ‘([music] sotsaamen) suunil.’, what is explicitly marked as ongoing?",
+    "prompt": "In ‘(sot sotsaamen) suunil.’, what is explicitly marked as ongoing?",
     "answer": "The relief of suffering.",
-    "distractors": ["The hearing alone.", "Both hearing and relief independently.", "The production of the music."],
+    "distractors": ["The hearing alone.", "Both hearing and relief independently.", "The production of the sound."],
     "explanation": "The hearing relationship is grouped as one unit. The outer process suun takes -il; that ending does not reach back into the group."
   },
   {
@@ -165,9 +165,9 @@
     "explanation": "Hat marks only the immediately following participant. A source might be inferred from context, but marking Leo does not assign the opposite role to smoking."
   },
   {
-    "prompt": "In ‘Muul ([music] sotsaamen) krenen hat [Leo].’, what falls within the source marker’s scope?",
+    "prompt": "In ‘Muul (sot sotsaamen) krenen hat [Leo].’, what falls within the source marker’s scope?",
     "answer": "The whole grouped hearing relationship.",
-    "distractors": ["The borrowed music label alone.", "Leo alone.", "The outer conditioning relationship expressed by krenen."],
+    "distractors": ["The word sot alone.", "Leo alone.", "The outer conditioning relationship expressed by krenen."],
     "explanation": "The next participant after muul is a parenthesized group, so it is marked as a unit. Hat introduces a separate affected participant after the group ends."
   },
   {
@@ -183,9 +183,9 @@
     "explanation": "Mok-an introduces eating as the lens, followed by bread as its focus. Mok-en would construct a relationship rather than introduce a perspective."
   },
   {
-    "prompt": "In ‘[fear] tsenil muulan ([breath] treenen).’, which interpretation keeps the perspective non-exclusive?",
-    "answer": "The change in fear is viewed through mindful attention to breath as a source.",
-    "distractors": ["Mindful attention to breath is asserted to be the only possible cause.", "The change in fear is viewed through attention to breath as the affected participant.", "Fear is asserted to be the source of mindful attention to breath."],
+    "prompt": "In ‘Mun tsenil muulan (huum treenen).’, which interpretation keeps the perspective non-exclusive?",
+    "answer": "The change in thinking is viewed through mindful attention to breathing as a source.",
+    "distractors": ["Mindful attention to breathing is asserted to be the only possible cause.", "The change in thinking is viewed through attention to breathing as the affected participant.", "Thinking is asserted to be the source of mindful attention to breathing."],
     "explanation": "Muulan selects a source lens on the change, with the grouped relationship as focus. It can suggest ‘because of’ in context without ruling out other sources or lenses."
   },
   {
@@ -229,5 +229,29 @@
     "answer": "suun",
     "distractors": ["hep", "duuk", "drek"],
     "explanation": "Suun names relief of suffering. Helping with a task (hep) may bring relief, but does not itself say that distress is eased."
+  },
+  {
+    "prompt": "How can you say ‘Mun rang. Mun shen.’ aloud without pausing between the sentences?",
+    "answer": "mun rang ey mun shen",
+    "distractors": ["mun rang ye mun shen", "mun ye rang mun shen", "mun rang lo mun shen"],
+    "explanation": "Optional ey, a short e followed by a y glide, can be said at the sentence dot instead of pausing. The dot stays a dot in writing."
+  },
+  {
+    "prompt": "You mean ‘A thought arises’, not the compound munrang. Pauses or intonation aren’t enough to make the word break clear. What can you say?",
+    "answer": "mun ye rang",
+    "distractors": ["mun ey rang", "munrang", "mun lo rang"],
+    "explanation": "Ye separates native words without ending the sentence or turning mun into a noun. The single compound munrang means ‘thought-arising’."
+  },
+  {
+    "prompt": "If you need to show the spoken word break in ‘mun ye rang’ in writing, which form uses the rare written separator?",
+    "answer": "Mun | rang.",
+    "distractors": ["Mun. Rang.", "Mun ye rang.", "Mun-rang."],
+    "explanation": "The romanized separator is a spaced vertical stroke, and the script uses the same single stroke. A dot ends a sentence instead."
+  },
+  {
+    "prompt": "In ‘Mun rang.’, what makes mun a participant?",
+    "answer": "Its position and the context; no noun marker is required.",
+    "distractors": ["An unspoken ye marks it as a noun.", "The sentence dot makes the first word a noun.", "An optional ey must follow it to mark its part of speech."],
+    "explanation": "A bare root can be a participant or a process. Ye and ey clarify boundaries; neither marks part of speech or is a core morpheme."
   }
 ]

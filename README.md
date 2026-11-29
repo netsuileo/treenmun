@@ -10,14 +10,15 @@ Treenmun is a Buddhist-inspired constructed language for reflection, meditation,
 - Distinguish observation from inference, and use `-an` to consider a phenomenon from different perspectives.
 - Borrow words from any language inside `[ … ]` (`ka … tu`), and group Treenmun expressions with `( … )` (`sha … lo`). Say the bracket words only when needed for clarity.
 - Use subject–process–object (SVO) as the default clause order, with regular grammatical endings.
+- Separate written words with spaces and signal spoken boundaries with pauses or intonation. Say `ye` if a word break is unclear, or `ey` to voice a sentence dot. See [word and sentence boundaries](grammar.md#word-and-sentence-boundaries).
 
 
 ## A small example
 
 ```text
-[fear] rang.    Fear arises.
-[fear] tsen.    Fear changes.
-[fear] shen.    Fear ceases.
+Mun rang.    A thought arises.
+Mun tsen.    The thought changes.
+Mun shen.    The thought ceases.
 ```
 
 `[Anna] huumil.` means “Anna is breathing.” The [sign for `huum`](svg/huum.svg) means “breathe”; the ending `-il` marks the process as ongoing.

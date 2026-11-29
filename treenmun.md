@@ -53,9 +53,11 @@ Compounds are head-final: earlier roots specify the final root. Native words con
 
 Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create consonant sequences (`munrang`, `tokkren`); no linking vowel, simplification or compound restriction has been adopted.
 
+Spaces signal written word boundaries; pauses and intonation signal spoken ones. If a spoken word break would be unclear, say `ye` (as in `mun ye rang`, not `munrang`). The ordinary sentence dot may be voiced as `ey`, pronounced with short `e` followed by the glide `y`. Neither form is a root, suffix, or part-of-speech marker.
+
 ## 4. Vocabulary
 
-**Core inventory: 42 roots + 5 selectors + 14 suffixes + 4 bracket markers = 65 morphemes.** The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
+**Core inventory: 42 roots + 5 selectors + 14 suffixes + 4 bracket markers = 65 morphemes and their corresponding signs.** Punctuation, including the boundary marks voiced as `ey` and `ye`, is not counted. The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
 
 ## 5. Grammar
 
@@ -63,13 +65,15 @@ Clauses default to **Subject – Process – Object**; an omitted participant le
 
 See the [grammar reference](grammar.md) for rules and examples, including [spoken chaining](grammar.md#nested-expressions-and-spoken-chaining) and [perspectives](grammar.md#perspectives-with--an).
 
-Still open: argument structure and nominalization; participant selection and larger relationships; suffix stacking and question scope; location, quantity, and time reference; escaping or nesting borrowing delimiters; precise designation and ethical vocabulary.
+There is no nominalizer. Roots and compounds can serve as participants without a change of form, and grouping can make a whole expression one unit without turning it into a noun.
+
+Still open: argument structure; participant selection and larger relationships; suffix stacking and question scope; location, quantity, and time reference; escaping or nesting borrowing delimiters; precise designation and ethical vocabulary.
 
 <a id="10-writing-system"></a>
 
 ## 6. Writing system
 
-Treenmun supports logographic signs for roots and endings alongside phonetic notation. Latin romanization currently supplies the latter; a dedicated phonetic script is not yet designed. Scripts may mix, and borrowed expressions may retain their script. Romanization uses `[ ]` for borrowing and `( )` for expression grouping; logographs use corner and curved bracket signs, respectively. Signs retain their identity when pronunciations change; exact digital outlines may be refined.
+Treenmun supports logographic signs for roots and endings alongside phonetic notation. Latin romanization currently supplies the latter; a dedicated phonetic script is not yet designed. Scripts may mix, and borrowed expressions may retain their script. Romanization uses `[ ]` for borrowing and `( )` for expression grouping; logographs use corner and curved bracket signs, respectively. Preserve romanized punctuation where needed, including the ordinary sentence dot `.`. The explicit word separator is rarely needed in writing: when used, write ` | ` with spaces around it. The script uses the same [vertical stroke](svg/ye.svg). Signs retain their identity when pronunciations change; exact digital outlines may be refined.
 
 ### Design rules
 
