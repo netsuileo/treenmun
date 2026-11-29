@@ -53,7 +53,7 @@ Compounds are head-final: earlier roots specify the final root. Native words con
 
 Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create consonant sequences (`munrang`, `tokkren`); no linking vowel, simplification or compound restriction has been adopted.
 
-Spaces signal written word boundaries; pauses and intonation signal spoken ones. If a spoken word break would be unclear, say `ye` (as in `mun ye rang`, not `munrang`). The ordinary sentence dot may be voiced as `ey`, pronounced with short `e` followed by the glide `y`. Neither form is a root, suffix, or part-of-speech marker.
+Spaces signal written word boundaries; pauses and intonation signal spoken ones. If a spoken word break would be unclear, say `ye` (as in `mun ye rang`, not `munrang`). The ordinary [sentence dot](svg/ey.svg) may be voiced as `ey`, pronounced with short `e` followed by the glide `y`. Neither form is a root, suffix, or part-of-speech marker.
 
 ## 4. Vocabulary
 

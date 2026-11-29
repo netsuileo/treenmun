@@ -71,7 +71,7 @@ Independent CV markers are written as brackets (or their glyphs). Pronounce them
 | ![sha](svg/sha.svg) | `(` | `sha` | open a Treenmun expression group | invented from scratch |
 | ![lo](svg/lo.svg) | `)` | `lo` | close an expression group | invented from scratch |
 
-The spoken punctuation forms `ey` (sentence dot) and `ye` (explicit word break) are outside the 65-item core inventory. See [word and sentence boundaries](grammar.md#word-and-sentence-boundaries).
+The spoken punctuation forms [`ey`](svg/ey.svg) (sentence dot) and [`ye`](svg/ye.svg) (explicit word break) are outside the 65-item core inventory. See [word and sentence boundaries](grammar.md#word-and-sentence-boundaries).
 
 ## Compounds
 

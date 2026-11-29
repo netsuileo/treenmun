@@ -180,7 +180,7 @@ def render_text(text):
                 label = "Sentence dot; optionally spoken ey" if token == "." else "Sentence end"
                 end = (f'<svg class="glyph sentence-end" viewBox="0 0 20 80" role="img" aria-label="{label}" '
                        f'focusable="false"><title>{label}</title>'
-                       '<circle cx="10" cy="40" r="4" fill="currentColor" stroke="none"></circle></svg>')
+                       '<use href="#tm-ey-dot"></use></svg>')
                 rendered[-1] = f'<span class="sentence-tail">{rendered[-1]}{end}</span>'
         elif token.isalpha():
             rendered.append(native(token))
