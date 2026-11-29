@@ -9,7 +9,7 @@ Treenmun is a Buddhist-inspired constructed language for reflection, meditation,
 - Describe processes rather than fixed identities, and relationships rather than ownership.
 - Distinguish observation from inference, and use `-an` to consider a phenomenon from different perspectives.
 - Borrow words from any language inside `[ … ]` (`ka … tu`), and group Treenmun expressions with `( … )` (`sha … lo`). Say the bracket words only when needed for clarity.
-- Use predominantly subject–object–process word order and regular grammatical endings.
+- Use subject–process–object (SVO) as the default clause order, with regular grammatical endings.
 
 
 ## A small example

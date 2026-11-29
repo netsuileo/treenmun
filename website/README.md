@@ -12,7 +12,7 @@ python3 website/build.py
 
 Requires Python 3.9+ and no packages. The builder reads `../vocabulary.md`, `../selectors.md`, the design inventories, `../svg/`, and the templates in `content/`. It writes `index.html`, `reading.html`, and `training.html`, and syncs `assets/glyphs/`; edit the sources rather than those outputs.
 
-- `build.py`: homepage copy and rendering. For example, `[Anna] huumil.` (“Anna is breathing”) renders the borrowed name in brackets, followed by the signs for `huum` and `-il`.
+- `build.py`: homepage copy and rendering. For example, `[Anna] kanil [bread].` (“Anna is eating bread”) renders the borrowed subject, the signs for `kan` and `-il`, then the borrowed object.
 - Root vocabulary cards follow the order in `../vocabulary.md`. To publish a signed root, link its `svg/<root>.svg` in the root table, add the matching entry to `../root-designs.json`, and place the standalone artwork in `../svg/`. The builder uses the inventory to recognize roots in examples; no separate website word list is needed.
 - The guide and trainer use the `## Selectors` table in `../selectors.md`, in table order. Each row links a 60 × 80 `svg/selector-<form>.svg` whose `<defs>` exports `word-<form>`.
 - `content/grammar.html`: grammar text and examples (`data-treenmun`, `data-roman`, `data-english`).

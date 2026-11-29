@@ -52,7 +52,7 @@ Roots are flexible: `mun` can mean thought or thinking.
 | ![gos](svg/gos.svg) | `gos` | meet, encounter one another | invented from scratch |
 
 
-`[Leo] duuk.` means “Leo is hurting”; unlike `drek` (cause harm), `duuk` does not identify a source. `dap` describes an actual refusal, whereas `gemek` (not consent) does not say whether anyone was asked. `[Anna] [station] dom.` means “Anna is at the station”; `dom` is an ordinary predicate, not a position marker.
+`[Leo] duuk.` means “Leo is hurting”; unlike `drek` (cause harm), `duuk` does not identify a source. `dap` describes an actual refusal, whereas `gemek` (not consent) does not say whether anyone was asked. `[Anna] dom [station].` means “Anna is at the station”; `dom` is an ordinary predicate, not a position marker.
 
 `kren` marks contribution, not necessarily sole or sufficient cause. See [directional roles](grammar.md#directional-roles-muul-and-hat) for how `muul` and `hat` mark participants.
 

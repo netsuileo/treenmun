@@ -22,15 +22,21 @@
   },
   {
     "prompt": "Which clause uses the default order for ‘Anna eats bread’ and names both participants?",
-    "answer": "[Anna] [bread] kan.",
-    "distractors": ["[bread] [Anna] kan.", "[Anna] kan [bread].", "Kan [Anna] [bread]."],
-    "explanation": "Put the eater first, the food second, and the process kan last. Swapping the two borrowings changes who is eating what."
+    "answer": "[Anna] kan [bread].",
+    "distractors": ["[bread] kan [Anna].", "[Anna] [bread] kan.", "Kan [Anna] [bread]."],
+    "explanation": "Put the eater before the process kan and the food after it. Swapping the two borrowings reverses who is eating what."
   },
   {
-    "prompt": "In ‘[Anna] [the station] dom. [the train] guunil.’, how do we know Anna is the one waiting?",
+    "prompt": "In ‘[Anna] dom [the station]. Guunil [the train].’, how do we know Anna is the one waiting?",
     "answer": "The preceding clause supplies the participant by context.",
     "distractors": ["The ending -il agrees with Anna.", "The root dom is a pronoun referring back to Anna.", "The brackets around the train mark Anna as its owner."],
-    "explanation": "Dom means ‘be at a place’ and ends the first clause. The second need not repeat Anna; -il marks ongoing waiting, not person agreement."
+    "explanation": "Dom means ‘be at a place’ and comes before the location. The second clause omits Anna, leaving process–object. The ending -il marks ongoing waiting, not person agreement."
+  },
+  {
+    "prompt": "The bread is already understood. Which clause says Anna eats without naming the food?",
+    "answer": "[Anna] kan.",
+    "distractors": ["Kan [bread].", "[Anna] kan [bread].", "Kan."],
+    "explanation": "Omitting the object leaves subject–process. Kan [bread] omits the subject instead, while Kan alone names neither participant."
   },
   {
     "prompt": "What timing does the bare predicate in ‘[fear] rang.’ specify on its own?",
@@ -87,10 +93,10 @@
     "explanation": "-um marks absence. Negating a claim (-ek), preventing a process (-ov), and naming a defined opposite (-er) are distinct operations."
   },
   {
-    "prompt": "Which spoken sequence gives every delimiter in ([music] sotsaamen)?",
-    "answer": "sha ka music tu sotsaamen lo",
-    "distractors": ["ka sha music lo sotsaamen tu", "sha ka music lo sotsaamen tu", "ka music tu sha sotsaamen lo"],
-    "explanation": "Sha opens the outer native group. Ka and tu enclose only the borrowed label music; lo closes the group after the relationship word."
+    "prompt": "Which spoken sequence gives every delimiter in ([Anna] sotsaamen [music])?",
+    "answer": "sha ka Anna tu sotsaamen ka music tu lo",
+    "distractors": ["sha ka Anna tu sotsaamen ka music lo tu", "ka Anna tu sha sotsaamen ka music tu lo", "sha ka Anna tu sotsaamen lo ka music tu"],
+    "explanation": "Sha and lo enclose the entire relation. Each ka … tu pair encloses only one borrowed label, with sotsaamen between the two borrowings."
   },
   {
     "prompt": "A speaker can tell from pauses where a borrowed name ends. What happens to its square brackets?",
@@ -99,10 +105,10 @@
     "explanation": "Writing shows the borrowing boundary. Speech can rely on context, pauses, or intonation, or use ka … tu when the boundary might be unclear."
   },
   {
-    "prompt": "In the shortened speech for ((A B R) (C D S) T), which marker fills the gap: ‘A B R lo ___ C D S lo T lo’?",
+    "prompt": "In the shortened speech for ((A R B) T (C S D)), which marker fills the gap: ‘A R B lo T ___ C S D lo lo’?",
     "answer": "sha",
     "distractors": ["lo", "ka", "tu"],
-    "explanation": "The first lo completes the first group. C D S starts a separate native branch, so say sha rather than relying on a predictable chained opening."
+    "explanation": "The first lo completes the left group. After T, say sha to open the independent right branch C S D. The two final lo markers close the right branch and then the outer group."
   },
   {
     "prompt": "A writer puts a multiword title in [square brackets]. What do those delimiters tell the reader?",
@@ -112,12 +118,12 @@
   },
   {
     "prompt": "You know which music is playing and want to ask who is hearing it now. Which question targets the listener?",
-    "answer": "[person]am [music] sotsaamil?",
-    "distractors": ["[person] [music]am sotsaamil?", "[person] [music] sotsaamilam?", "[music] sotsaamilam?"],
+    "answer": "[person]am sotsaamil [music]?",
+    "distractors": ["[person] sotsaamil [music]am?", "[person] sotsaamilam [music]?", "Sotsaamilam [music]?"],
     "explanation": "Attach -am to the participant you want identified. Omitting the listener leaves the listener implicit; it does not turn a predicate question into ‘who?’"
   },
   {
-    "prompt": "Compare ‘[music]am sotsaamil?’ with ‘[music] sotsaamilam?’ What does only the first ask?",
+    "prompt": "Compare ‘Sotsaamil [music]am?’ with ‘Sotsaamilam [music]?’ What does only the first ask?",
     "answer": "What music is being heard now?",
     "distractors": ["Is music being heard now?", "Who is hearing the music now?", "Has the hearing already finished?"],
     "explanation": "Both have ongoing -il. In the first, -am targets the borrowed label; in the second, it targets the ongoing process."
@@ -129,10 +135,16 @@
     "explanation": "The questioned element is the whole parenthesized group, so -am attaches to closing lo. Tuam would correspond to ]am on a borrowing."
   },
   {
-    "prompt": "Which reading of ([coffee] [anxiety] lumen) does not add an actor or an owner?",
+    "prompt": "Which reading of ([coffee] lumen [anxiety]) does not add an actor or an owner?",
     "answer": "Coffee and anxiety are considered together through drinking.",
     "distractors": ["Anxiety is the drinker of the coffee.", "Coffee possesses the anxiety.", "Someone is necessarily drinking the coffee right now."],
     "explanation": "Lum-en constructs a relationship through drinking. The drinker may remain implicit, and -en does not specify possession or ongoing aspect."
+  },
+  {
+    "prompt": "In ‘[music] sotsaamen’, what does putting the only explicit participant before the relation word tell you about its role?",
+    "answer": "Music participates in a hearing relationship; its role is not marked.",
+    "distractors": ["Music must be the hearer because it comes first.", "Music must be the source because no other participant is named.", "Music must follow sotsaamen to be part of the relationship."],
+    "explanation": "A lone participant may precede Root-en without being assigned a role. Sotsaamen is a relationship word, not the ordinary process sotsaam."
   },
   {
     "prompt": "In ‘([music] sotsaamen) suunil.’, what is explicitly marked as ongoing?",
@@ -142,18 +154,18 @@
   },
   {
     "prompt": "Which clause explicitly marks Leo as affected and smoking as a source of harm?",
-    "answer": "Hat [Leo] muul [smoking] dreken.",
-    "distractors": ["Muul [Leo] hat [smoking] dreken.", "Hat [Leo] hat [smoking] dreken.", "Muul [Leo] muul [smoking] dreken."],
-    "explanation": "Each role marker scopes forward: hat marks Leo and muul marks smoking. Dreken supplies the harmful relationship in which both participate."
+    "answer": "Hat [Leo] dreken muul [smoking].",
+    "distractors": ["Muul [Leo] dreken hat [smoking].", "Hat [Leo] dreken hat [smoking].", "Muul [Leo] dreken muul [smoking]."],
+    "explanation": "Each role marker scopes forward without moving its participant: hat marks Leo and muul marks smoking. Dreken stands between the participants and supplies the harmful relationship."
   },
   {
-    "prompt": "In ‘Hat [Leo] [smoking] dreken.’, what role does the grammar explicitly assign to smoking?",
+    "prompt": "In ‘Hat [Leo] dreken [smoking].’, what role does the grammar explicitly assign to smoking?",
     "answer": "No directional role is explicitly assigned to smoking.",
     "distractors": ["Smoking is marked as the sole source.", "Smoking is also marked as affected by hat.", "Smoking is marked as a source because Leo is affected."],
     "explanation": "Hat marks only the immediately following participant. A source might be inferred from context, but marking Leo does not assign the opposite role to smoking."
   },
   {
-    "prompt": "In ‘Muul ([music] sotsaamen) hat [Leo] krenen.’, what falls within the source marker’s scope?",
+    "prompt": "In ‘Muul ([music] sotsaamen) krenen hat [Leo].’, what falls within the source marker’s scope?",
     "answer": "The whole grouped hearing relationship.",
     "distractors": ["The borrowed music label alone.", "Leo alone.", "The outer conditioning relationship expressed by krenen."],
     "explanation": "The next participant after muul is a parenthesized group, so it is marked as a unit. Hat introduces a separate affected participant after the group ends."
@@ -161,8 +173,8 @@
   {
     "prompt": "Which wording makes muul the predicate ‘Leo is a source’, rather than a marker on smoking?",
     "answer": "[Leo] muul. [smoking] dreken.",
-    "distractors": ["[Leo] muul [smoking] dreken.", "Muul [smoking] [Leo] dreken.", "Hat [Leo] muul [smoking] dreken."],
-    "explanation": "End the first statement immediately after muul. Without that boundary, muul before [smoking] marks smoking as a source."
+    "distractors": ["[Leo] dreken muul [smoking].", "Muul [smoking] dreken [Leo].", "Hat [Leo] dreken muul [smoking]."],
+    "explanation": "End the first statement immediately after muul to use it as a predicate. Within a relationship, muul immediately before [smoking] instead marks smoking as a source."
   },
   {
     "prompt": "Complete ‘[hunger] shenil ___ [bread].’ to view the ceasing of hunger through eating bread.",

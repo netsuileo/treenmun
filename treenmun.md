@@ -8,7 +8,7 @@
 
 Treenmun is a Buddhist-inspired constructed language for mindful thinking, meditation, journaling, everyday conversation and compassionate expression. It complements ordinary languages: a small native vocabulary supplies processes and grammatical distinctions, while borrowed expressions supply other concepts.
 
-Its Sino-Tibetan-inspired aesthetic combines monosyllabic roots, regular suffixes, predominantly SOV syntax and logographic writing alongside phonetic notation. Toki Pona inspires its accessibility and minimalism.
+Its Sino-Tibetan-inspired aesthetic combines monosyllabic roots, regular suffixes, default subject–process–object (SVO) syntax and logographic writing alongside phonetic notation. Toki Pona inspires its accessibility and minimalism.
 
 - Describe processes rather than fixed identities, and relationships rather than ownership.
 - Distinguish observation, experience and inference; desire, intention, action and consequences.
@@ -59,6 +59,8 @@ Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create c
 
 ## 5. Grammar
 
+Clauses default to **Subject – Process – Object**; an omitted participant leaves its slot empty. Relationships use `A Root-en B`, with no roles assigned by position; a lone explicit participant may precede `Root-en` and stays role-neutral. `muul` and `hat` mark the following participant in place, or serve as predicates when followed by an explicit boundary. Perspectives retain `Expression Root-an Focus` order, and `-am` questions an element in place.
+
 See the [grammar reference](grammar.md) for rules and examples, including [spoken chaining](grammar.md#nested-expressions-and-spoken-chaining) and [perspectives](grammar.md#perspectives-with--an).
 
 Still open: argument structure and nominalization; participant selection and larger relationships; suffix stacking and question scope; location, quantity, and time reference; escaping or nesting borrowing delimiters; precise designation and ethical vocabulary.
@@ -74,7 +76,7 @@ Treenmun supports logographic signs for roots and endings alongside phonetic not
 | Element | Rule |
 |---|---|
 | Roots | Distinctive, preferably one to three simple strokes |
-| Suffixes | Share a lower ring and attach after a root in the next cell |
+| Suffixes | Share a lower ring and occupy the next cell after what they attach to; `-am` may follow a closing delimiter |
 | Related meanings | Reuse graphical elements |
 | Overall design | Prioritize handwriting over ornament |
 

@@ -8,14 +8,14 @@ Suffixes are optional and have the form **VC**. Their signs share a lower ring. 
 
 | Sign | Form | Function | Example |
 |---|---|---|---|
-| ![-en](svg/suffix-en.svg) | `-en` | construct a relationship | `zumen` — relationship through use |
+| ![-en](svg/suffix-en.svg) | `-en` | construct a relationship | `[Anna] zumen [tool]` — relationship between Anna and the tool through use |
 | ![-an](svg/suffix-an.svg) | `-an` | view through the root’s perspective | `zuman` — through use |
 | ![-ek](svg/suffix-ek.svg) | `-ek` | logical negation | `gemek` — not consent (not necessarily `dap`, an explicit refusal) |
 | ![-om](svg/suffix-om.svg) | `-om` | possibility | `tokom` — may / can act |
 | ![-us](svg/suffix-us.svg) | `-us` | intention | `hepus` — intend to help |
 | ![-il](svg/suffix-il.svg) | `-il` | ongoing aspect | `huumil` — currently breathing |
 | ![-at](svg/suffix-at.svg) | `-at` | completed aspect | `lomat` — received |
-| ![-am](svg/suffix-am.svg) | `-am` | inquiry towards the marked element | `numam` — sleep? |
+| ![-am](svg/suffix-am.svg) | `-am` | inquiry towards the marked element | `[Anna] kanilam [bread]?` — Is Anna eating bread? |
 | ![-ed](svg/suffix-ed.svg) | `-ed` | direct observation | `ranged` — arising, directly observed |
 | ![-ir](svg/suffix-ir.svg) | `-ir` | inference | `rangir` — arising, inferred |
 | ![-ov](svg/suffix-ov.svg) | `-ov` | counteract or prevent | `rangov` — prevent arising |

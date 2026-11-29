@@ -4,9 +4,9 @@
 
 ## Basic clauses
 
-Default order is **Subject – Object – Process**: `[Anna] [bread] kan.` — Anna eats bread. Omit participants supplied by context; a process need not have an agent. Bare predicates leave tense and aspect to context. `Tok!` means “Yes!” or “Indeed!”
+Default order is **Subject – Process – Object (SVO)**: `[Anna] kan [bread].` — Anna eats bread. Omit participants supplied by context without moving any remaining participant: `[Anna] kanil.` leaves the object implicit; `Kanil [bread].` leaves the subject implicit. A process need not have an agent. Bare predicates leave tense and aspect to context. `Tok!` means “Yes!” or “Indeed!”
 
-`[Anna] [the station] dom. [the train] guunil.` — Anna is at the station. She is waiting for the train. `dom` is the first clause’s process, not a marker on the place; the second clause leaves Anna implicit.
+`[Anna] dom [the station]. Guunil [the train].` — Anna is at the station. She is waiting for the train. `dom` is the first clause’s process, not a marker on the place; the second clause leaves Anna implicit.
 
 Treenmun has no native personal pronouns, grammatical gender, person agreement, articles, irregular conjugations or declensions, or grammatical possession. Use names when needed. Prefer descriptions of processes, functions, and relationships over unrestricted “X is Y” claims; avoid titles and honorific hierarchies.
 
@@ -23,50 +23,50 @@ Show delimiters in writing. Say them when context, pauses, or intonation aren’
 
 ### Nested expressions and spoken chaining
 
-`(([music] sotsaamen) [joy] krenen) tsenil.` — The conditioning relationship between hearing music and joy is changing.
+`(([music] sotsaamen) krenen [joy]) tsenil.` — The conditioning relationship between hearing music and joy is changing.
 
 ```text
-Full speech: sha sha ka music tu sotsaamen lo ka joy tu krenen lo tsenil.
-Chained:     ka music tu sotsaamen lo ka joy tu krenen lo tsenil.
+Full speech: sha sha ka music tu sotsaamen lo krenen ka joy tu lo tsenil.
+Chained:     ka music tu sotsaamen lo krenen ka joy tu lo tsenil.
 ```
 
-`lo` completes a unit for the next construction. Skip predictable opening `sha` markers in a chain, but say `sha` to open a separate branch: `((A B R) (C D S) T)` can be spoken `A B R lo sha C D S lo T lo`. Use full delimiters if needed.
+`lo` completes a unit for the next construction. Skip predictable opening `sha` markers in a left-branching chain, but say `sha` to open a separate right branch: `((A R B) T (C S D))` can be spoken `A R B lo T sha C S D lo lo`. Use full delimiters if needed.
 
 ## Participant groups
 
 Use **`(SELECTOR member member …)`** as one subject or object. The selector is spoken first, inside the usual `sha … lo` group; the rest of the clause keeps its ordinary order. The [selector inventory](selectors.md) distinguishes how many members satisfy a claim from whether they participate jointly.
 
-- `(sab [Anna] [Leo]) [bread] kanat.` — Anna and Leo each ate bread. They need not have shared a meal.
-- `(jom [Anna] [Leo]) [bread] kanat.` — Anna and Leo ate bread together.
+- `(sab [Anna] [Leo]) kanat [bread].` — Anna and Leo each ate bread. They need not have shared a meal.
+- `(jom [Anna] [Leo]) kanat [bread].` — Anna and Leo ate bread together.
 - `(nil [Anna] [Leo]) duuk.` — Neither is hurting. This says nothing about anyone outside the list.
 - `(kush [Anna] [Leo]) duuk.` — At least one is hurting; both might be. With `yek` instead, exactly one is hurting, but the speaker does not say which.
-- `[Anna] (yek [bread] [rice] [fruit]) tekat.` — Anna chose exactly one of bread, rice, and fruit. `yek` supplies the number; `tek` supplies the act of choosing.
+- `[Anna] tekat (yek [bread] [rice] [fruit]).` — Anna chose exactly one of bread, rice, and fruit. `yek` supplies the number; `tek` supplies the act of choosing.
 
 ## Directional questions with -am
 
-**`-am` questions the marked element**, not an omitted participant. Attach it to a word or to a closing delimiter (`]am` / `)am`, spoken `tuam` / `loam` when the bracket word is said). There are no separate basic “who,” “what,” or “which” words.
+**`-am` questions the marked element**, not an omitted participant. Attach it to a word or to a closing delimiter (`]am` / `)am`, spoken `tuam` / `loam` when the bracket word is said). The marked element stays in its usual position. There are no separate basic “who,” “what,” or “which” words.
 
 | Treenmun | English |
 |---|---|
-| `[person]am [music] sotsaamil?` | Who is currently hearing music? |
-| `[person] [music]am sotsaamil?` | What music is the person currently hearing? |
-| `[person] [music] sotsaamilam?` | Is the person currently hearing music? |
+| `[person]am sotsaamil [music]?` | Who is currently hearing music? |
+| `[person] sotsaamil [music]am?` | What music is the person currently hearing? |
+| `[person] sotsaamilam [music]?` | Is the person currently hearing music? |
 
 ## Relationships instead of possession
 
-**`A B Root-en`** considers participants together through the root or compound. Roles may be implicit and need not be literal actor/object arguments. `-en` is neutral about time, direction, possession, and identity; it does not derive a noun, adjective, or adverb.
+**`A Root-en B`** considers participants together through the root or compound. Their positions do not assign roles: the participants need not be an actor and an object. With only one explicit participant, it may occur before `Root-en` (`A Root-en`) without implying any particular role. `-en` is neutral about time, direction, possession, and identity; it does not derive a noun, adjective, or adverb.
 
-`([coffee] [anxiety] lumen) drekir.` — Harm is inferred from the relationship between coffee and anxiety through drinking. The drinker can remain implicit.
+`([coffee] lumen [anxiety]) drekir.` — Harm is inferred from the relationship between coffee and anxiety through drinking. The drinker can remain implicit.
 
 A following process applies to the grouped relationship as a whole: `([music] sotsaamen) suunil.` — Hearing music is currently relieving suffering. `-il` modifies relief, not hearing.
 
 ## Directional roles: muul and hat
 
-**`muul`** (source) and **`hat`** (affected) mark the immediately following participant, including a whole borrowing or group. `Hat [Leo] muul [smoking] dreken.` — In a harmful relationship, Leo is affected and smoking is a source.
+**`muul`** (source) and **`hat`** (affected) go immediately before the participant they mark, including a whole borrowing or group. They do not move that participant or change the order of the construction. `Hat [Leo] dreken muul [smoking].` — In a harmful relationship, Leo is affected and smoking is a source.
 
 Roles are optional and non-exclusive; marking one does not assign the opposite to others. A source need not act intentionally or be the sole cause. An affected participant need not be passive, conscious, harmed, or affected more than anyone else.
 
-To use `muul` as a predicate rather than a role marker, end the statement explicitly: `[Leo] muul. [smoking] dreken.`
+To use `muul` or `hat` as a predicate rather than a role marker, place an explicit boundary after it: `[smoking] muul. [Leo] hat.` — Smoking is a source. Leo is affected.
 
 ## Perspectives with -an
 
