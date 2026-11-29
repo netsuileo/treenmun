@@ -1,6 +1,6 @@
 # Treenmun grammar
 
-[Overview](README.md) · [Vocabulary](vocabulary.md) · [Suffixes](suffixes.md) · [Specification](treenmun.md)
+[Overview](README.md) · [Vocabulary](vocabulary.md) · [Selectors](selectors.md) · [Suffixes](suffixes.md) · [Specification](treenmun.md)
 
 ## Basic clauses
 
@@ -34,7 +34,7 @@ Chained:     ka music tu sotsaamen lo ka joy tu krenen lo tsenil.
 
 ## Participant groups
 
-Use **`(SELECTOR member member …)`** as one subject or object. The selector is spoken first, inside the usual `sha … lo` group; the rest of the clause keeps its ordinary order. The [selector inventory](vocabulary.md#selectors) distinguishes how many members satisfy a claim from whether they participate jointly.
+Use **`(SELECTOR member member …)`** as one subject or object. The selector is spoken first, inside the usual `sha … lo` group; the rest of the clause keeps its ordinary order. The [selector inventory](selectors.md) distinguishes how many members satisfy a claim from whether they participate jointly.
 
 - `(sab [Anna] [Leo]) [bread] kanat.` — Anna and Leo each ate bread. They need not have shared a meal.
 - `(jom [Anna] [Leo]) [bread] kanat.` — Anna and Leo ate bread together.

@@ -2,7 +2,7 @@
 
 *Thinking with awareness — a language for mindful reflection*
 
-[Overview](README.md) · [Vocabulary](vocabulary.md) · [Grammar](grammar.md) · [Suffixes](suffixes.md)
+[Overview](README.md) · [Vocabulary](vocabulary.md) · [Selectors](selectors.md) · [Grammar](grammar.md) · [Suffixes](suffixes.md)
 
 ## 1. Purpose
 
@@ -55,7 +55,7 @@ Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create c
 
 ## 4. Vocabulary
 
-**Core inventory: 42 roots + 5 selectors + 14 suffixes + 4 bracket markers = 65 morphemes.** The [selectors](vocabulary.md#selectors) are independent monosyllables with the same sound shape as roots; they introduce participant groups and have no logographs yet. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
+**Core inventory: 42 roots + 5 selectors + 14 suffixes + 4 bracket markers = 65 morphemes.** The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
 
 ## 5. Grammar
 
@@ -78,7 +78,7 @@ Treenmun supports logographic signs for roots and endings alongside phonetic not
 | Related meanings | Reuse graphical elements |
 | Overall design | Prioritize handwriting over ornament |
 
-Roots and bracket markers occupy **60 × 80** cells. Keep each component’s proportions: bring detached strokes closer instead of stretching an arch or loop to fill the cell. Short signs need not reach the top and bottom. Strokes are three units wide with round caps; filled dots are seven units across. A two-root compound occupies **120 × 80**, with each root unchanged.
+Roots, selectors, and bracket markers occupy **60 × 80** cells. Keep each component’s proportions: bring detached strokes closer instead of stretching an arch or loop to fill the cell. Short signs need not reach the top and bottom. Strokes are three units wide with round caps; filled dots are seven units across. A two-root compound occupies **120 × 80**, with each root unchanged.
 
 Suffixes occupy **60 × 60** cells, centered vertically beside roots in running text. Each has the same circular lower ring. The nearest edge of its upper mark sits four units from the ring, leaving the two shapes distinct.
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun selector: jom</title>
+  <desc id="description">together. An arch above a horizontal bar with two short downward legs.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-jom">
+      <path d="M12 36 A18 18 0 0 1 48 36"/>
+      <path data-radical="selector-base" d="M9 46 H51 M12 46 V54 M48 46 V54"/>
+    </g>
+  </defs>
+  <use href="#word-jom" />
+</svg>

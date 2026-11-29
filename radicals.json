@@ -24,5 +24,6 @@
   "three-rays": "<path d=\"M32 30 L44 42 M64 26 V42 M96 30 L84 42\"/>",
   "open-diamond": "<path d=\"M27 59 L64 26 L101 59 M27 69 L64 102 L101 69\"/>",
   "stem-fork": "<path d=\"M38 26 L64 46 L90 26 M64 46 V82\"/>",
-  "shallow-wave": "<path d=\"M24 64 C38 52 50 52 64 64 S90 76 104 64\"/>"
+  "shallow-wave": "<path d=\"M24 64 C38 52 50 52 64 64 S90 76 104 64\"/>",
+  "selector-base": "<path d=\"M9 46 H51 M12 46 V54 M48 46 V54\"/>"
 }

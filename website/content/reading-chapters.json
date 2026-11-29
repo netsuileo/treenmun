@@ -1,0 +1,273 @@
+[
+  {
+    "title": "The first light",
+    "grammar": [
+      "Square brackets hold a borrowed name or phrase together. Read [the kitchen window] as one place. If you need to make its edges clear aloud, say ka before the phrase and tu after it.",
+      "The usual order is subject, object, then process: in [Mara] [one lit window] nim, Mara does the noticing and the window is what she notices. In [Mara] [the kitchen window] dom, the last word means ‘be at’; the window tells us where.",
+      "Rang means ‘arise’ and len means ‘move’ or ‘go’. Neither needs an object. These bare predicates have no ending to say when something happens; here we follow the morning as it unfolds.",
+      "After Mara notices the window, [a hand at the glass] nim still describes what Mara notices. Treenmun has no personal pronoun for ‘she’. Leave Mara unstated while she is understood, and name her again when the focus shifts back from the hand.",
+      "A centered dot ends a written sentence. In native words, doubled vowels are long; stress the first syllable even after adding a root or ending. Borrowed names keep their own pronunciation."
+    ],
+    "paragraphs": [
+      "[the first light] rang. [Mara] [the kitchen window] dom.",
+      "[Mara] [one lit window] nim. [a hand at the glass] nim.",
+      "[the hand] len. [Mara] len.",
+      "[Mara] [the doorstep] dom. [the first drop] nim.",
+      "[a dark spot] rang. [Mara] [the awning] dom."
+    ],
+    "guide": [
+      "First light appears. Mara is at the kitchen window.",
+      "Mara notices one lit window. She spots a hand at the glass.",
+      "The hand moves. Mara, too, is on the move.",
+      "At the doorstep, Mara notices the first drop.",
+      "A dark spot appears. Mara is under the awning."
+    ]
+  },
+  {
+    "title": "Rain on stone",
+    "grammar": [
+      "Sot is sound; pas is sight. In sot rang, what emerges is a sound. In pas tsenil, it is the sight before Mara that is changing. The ending -il shows a process under way.",
+      "Saam means ‘experience’ or ‘feel’: [the chill] saam is about feeling the cold. In a compound, the last root gives the main meaning. Sotsaam is perception by sound, or hearing; passaam is perception by sight, or seeing.",
+      "In sotsaamil the ending belongs to the whole word: Mara is hearing the rain. Compare [the tapping] shenil: shen means ‘cease’, so the tapping is dying away, not necessarily silent yet."
+    ],
+    "paragraphs": [
+      "sot rang. [Mara] [rain on stone] sotsaamil.",
+      "[a puddle] rang. [Mara] [the lit window in the puddle] passaam.",
+      "[a drop] len. pas tsenil. [Mara] [rings of light] passaamil.",
+      "[Mara] [the chill] saam. [the tapping] shenil.",
+      "[the rain] shen. [Mara] [voices from the market] sotsaam. len."
+    ],
+    "guide": [
+      "A sound rises. From under the awning Mara can hear rain on stone.",
+      "A puddle forms. In it Mara sees the lit window.",
+      "A drop falls. The view changes before her eyes: now Mara sees rings of light.",
+      "Mara feels the chill. The tapping is dying away.",
+      "The rain stops. Mara hears voices from the market and sets off."
+    ]
+  },
+  {
+    "title": "The market opens",
+    "grammar": [
+      "Sel names a desire: [coffee] sel means Mara wants coffee. Lumus goes a step further: lum means ‘drink’, and -us says she intends to do it. It does not promise that she will.",
+      "Baal and lom describe one exchange from opposite sides. In [the baker] [a heel of bread] baal, the baker gives the bread. In [Mara] [the bread] lomat, Mara has received it. The item stays just before the process in both clauses.",
+      "The ending -at presents an action as complete. Compare the plan in [the bread] kanus with [the bread] kanat: first Mara means to eat the bread; later she has eaten it. The difference is intention versus completion, not simply future versus past."
+    ],
+    "paragraphs": [
+      "[Mara] [the market] dom. [the smell of coffee] saam. [coffee] sel.",
+      "[Mara] [coffee] lumus. [the baker] [an empty cup] baal. [Mara] [the cup] lom.",
+      "[the baker] [a heel of bread] baal. [Mara] [the bread] lomat.",
+      "[Mara] [the bread] kanus. [hot coffee in the cup] nim. [the coffee] lumil.",
+      "[the coffee] lumat. [the bread] kanat. [Mara] [the river path] len."
+    ],
+    "guide": [
+      "At the market Mara smells coffee. She wants some.",
+      "Mara means to have a coffee. The baker hands over an empty cup, and Mara takes it.",
+      "The baker hands her a heel of bread. Now Mara has the bread in hand.",
+      "Mara plans to eat the bread. She notices the hot coffee in her cup and sips it.",
+      "She finishes her coffee and eats the bread. Mara sets off along the river path."
+    ]
+  },
+  {
+    "title": "Along the river",
+    "grammar": [
+      "Ves means ‘touch’: the rail is what Mara actually puts her hand on. Treen goes beyond nim, ‘notice’: in [the current] treenil she is deliberately keeping her attention on the current.",
+      "The two claims about the water use the same process, dom, ‘be at’. Domed marks what is directly observed: the water is at the low step. Domatir marks a conclusion from the mud line: -at presents the earlier reach as complete and -ir says it is inferred. Mara did not see the high water itself.",
+      "Mun is thought. In munrang nim, rang comes last: Mara notices an arising, specifically the arising of a thought. Reverse the focus in treenmun: mun comes last, so the word names thinking done mindfully. Here it describes what Mara experiences, rather than naming the language."
+    ],
+    "paragraphs": [
+      "[Mara] [the bridge] dom. [the damp rail] ves. [the river] sotsaamil.",
+      "[the water] [the low step] domed. [Mara] [the current] treenil.",
+      "[Mara] [a line of mud on the high step] nim. [the water] [the high step] domatir.",
+      "[Mara] munrang nim. [the rain on stone] mun.",
+      "[Mara] treenmun saam. [the river] lenil. [Mara] len."
+    ],
+    "guide": [
+      "At the bridge Mara touches the damp rail. She can hear the river flowing.",
+      "The water is visibly level with the low step. Mara keeps her attention on the current.",
+      "Mara notices a line of mud on the high step. The water must have reached that step earlier.",
+      "Mara notices a thought arising. She thinks of the rain on stone.",
+      "Mara feels what it is like to think with care and attention. The river flows on. Mara goes on her way."
+    ]
+  },
+  {
+    "title": "Rooms of paper",
+    "grammar": [
+      "zim means to recognize something in front of you; rin means to recall it. The traveler recognizes the coast on the page but remembers a road that is no longer there.",
+      "Put -am on the participant you want identified. langam zim? asks ‘Which language do you recognize?’ For a borrowed participant, attach -am to the closing bracket: [the road]am rin? asks ‘Which road do you remember?’ The closing sound tu becomes tuam.",
+      "Move -am to the process and the question changes: [the road] rinam? asks ‘Do you remember the road?’ The unspoken subject is still the person being addressed. In vakilam? (‘Are you speaking?’), -am follows the ongoing ending -il."
+    ],
+    "paragraphs": [
+      "[the traveler] [the library] lenat. [footsteps] shenil. [an old map] [the reading table] dom.",
+      "[the traveler] [the coast] zim. [a road through the hills] rin. [a faded note] passaamat.",
+      "[the librarian] vak. langam zim? [the traveler] vak. [the language of the coast] zim.",
+      "[the librarian] vak. [the road]am rin? [the traveler] vak. [the old mill road] rin.",
+      "[the librarian] vak. [the mill] rinam? [the traveler] [the sound of the wheel] rin. [the name of the mill] vakat."
+    ],
+    "guide": [
+      "Mara, the traveler, went to the library. Footsteps are dying away. An old map lies on the reading table.",
+      "The traveler recognizes the coast and remembers a road through the hills. They spot a faded note.",
+      "The librarian asks, ‘Which language do you recognize?’ The traveler answers, ‘I recognize the language of the coast.’",
+      "‘Which road do you remember?’ asks the librarian. ‘The old mill road,’ says the traveler.",
+      "‘Do you remember the mill?’ asks the librarian. The traveler remembers the sound of the wheel and says the mill’s name aloud."
+    ]
+  },
+  {
+    "title": "The shape of work",
+    "grammar": [
+      "zum names using a tool; kon names making the thing. [a plane] zumil means ‘using a plane’, not ‘making a plane’. tram names carrying or conveying something from place to place.",
+      "Add -ek to negate the process: [the split board] zumek means ‘does not use the split board’. It says nothing about whether the board can be used.",
+      "Add -om for possibility rather than intention or completion: konom is ‘can make’, konus is ‘intends to make’, and konat is ‘made’. In konomam? the final -am asks whether making it is possible. tok means ‘act’; on its own Tok! is an affirmative reply: ‘Yes!’"
+    ],
+    "paragraphs": [
+      "[the traveler] [the workshop] lenat. [the carpenter] [a low table] konus. [the traveler] [the boards] tramat.",
+      "[the carpenter] [a split board] passaamat. [the split board] zumek. [a shorter board] zumil.",
+      "[the traveler] vak. [the last leg] konomam? Tok! [the carpenter] [a plane] baalat.",
+      "[the traveler] [the plane] lomat. tokil. [the last leg] konat.",
+      "[the carpenter] [the table] konat. [the traveler] [a cart] zumat. [the table] tramat."
+    ],
+    "guide": [
+      "The traveler went to the workshop. The carpenter plans to make a low table. The traveler carried the boards over.",
+      "The carpenter spotted a split board. They leave it unused and are using a shorter one instead.",
+      "‘Can I make the last leg?’ asks the traveler. ‘Yes!’ The carpenter hands over a plane.",
+      "The traveler took the plane and got to work. They finished making the last leg.",
+      "The carpenter finished the table. The traveler used a cart to carry it away."
+    ]
+  },
+  {
+    "title": "A table for many",
+    "grammar": [
+      "Parentheses group a Treenmun expression into one participant. Say sha for ( and lo for ) when speaking the delimiters: (jom [Ana] [Bo]) is sha jom ka Ana tu ka Bo tu lo. Unlike borrowed words inside brackets, the selector inside parentheses is interpreted as Treenmun.",
+      "The first word inside the group tells how the list participates. (sab [Ana] [Bo]) means the claim holds for each; (jom [Ana] [Bo]) means they act together. With nil it holds for neither, not for nobody in the whole kitchen.",
+      "kush means at least one, possibly all; yek means exactly one. In (yek [bread] [rice]) tekat, the group is the object: yek counts the items and tek supplies ‘choose’. pel asks for something; hep means to help."
+    ],
+    "paragraphs": [
+      "[the traveler] [the communal kitchen] lenat. (sab [Ana] [Bo]) [the table] passaamat. [the traveler] [help] pelat.",
+      "(jom [Ana] [Bo]) [the traveler] hepat. (jom [Ana] [Bo]) [the table] tramat. [the table] [the stove] dom.",
+      "[steam] rangil. (kush [Ana] [Bo]) [a ladle] pelat. [the cook] [a ladle] baalat.",
+      "[the traveler] (yek [bread] [rice]) tekat. [the bread] lomat. (nil [Ana] [Bo]) [bread] pelat.",
+      "(jom [the traveler] [Ana] [Bo]) [soup] kanil. [the traveler] [the mill road] rin. [an old joke] vakat."
+    ],
+    "guide": [
+      "The traveler arrived at the communal kitchen. Ana and Bo each saw the table. The traveler asked for help.",
+      "Ana and Bo helped the traveler carry the table together. It stands by the stove.",
+      "Steam is rising. At least one of the two, Ana or Bo, asked for a ladle. The cook handed one over.",
+      "The traveler chose one of the two, bread or rice, and received the bread. Neither Ana nor Bo asked for bread.",
+      "The traveler, Ana and Bo are eating soup together. The traveler remembers the mill road and tells an old joke."
+    ]
+  },
+  {
+    "title": "Clouds over the hills",
+    "grammar": [
+      "huum means ‘breathe’, num ‘sleep’, and guun ‘wait’. Compare huumil (‘is breathing’) with huumen: -en relates participants through breathing without saying when it happens.",
+      "In ([the climb] [the wind] huumen), the climb and the wind are considered together in relation to breathing. Neither is named as the breather; the ending assigns no cause, owner or direction of influence. The traveler can be understood from the scene.",
+      "The entire relation can fill a participant slot. In ([the climb] [the wind] huumen) tsenil, it is the relationship that is changing now. Attach -am to the closing parenthesis, spoken loam, to ask about the whole group: ([the climb] [the wind] huumen)am tsenil? asks ‘Is this the relationship that is changing?’ By contrast, tsenilam? questions the change itself."
+    ],
+    "paragraphs": [
+      "[the traveler] [the hill path] lenat. [the old mill] passaamat. [the wind] sotsaamil.",
+      "[the traveler] huumil. [the steep climb] saam. ([the climb] [the wind] huumen) treenil.",
+      "[the wind] shenil. ([the climb] [the wind] huumen)am tsenil? [the traveler] [the next breath] treenil.",
+      "[Ana] [the stream] dom. [the traveler] guunil. (jom [Ana] [the traveler]) [the summit] lenat.",
+      "[the clouds] tsenat. (sab [Ana] [the traveler]) [the valley] passaamat. [the traveler] [the hill shelter] lenat. numat."
+    ],
+    "guide": [
+      "The traveler took the hill path and caught sight of the old mill. They can hear the wind.",
+      "The traveler is breathing, feeling the steepness of the climb. They pay attention to how it feels to breathe on the climb in this wind.",
+      "The wind is dying down. Is it the feel of breathing on this windy climb that’s changing? The traveler attends to the next breath.",
+      "Ana is by the stream, waiting for the traveler. Together they went on to the summit.",
+      "The clouds shifted. Ana and the traveler each caught sight of the valley. The traveler went to the hill shelter and slept."
+    ]
+  },
+  {
+    "title": "Words beside the fire",
+    "grammar": [
+      "gos is a meeting; sul is staying with someone. Meeting a friend at the inn does not yet say whether either friend stays.",
+      "gem agrees to a particular proposal; dap explicitly declines one. gemek would say only that there is no consent, not that anyone said no.",
+      "-en builds a relationship: ([the other account] sotsaamen) treats hearing the other account as one unit. -an chooses a perspective: munan asks us to view what precedes it through thinking about the focus that follows.",
+      "In the fourth paragraph the whole parenthesized hearing relationship is the focus of munan. The perspective belongs to the changing judgment; it ends at the period and does not extend to the apology. A perspective need not be a cause."
+    ],
+    "paragraphs": [
+      "[the small inn] lenat. [two friends] gos. [rain] sotsaamil. [the hearth] dom.",
+      "[one friend] [a walk in the rain] pel. [the other] [the walk] dap. [tea by the fire instead] gem. [two cups] lomat.",
+      "[an old disagreement] rangil. [one friend] [a sharp word] vakat. [the other] [the cup] vesil. [the fire] sotsaamil.",
+      "[one friend] [the other account] sotsaamat. [the first judgment] tsenil munan ([the other account] sotsaamen). [one friend] [an apology] vakat.",
+      "[the disagreement] shenek. [the other] [one friend] sul. (jom [one friend] [the other]) [the last of the tea] lum. [the fire] tsenil."
+    ],
+    "guide": [
+      "They reached the small inn. Two friends meet. They hear the rain from their place by the hearth.",
+      "One friend asks for a walk in the rain. The other declines the walk but agrees to tea by the fire instead. They receive two cups.",
+      "An old disagreement is surfacing. One friend says a sharp word. The other keeps a hand on the cup. They can hear the fire.",
+      "One friend heard the other account. Considered in light of hearing that account, the first judgment is changing. The friend offers an apology.",
+      "The disagreement is not over. The other friend stays. Together they drink the last of the tea. The fire is changing."
+    ]
+  },
+  {
+    "title": "The garden after rain",
+    "grammar": [
+      "kren means to condition or contribute to something, not necessarily to bring it about alone. krenen constructs a relationship through that contribution.",
+      "muul marks the next participant as a source of influence; hat marks the next as affected. In hat (sab [the mint] [the beans]), the marker covers the whole group: the claim holds for each plant. Neither role implies intention, and marking one does not automatically assign the other.",
+      "muulan and hatan choose lenses rather than marking participants. The two sentences about the bed view the same change first through a source and then through what is affected; hatan is not a word for ‘therefore’.",
+      "tokkren joins tok (act) to kren (condition). The last root is the head: this is conditioning through action, not just performing an action.",
+      "As a marker, muul points forward. As a predicate it can end a sentence: [the rain] muul. The sentence boundary keeps it from marking the next participant."
+    ],
+    "paragraphs": [
+      "[the rain] shenat. (jom [one friend] [the other]) [the garden] len. [wet leaves] ves. [a bird] sotsaam.",
+      "muul [the rain] hat (sab [the mint] [the beans]) krenen. [the mint] [new leaves] konil. [the beans] [new leaves] konil.",
+      "[the bed] tsenil muulan [the rain]. [the bed] tsenil hatan [the seedlings]. [one friend] [a broken branch] nim. [the other] [a new shoot] nim.",
+      "[one friend] [an empty flowerpot] passaam. [the other] [a seed] baal. [one friend] [the seed] lom. [planting] [future growth] tokkrenom.",
+      "[the seed] [the pot] dom. [one friend] [the soil] ves. [the bird] sotsaamil. [the evening light] shenil."
+    ],
+    "guide": [
+      "The rain has stopped. The friends go to the garden together. They touch wet leaves and hear a bird.",
+      "The rain contributes to what happens to both the mint and the beans. The mint is making new leaves; so are the beans.",
+      "Look at the changing bed in light of the rain. Look at the same change in terms of the seedlings it affects. One friend notices a broken branch; the other notices a new shoot.",
+      "One friend sees an empty flowerpot. The other hands over a seed, and the first friend takes it. Planting it is an action that may contribute to future growth.",
+      "The seed is in the pot. One friend touches the soil. They can still hear the bird. The evening light is fading."
+    ]
+  },
+  {
+    "title": "Lamplight and letters",
+    "grammar": [
+      "drek describes causing harm. duuk describes the experience of being in pain or distress; on its own it names no source. The writer remembers the words but can only infer how the listener feels.",
+      "-ov counteracts or prevents: drekovus is the intention to prevent harm. -ul addresses effects already present: drekulus is the intention to repair harm already done. Neither intention guarantees success.",
+      "suun means to relieve suffering. A letter might ease someone's distress without undoing everything the earlier words did."
+    ],
+    "paragraphs": [
+      "[one friend] [home] lenat. [a small lamp] zumil. [the notebook] passaam. [the words by the fire] rin.",
+      "[the sharp word] [the other friend] drekat. [the other friend] duukir. [one friend] [a letter] konus.",
+      "[the first line] konat. [the old accusation] zimat. [one friend] drekovus. [the first line] tsenat.",
+      "[one friend] drekulus. [an apology] konat. [a space] konat. [a question] konat. [the letter] suunom.",
+      "[the letter] konat. [the ink] treenil. [a reply] guunom. [a little hope] saam. [the night] rangil."
+    ],
+    "guide": [
+      "One friend has gone home. By a small lamp the friend sees the notebook and remembers the words by the fire.",
+      "The sharp word harmed the other friend. The writer thinks that friend is hurting. The writer intends to make a letter.",
+      "The writer finished the first line and recognized the old accusation in it. Wanting to prevent further harm, the writer changed the line.",
+      "The writer wants to mend the harm already done. An apology went on the page, then a space, then a question. The letter might ease the distress.",
+      "The letter is finished. The writer attends to the ink. The writer can wait for a reply. The writer feels a little hope. Night is coming on."
+    ]
+  },
+  {
+    "title": "A day without an ending",
+    "grammar": [
+      "nek means need or require. Wanting an answer tonight is not the same as needing one tonight.",
+      "-er picks out a semantic opposite where the context defines one. The lamplight supplies the contrast for rangeril here: after the light coming up, the light dying down. rangek would only deny arising; it would not say that the light was fading. There is no universal opposite for every root.",
+      "-um expresses absence: sotum describes the room as without sound. Unlike sotek, it frames sound as missing rather than simply negating a predicate.",
+      "The default predicate stack is root → derivation → aspect → negation → modality → evidence → question. Slots can be empty: rangeril has -er before ongoing -il; numilomir has ongoing -il before possible -om before inferred -ir. -en and -an serve separate functions outside this stack.",
+      "In (([the train] sotsaamen) [rest] krenen) tsenil, the inner unit is hearing the train. The outer unit relates that experience to rest; tsenil says that relationship is changing. Full speech: sha sha ka the train tu sotsaamen lo ka rest tu krenen lo tsenil. Partially chained: ka the train tu sotsaamen lo ka rest tu krenen lo tsenil. The predictable openings drop out; each lo still closes its own unit."
+    ],
+    "paragraphs": [
+      "[the last cup] lumat. [the last page] passaamat. [an answer tonight] sel. [an answer tonight] nekek. num nek.",
+      "[the lamplight] rangeril. [the stars] passaamil. [the city] numilomir. [one late train] sotsaamat.",
+      "[the train] sotsaamen. [the day of travel] rin. (([the train] sotsaamen) [rest] krenen) tsenil. [the journey] shenat.",
+      "[the room] sotum. [the unfinished work] shenek. [the wish to finish] tsenil treenan [breath]. numus.",
+      "[the letter] [the table] dom. [the next morning] rangom. [the last thought] shenil. rang. tsen. shen."
+    ],
+    "guide": [
+      "The last cup is drunk, the last page seen. The writer wants an answer tonight but does not need one tonight. What the writer needs is rest.",
+      "The lamplight is dying down. The writer sees the stars. The city seems as though it might be sleeping. One late train was audible.",
+      "There is the experience of hearing the train. The writer remembers the day of travel. The way hearing the train contributes to rest is changing. The journey is over.",
+      "The room is without sound. The unfinished work is not over. With attention on the breath, the wish to finish is changing. The writer intends to rest.",
+      "The letter is on the table. Another morning may come. The last thought is passing. Arising. Changing. Ceasing."
+    ]
+  }
+]

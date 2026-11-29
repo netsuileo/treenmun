@@ -1,8 +1,8 @@
 # Treenmun suffixes
 
-[Overview](README.md) · [Vocabulary](vocabulary.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
+[Overview](README.md) · [Vocabulary](vocabulary.md) · [Selectors](selectors.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
 
-Suffixes are optional and have the form **VC**. Their signs share a lower ring.
+Suffixes are optional and have the form **VC**. Their signs share a lower ring. Compare the [selectors](selectors.md): `-ek` negates a predicate, while `nil` selects none of a group and has a two-legged base instead of a ring.
 
 ## Suffixes
 

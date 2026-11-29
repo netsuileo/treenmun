@@ -22,11 +22,14 @@ SUFFIXES = json.loads((BASE.parent / "suffix-designs.json").read_text(encoding="
 VOCABULARY = {}
 ROOTS = []
 SELECTORS = []
-section = None
-for line in (BASE.parent / "vocabulary.md").read_text(encoding="utf-8").splitlines():
-    if line.startswith("## "):
-        section = line[3:].strip()
-    if line.startswith("| ![") or (section in ("Roots", "Selectors") and line.startswith("| — |")):
+for filename, sections in [("vocabulary.md", {"Roots", "Bracket markers", "Compounds"}),
+                           ("selectors.md", {"Selectors"})]:
+    section = None
+    for line in (BASE.parent / filename).read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            section = line[3:].strip()
+        if section not in sections or not line.startswith(("| ![", "| — |")):
+            continue
         form, meaning, etymology = line.split("|")[-4:-1]
         form = form.strip().strip("`")
         if section == "Roots":
@@ -34,14 +37,16 @@ for line in (BASE.parent / "vocabulary.md").read_text(encoding="utf-8").splitlin
             if line.startswith("| ![") != (form in ROOT_SIGNS):
                 raise ValueError(f"Root sign and design inventory disagree: {form}")
         elif section == "Selectors":
-            if not line.startswith("| — |"):
-                raise ValueError(f"Selectors have no sign: {form}")
+            if line.split("|")[1].strip() != f"![{form}](svg/selector-{form}.svg)":
+                raise ValueError(f"Expected standalone selector sign for {form}")
             SELECTORS.append(form)
         VOCABULARY[form] = dict(meaning=meaning.strip(), etymology=etymology.strip())
+if not SELECTORS:
+    raise ValueError("Expected a selector table in selectors.md")
 if ROOT_SIGNS - set(ROOTS):
     raise ValueError("Every root design needs a vocabulary entry")
 MORPHEME_COUNT = len(ROOTS) + len(SELECTORS) + len(SUFFIXES) + len(MARKERS)
-SIGN_COUNT = len(ROOT_SIGNS) + len(SUFFIXES) + len(MARKERS)
+SIGN_COUNT = len(ROOT_SIGNS) + len(SELECTORS) + len(SUFFIXES) + len(MARKERS)
 SUFFIX_MEANINGS = dict(en="construct a relationship", an="view through the root’s perspective", ek="logical negation", om="possibility",
     us="intention", il="ongoing aspect", at="completed aspect", am="inquiry towards the marked element",
     ed="direct observation", ir="inference", ov="counteract or prevent", er="semantic opposite",
@@ -59,7 +64,7 @@ def sprite():
         tree = ET.parse(path).getroot()
         ids = {node.attrib["id"]: f"tm-{path.stem}-{node.attrib['id']}"
                for node in tree.iter() if "id" in node.attrib}
-        form = path.stem.removeprefix("suffix-")
+        form = path.stem.removeprefix("suffix-").removeprefix("selector-")
         ids[f"word-{form}"] = f"tm-word-{form}"
         for node in tree.iter():
             for key, value in list(node.attrib.items()):
@@ -120,10 +125,8 @@ def glyph(form, category="root"):
 
 
 def native(form):
-    if form.lower() in SELECTORS:
-        meaning = VOCABULARY[form.lower()]["meaning"]
-        return f'<span class="word" title="{escape(meaning, quote=True)}">{escape(form)}</span>'
-    parts = split_word(form.lower())
+    is_selector = form.lower() in SELECTORS
+    parts = (form.lower(),) if is_selector else split_word(form.lower())
     stem_parts = tuple(part for part in parts if part not in SUFFIX_MEANINGS)
     stem = "".join(stem_parts)
     meaning = VOCABULARY.get(stem, {}).get("meaning")
@@ -131,7 +134,8 @@ def native(form):
         meaning = "; ".join(VOCABULARY[part]["meaning"] for part in stem_parts)
     meaning = "; ".join([meaning] + [SUFFIX_MEANINGS[part] for part in parts if part in SUFFIX_MEANINGS])
     label = escape(f"{form} — {meaning}", quote=True)
-    signs = "".join(glyph(part, "suffix" if part in SUFFIX_MEANINGS else "root") for part in parts)
+    signs = glyph(form.lower(), "selector") if is_selector else "".join(
+        glyph(part, "suffix" if part in SUFFIX_MEANINGS else "root") for part in parts)
     return (f'<span class="word" role="img" aria-label="{label}" title="{label}">'
             f'<span class="signs">{signs}</span><span class="roman" aria-hidden="true">{escape(form)}</span></span>')
 
@@ -180,23 +184,71 @@ def render_text(text):
     return " ".join(rendered)
 
 
+def graded_chapters():
+    lessons = json.loads((BASE / 'content' / 'reading-chapters.json').read_text(encoding='utf-8'))
+    chapters, links, seen = [], [], set()
+    passages = []
+    inventory = set(ROOTS) | set(SELECTORS) | set(SUFFIX_MEANINGS) | set(MARKERS.values())
+    for number, lesson in enumerate(lessons, 1):
+        if not lesson['grammar'] or not lesson['paragraphs'] or len(lesson['paragraphs']) != len(lesson['guide']):
+            raise ValueError(f'Incomplete reading lesson {number}')
+        title = escape(lesson['title'])
+        links.append(f'<li><a href="#chapter-{number}">{title}</a></li>')
+        prose = ''.join(f'<p>{render_text(p)}</p>' for p in lesson['paragraphs'])
+        passages.append(prose)
+        # Count the actual signs in the passage, not the heading, notes or English loans.
+        forms = dict.fromkeys(re.findall(r'<use href="#tm-word-([a-z]+)"', prose))
+        new = [form for form in forms if form not in seen]
+        seen.update(forms)
+        roots = [form for form in new if form in ROOTS]
+        if not roots:
+            raise ValueError(f'No new root in chapter {number}')
+
+        reference = ''
+        groups = [('New roots', 'root', ROOTS), ('New endings', 'suffix', SUFFIX_MEANINGS),
+                  ('New selectors', 'selector', SELECTORS), ('New bracket markers', 'bracket', MARKERS.values())]
+        for heading, kind, members in groups:
+            entries = []
+            for form in new:
+                if form in members:
+                    label = '-' + form if kind == 'suffix' else form
+                    meaning = SUFFIX_MEANINGS[form] if kind == 'suffix' else VOCABULARY[form]['meaning']
+                    entries.append(f'<dd>{glyph(form, kind)} <code>{label}</code> — {escape(meaning)}</dd>')
+            if entries:
+                reference += f'<dt>{heading}</dt>' + ''.join(entries)
+        grammar = ''.join(f'<li>{escape(note)}</li>' for note in lesson['grammar'])
+        guide = ''.join(f'<li>{escape(p)}</li>' for p in lesson['guide'])
+        chapters.append(f'<section class="chapter" aria-labelledby="chapter-{number}"><div class="chapter-heading">'
+                        f'<span class="chapter-number">{number:02}</span><h2 id="chapter-{number}">{title}</h2></div>'
+                        f'<details open class="lesson"><summary>New grammar and roots · {len(seen.intersection(ROOTS))}/{len(ROOTS)} roots so far</summary>'
+                        f'<dl>{reference}</dl><b>New grammar</b><ul>{grammar}</ul></details>'
+                        f'<div class="prose">{prose}</div><details class="sense"><summary>English reading, paragraph by paragraph</summary>'
+                        f'<ol>{guide}</ol></details></section>')
+    if seen != inventory:
+        raise ValueError(f'Reader inventory mismatch: {sorted(inventory ^ seen)}')
+    return ''.join(chapters), '<ol>' + ''.join(links) + '</ol>', ''.join(passages)
+
+
 def reading_page():
     template = (BASE / "content" / "reading.html").read_text(encoding="utf-8")
     template = template.replace("{{DEFINITIONS}}", sprite())
     template = re.sub(r"\{\{text:([^}]+)\}\}", lambda m: render_text(m[1]), template)
     reading = re.sub(r"\{\{word:([^}]+)\}\}", lambda m: native(m[1]), template)
-    glyph_count = reading.count('class="glyph ')
+    chapters, contents, prose = graded_chapters()
+    reading = reading.replace('{{CHAPTERS}}', chapters).replace('{{CONTENTS}}', contents)
     counts = {
-        "GLYPH_COUNT": glyph_count,
-        "NATIVE_COUNT": reading.count('class="word"'),
-        "SENTENCE_COUNT": reading.count('class="glyph sentence-end"'),
+        "CHAPTER_COUNT": chapters.count('<section class="chapter"'),
+        "PARAGRAPH_COUNT": prose.count('<p>'),
+        "GLYPH_COUNT": prose.count('class="glyph '),
+        "NATIVE_COUNT": prose.count('class="word"'),
+        "SENTENCE_COUNT": prose.count('class="glyph sentence-end"'),
         "ROOT_COUNT": len(ROOTS),
         "SUFFIX_COUNT": len(SUFFIXES),
         "MARKER_COUNT": len(MARKERS),
         "ROOT_SIGN_COUNT": len(ROOT_SIGNS),
         "SELECTOR_COUNT": len(SELECTORS),
-                "MORPHEME_COUNT": MORPHEME_COUNT,
-                "SIGN_COUNT": SIGN_COUNT,
+        "MORPHEME_COUNT": MORPHEME_COUNT,
+        "SIGN_COUNT": SIGN_COUNT,
     }
     for name, count in counts.items():
         reading = reading.replace("{{" + name + "}}", f"{count:,}")
@@ -250,7 +302,7 @@ def training_page():
     atlas = []
     groups = [
         ('root', 'Roots', [(form, VOCABULARY[form]['meaning'], form if form in ROOT_SIGNS else None) for form in ROOTS]),
-        ('selector', 'Selectors (romanization only)', [(form, VOCABULARY[form]['meaning'], None) for form in SELECTORS]),
+        ('selector', 'Selectors', [(form, VOCABULARY[form]['meaning'], 'selector-' + form) for form in SELECTORS]),
         ('suffix', 'Suffixes', [(form, SUFFIX_MEANINGS[form[1:]], 'suffix' + form) for form in SUFFIXES]),
         ('marker', 'Spoken bracket markers', [(form, VOCABULARY[form]['meaning'] + f' ({written})', form) for written, form in MARKERS.items()]),
     ]
@@ -291,7 +343,8 @@ def main():
         for written, form in MARKERS.items()
     )
     selector_rows = ''.join(
-        f'<tr><th scope="row"><code>{escape(form)}</code></th><td>{escape(VOCABULARY[form]["meaning"])}</td>'
+        f'<tr><td>{glyph(form, "selector")}</td><th scope="row"><a href="assets/glyphs/selector-{form}.svg">'
+                f'<code>{escape(form)}</code></a></th><td>{escape(VOCABULARY[form]["meaning"])}</td>'
         f'<td>{markdown_inline(VOCABULARY[form]["etymology"])}</td></tr>' for form in SELECTORS
     )
     grammar = grammar.replace('{{SELECTOR_ROWS}}', selector_rows)
@@ -328,12 +381,12 @@ def main():
 <div class="principles"><article><h3>Processes, not fixed labels</h3><p>Notice what arises, changes, and ceases. Express experience and behavior without turning a moment into a permanent identity.</p></article><article><h3>Relationships, not ownership</h3><p>Describe the guitar being used or the feeling being experienced. Make the relationship explicit rather than relying on a grammatical possessive.</p></article><article><h3>Care, not certainty</h3><p>Distinguish wanting, intending, and acting; distinguish direct observation from inference. Describe harm and relief without declaring an inherent moral essence.</p></article></div>
 {introduction}
 {example('[Anna] huumil.', '[Anna] huumil.', 'Anna is breathing.')}
-<p class="small">Current core: {MORPHEME_COUNT} morphemes—{len(ROOTS)} native roots, {len(SELECTORS)} selectors, {len(SUFFIXES)} grammar endings, and {len(MARKERS)} bracket markers. There are {SIGN_COUNT} signs; selectors are written in romanization. <code>Tok!</code> affirms: “Yes!” / “Indeed!” Roots and bracket markers occupy 60 × 80 cells. Suffixes are 60 × 60 and sit at mid-height beside them. Two-root compounds span 120 × 80; a centered dot marks the end of a sentence.</p></section>
+<p class="small">Current core: {MORPHEME_COUNT} morphemes—{len(ROOTS)} native roots, {len(SELECTORS)} selectors, {len(SUFFIXES)} grammar endings, and {len(MARKERS)} bracket markers. There are {SIGN_COUNT} core signs. <code>Tok!</code> affirms: “Yes!” / “Indeed!” Roots, selectors, and bracket markers occupy 60 × 80 cells. Suffixes are 60 × 60 and sit at mid-height beside them. Two-root compounds span 120 × 80; a centered dot marks the end of a sentence.</p></section>
 <section id="reading" class="section"><header class="section-heading"><p class="eyebrow">02 / Reading</p><h2>Between rain and lamplight</h2><p class="lede">Borrowing corners enclose English words; rounded brackets group native expressions. Turn on romanization in the reader to see <code>[ ]</code> and <code>( )</code> alongside the glyphs.</p></header>
 <div class="reading-excerpt">{excerpt}</div>
-<p class="small">A visual specimen, not an authoritative grammar exercise. The full text has 12 sections and 60 paragraphs; some constructions are exploratory. Hover over native words for their readings and morpheme meanings.</p>
+<p class="small">Twelve cumulative lessons cover all the core forms. Each chapter introduces roots and grammar before the passage and offers an English reading afterward. Hover over native words for their readings and morpheme meanings.</p>
 <div class="actions"><a class="button" href="reading.html">Open the full reading sample →</a><a class="button secondary" href="#grammar">Understand the structure</a></div></section>
-<section id="vocabulary" class="section"><header class="section-heading"><p class="eyebrow">03 / Vocabulary</p><h2>{len(ROOTS)} roots. Many possibilities.</h2><p class="lede">Roots name concepts, experiences, modalities, and processes and can serve flexible grammatical roles. Compounds are head-final: earlier roots describe the final root. {len(ROOT_SIGNS)} roots have signs. Select a linked root name to open its SVG. The <a href="#selectors">selectors</a> are listed separately and have no signs.</p></header>
+<section id="vocabulary" class="section"><header class="section-heading"><p class="eyebrow">03 / Vocabulary</p><h2>{len(ROOTS)} roots. Many possibilities.</h2><p class="lede">Roots name concepts, experiences, modalities, and processes and can serve flexible grammatical roles. Compounds are head-final: earlier roots describe the final root. {len(ROOT_SIGNS)} roots have signs. Select a linked root name to open its SVG. The <a href="#selectors">selectors</a> have a separate sign table in the grammar guide.</p></header>
 <div class="vocab-tools" role="search" aria-label="Filter vocabulary"><div class="field search"><label for="vocab-search">Find a root or meaning</label><input id="vocab-search" type="search" placeholder="Try “think”, “change”, or “mun”…" autocomplete="off" aria-controls="root-list"></div><button class="button secondary" id="reset-search" type="button">Reset</button></div>
 <p id="vocab-count" class="vocab-status" role="status" aria-live="polite">{len(ROOTS)} roots</p><noscript><p class="small">All roots are listed below. Filtering is an optional JavaScript enhancement.</p></noscript>
 <div id="root-list" class="vocabulary-grid">{vocabulary()}</div><p id="no-results" class="notice" hidden>No matching roots. Try a different word or reset the filters.</p>

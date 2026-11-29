@@ -25,6 +25,7 @@ Treenmun is a Buddhist-inspired constructed language for reflection, meditation,
 ## Explore
 
 - [Vocabulary](vocabulary.md) — roots, selectors, bracket markers, and compounds.
+- [Selectors](selectors.md) — five signs for how a claim applies to a group.
 - [Suffixes](suffixes.md) — all fourteen endings, their meanings, available signs, and examples.
 - [Grammar](grammar.md) — clause structure, grouping, relationships, and examples.
 - [Language specification](treenmun.md) — complete working specification and design discussion.

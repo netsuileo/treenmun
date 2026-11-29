@@ -1,5 +1,26 @@
 [
   {
+    "topic": "selector",
+    "prompt": "Anna and Leo carry one boat together. Which group describes one joint effort rather than a claim about each helper?",
+    "answer": "(jom [Anna] [Leo])",
+    "distractors": ["(sab [Anna] [Leo])", "(yek [Anna] [Leo])", "(nil [Anna] [Leo])"],
+    "explanation": "Jom treats the helpers as one group. Sab applies the claim to each helper without saying they acted together."
+  },
+  {
+    "topic": "selector",
+    "prompt": "At least one helper used the boat, and both might have used it. Which selector leaves that possibility open?",
+    "answer": "kush",
+    "distractors": ["yek", "sab", "nil"],
+    "explanation": "Kush sets a minimum of one. Yek sets both the minimum and the maximum at one."
+  },
+  {
+    "topic": "selector",
+    "prompt": "Above the shared base, yek has one dot. Which mark distinguishes kush from yek?",
+    "answer": "A slash beside the dot.",
+    "distractors": ["Three dots instead of one.", "An arch instead of the dot.", "A slash instead of the dot."],
+    "explanation": "Kush keeps a dot and adds a slash. Nil has the slash alone."
+  },
+  {
     "prompt": "Which clause uses the default order for ‘Anna eats bread’ and names both participants?",
     "answer": "[Anna] [bread] kan.",
     "distractors": ["[bread] [Anna] kan.", "[Anna] kan [bread].", "Kan [Anna] [bread]."],

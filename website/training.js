@@ -43,7 +43,7 @@
     }
     for (const row of data.grammar || []) {
       const prompt = text(row.prompt), answer = text(row.answer);
-      if (prompt && answer) add({ group: 'grammar', prompt, answer, explanation: text(row.explanation),
+      if (prompt && answer) add({ group: 'grammar', topic: row.topic, prompt, answer, explanation: text(row.explanation),
         distractors: Array.isArray(row.distractors) ? row.distractors.map(text) : [] });
     }
 
@@ -56,11 +56,13 @@
   }
 
   function selectRound(deck, mode, length) {
-    const pool = shuffle(deck.filter(q => mode === 'mixed' || q.group === mode));
+    const pool = shuffle(deck.filter(q => mode === 'mixed' || q.group === mode ||
+          (mode === 'selector' && (q.item?.kind === mode || q.topic === mode))));
     if (length === 'all') return pool;
     const limit = length === '25' ? 25 : 10;
-    if (mode !== 'mixed' || pool.length <= limit) return pool.slice(0, limit);
-    const buckets = [...kinds, 'sign', 'grammar'].map(group => pool.filter(q => q.group === group));
+    if (pool.length <= limit || (mode !== 'mixed' && mode !== 'selector')) return pool.slice(0, limit);
+    const groups = mode === 'selector' ? ['selector', 'sign', 'grammar'] : [...kinds, 'sign', 'grammar'];
+    const buckets = groups.map(group => pool.filter(q => q.group === group));
     const round = [];
     while (round.length < limit) {
       for (const bucket of shuffle(buckets.filter(bucket => bucket.length))) {

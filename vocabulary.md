@@ -1,6 +1,6 @@
 # Treenmun vocabulary
 
-[Overview](README.md) · [Suffixes](suffixes.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
+[Overview](README.md) · [Selectors](selectors.md) · [Suffixes](suffixes.md) · [Grammar](grammar.md) · [Specification](treenmun.md)
 
 Roots are flexible: `mun` can mean thought or thinking.
 
@@ -58,15 +58,7 @@ Roots are flexible: `mun` can mean thought or thinking.
 
 ## Selectors
 
-Selectors introduce a [participant group](grammar.md#participant-groups). They are independent words, not predicate roots or suffixes. For now they are written in romanization (— = no sign yet).
-
-| Sign | Selector | Core meaning | Etymology |
-|---|---|---|---|
-| — | `sab` | all of; the claim holds for each listed member | Pali **sabba** — all; shortened to one syllable |
-| — | `nil` | none of the listed members | English *nil* — zero, nothing |
-| — | `jom` | together; the listed members participate as one group | invented from scratch |
-| — | `kush` | at least one of the listed members, possibly all | invented from scratch |
-| — | `yek` | exactly one of the listed members | Adapted from Pali **eka** — one; initial `y` added and final `a` dropped |
+See the [illustrated selector inventory](selectors.md) for the five independent words that introduce participant groups: `sab`, `nil`, `jom`, `kush`, and `yek`.
 
 ## Bracket markers
 

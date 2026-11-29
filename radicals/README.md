@@ -2,7 +2,7 @@
 
 Radicals are the graphical building blocks defined in [`radicals.json`](../radicals.json). They are not a separate vocabulary: a component does not necessarily carry an independent meaning. Signs combine, repeat, rotate, or reflect these shapes, sometimes adding sign-specific strokes.
 
-Root and enclosure components are shown on **60 × 80** plates; suffix components use **60 × 60**. Both use three-unit strokes and seven-unit dots. The paths in `radicals.json` and the placement transforms in the design inventories describe the original construction grid; the finished SVGs in `svg/` give the fitted outlines. Components may be resized to suit a sign; the lower ring is identical across all suffixes.
+Root, enclosure, and selector components are shown on **60 × 80** plates; suffix components use **60 × 60**. Both use three-unit strokes and seven-unit dots. The paths in `radicals.json` and the placement transforms in the design inventories describe the original construction grid; the finished SVGs in `svg/` give the fitted outlines. Components may be resized to suit a sign; the lower ring is identical across all suffixes.
 
 ## Root and enclosure components
 
@@ -27,6 +27,12 @@ Root and enclosure components are shown on **60 × 80** plates; suffix component
 | ![three-rays](three-rays.svg) | `three-rays` | Three detached outward rays; used in nim and gem, and expanded to five rays in ves. |
 | ![open-diamond](open-diamond.svg) | `open-diamond` | Opposed angular caps with side gaps; frame a dot in gos and a ring in sul. |
 | ![stem-fork](stem-fork.svg) | `stem-fork` | Two oblique arms meeting a vertical stem; used in nek and pel. |
+
+## Selector component
+
+| Preview | Radical | Shape and examples |
+|---|---|---|
+| ![Selector base](selector-base.svg) | `selector-base` | Horizontal bar with two short downward legs beneath the distinguishing marks of `sab`, `nil`, `jom`, `kush`, and `yek`. The inventory path uses the finished 60 × 80 cell coordinates. |
 
 ## Suffix components
 

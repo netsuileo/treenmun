@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A long-form Treenmun script specimen using custom geometric glyphs and English borrowings enclosed by ka and tu.">
+<meta name="description" content="A twelve-chapter graded Treenmun reader, with new roots, grammar notes and English readings for every chapter.">
 <title>Reading sample — Treenmun, version 26.11.2026</title>
 <link rel="icon" href="assets/glyphs/treenmun.svg" type="image/svg+xml">
 <style>
@@ -74,6 +74,12 @@ footer p { margin: 4px 0; }
 }
 .site-return { font: 12px/1.5 system-ui, sans-serif; text-decoration: none; }
 .site-return:hover { text-decoration: underline; }
+.lesson, .sense, .contents { font: 1rem/1.6 system-ui, sans-serif; }
+.lesson, .sense { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: .7em 1em; margin: 1em 0; }
+summary { cursor: pointer; font-weight: 600; }
+.lesson dt { font-weight: 600; } .lesson dd { margin: .15em 0 .6em; }
+.contents ol { text-align: left; columns: 2; margin: 1em auto; max-width: 40em; }
+@media(max-width: 600px) { .contents ol { columns: 1; } }
 </style></head>
 <body data-theme="paper" data-roman="false">
 <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false"><defs>{{DEFINITIONS}}</defs></svg>
@@ -81,73 +87,13 @@ footer p { margin: 4px 0; }
 <div class="controls"><label for="size">Text size <input id="size" type="range" min="16" max="28" value="20"><output id="size-output" for="size">20</output></label>
 <label for="roman"><input id="roman" type="checkbox">Romanization</label><button id="theme" type="button" aria-pressed="false">Night paper</button></div></div></div>
 <header><p class="eyebrow">Treenmun, version 26.11.2026 · Reading sample</p><h1>{{text:[Between rain and lamplight]}}</h1>
-<p class="deck">A wandering text for looking, rather than translating.<br>Borrowed words sit inside corners; rounded brackets group Treenmun expressions. Perspectives in <code>-an</code> let the same world be considered through different lenses.</p>
-<div class="opening">{{word:rang}}{{word:tsen}}{{word:shen}}</div></header>
-<main><section class="chapter" aria-labelledby="chapter-1"><div class="chapter-heading"><span class="chapter-number">01</span><h2 id="chapter-1">{{text:[The first light]}}</h2></div><div class="prose"><p>{{text:[morning] rangil. [the window] tsenil muulan [pale light]. [rain] sotsaamil. ([breath] treenen) saam. [the waking city] munil.}}</p>
-<p>{{text:[warm water] lumil. [bread] kanil. [sleep] shenat. [a small intention] rang. [the road] lenus.}}</p>
-<p>{{text:[the open door] passaamat. [cool air] saamiled. [footsteps] sotsaamil. [a light across the street] nim. [the narrow street] lenil. (muul [a distant bell] hat [attention] krenen) rangom.}}</p>
-<p>{{text:mun rangil. mun tsenil. [the unfinished day] munekus. [the next step] treenus. [a little uncertainty] saamom.}}</p>
-<p>{{text:[the last lamp] shenil. [the first voices] rangil. [the blue sky] passaamomir. [morning] tsenil. treenmun tokil.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-2"><div class="chapter-heading"><span class="chapter-number">02</span><h2 id="chapter-2">{{text:[Rain on stone]}}</h2></div><div class="prose"><p>{{text:[the old street] lenil. [rain on stone] sotsaamil. [dark windows] passaamil. [the smell of bread] saam. [a red umbrella] lenil.}}</p>
-<p>{{text:[the weather] tsenilomir. [the clouds] passaamil. [a passing thought] rang. [a passing thought] shen. [the street] lenil.}}</p>
-<p>{{text:[a puddle] [the sky] krenil. [the reflection] passaam. [the reflection] tsen. [one falling leaf] lenil. [the water] tsenat.}}</p>
-<p>{{text:[a closed shop] passaamat. [the notice] munil. [the shopkeeper] guunil. [impatience] rangom. [impatience] treenom.}}</p>
-<p>{{text:[the shelter] numom. [the rain] sotsaamom. [a conversation] vakom. [the road ahead] munom. [the next corner] lenus.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-3"><div class="chapter-heading"><span class="chapter-number">03</span><h2 id="chapter-3">{{text:[The market opens]}}</h2></div><div class="prose"><p>{{text:[the market] rangil. [voices] sotsaamil. [hands] tokil. [baskets] zumil. (muul [the smell of coffee] hat [desire] krenen) rangil.}}</p>
-<p>{{text:[coffee] selil saaman [the smell of coffee]. [coffee] lumus. [a little bread] kanus. [a wooden table] zumom. [a quiet moment] numom.}}</p>
-<p>{{text:[the baker] [bread] konil. [the potter] [a bowl] konil. [the musician] [a song] konil. [the street] [a meeting] krenil. [the morning] tsenil.}}</p>
-<p>{{text:[a bright cup] passaamil. [the price] munil. [the bright cup]am sel? [a loaf] tek. [the baker] [the loaf] baal. [the traveler] [the loaf] lom. [the simple breakfast] saam.}}</p>
-<p>{{text:[a fallen basket] passaamat. [the baker] [a hand with the basket] pel. [the traveler] [the baker] hep. [a little laughter] rang. [the market] lenil.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-4"><div class="chapter-heading"><span class="chapter-number">04</span><h2 id="chapter-4">{{text:[Along the river]}}</h2></div><div class="prose"><p>{{text:[the river] lenil. [the boats] [wood] tramil. [the bridge] passaamil. [the current] treenil. [the water] tseniled.}}</p>
-<p>{{text:[a wooden railing] ves. [the far bank] passaamil. [the old crossing] munil. [the next crossing] munom. [the river] sotsaamil.}}</p>
-<p>{{text:[the flood] munir. (muul [heavy rain] hat [the flood] krenen) rangomir. [a warning] sotsaamus. [a safer path] lenus. [care] tokus.}}</p>
-<p>{{text:[harm] rangomir hatan [the bridge]. [the bridge] konat. [repair] tokom. [the broken board] tsenom. ([the boats] [wood] tramen) [repair] krenom.}}</p>
-<p>{{text:[the flowing water] treenil. munrang saam. munrang treen. [the river] lenil. [a little silence] rangil. [the bridge] lenat.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-5"><div class="chapter-heading"><span class="chapter-number">05</span><h2 id="chapter-5">{{text:[Rooms of paper]}}</h2></div><div class="prose"><p>{{text:[the library] lenat. [the heavy door] zumat. [a quiet room] saam. [the pages] passaamil. [the footsteps] shenil.}}</p>
-<p>{{text:[an old map] passaamil. [the coast] zim. [the mountains] munil. [a vanished road] rin. [the map] [a journey] krenom.}}</p>
-<p>{{text:[the margin] [a note] saam. [the note] passaamat. [the meaning] munil. [the meaning] tsenil. [certainty] rangek.}}</p>
-<p>{{text:([a question] munen) rangil. [the question]am vakom? [an answer] rangom. [an answer] tsenom. [an answer] shenom.}}</p>
-<p>{{text:[ink] zumil. [a blank page] zumil. [a small drawing] konil. treenmunlang munil. ([words] [a thought] langen) treenil. [the page] tsenat.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-6"><div class="chapter-heading"><span class="chapter-number">06</span><h2 id="chapter-6">{{text:[The shape of work]}}</h2></div><div class="prose"><p>{{text:[the workshop] lenat. [wood] passaamil. [tools] zumil. [a low table] konus. [the first cut] treenus.}}</p>
-<p>{{text:[the plan] munat. [the timber] tsenil zuman [tools]. [the pieces] konil. [the room] tsenil konan [the table]. [a useful thing] rangom.}}</p>
-<p>{{text:(muul [haste] hat [mistakes] krenen) rangomir. [a mistake] passaamat. [frustration] rangat. [frustration] treenil. [the next action] tsenom.}}</p>
-<p>{{text:tokkren munil. (muul [the sharp edge] hat [hands] dreken) shenus. [the damaged surface] drekulom. [a missing piece] konom. [the work] tokil.}}</p>
-<p>{{text:[the table] konat. [the tools] zumat. [the tired hands] duuk. [rest] nek. numus. [the unfinished work] munekus.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-7"><div class="chapter-heading"><span class="chapter-number">07</span><h2 id="chapter-7">{{text:[A table for many]}}</h2></div><div class="prose"><p>{{text:[the kitchen] lenat. [the soup] konil. [steam] rangil. [warm bowls] zumil. [hunger] saamiled.}}</p>
-<p>{{text:[bread and rice] kanus. [water] lumus. [coffee] selek. [the smell of soup] treenil. [the shared table] passaamil.}}</p>
-<p>{{text:([a story] sotsaamen) suunil. [a memory] rangil. [an old joke] vakat. (([an old joke] sotsaamen) [laughter] krenen) rangat. [the room] tsenat.}}</p>
-<p>{{text:kanil. lumil. [the taste] saam. [the next mouthful] treen. [enough] munil. [the empty bowl] passaamat.}}</p>
-<p>{{text:[hunger] shenil kanan [bread and rice]. [tiredness] rangil. [a warm corner] numom. [the voices] sotsaamil. [a short rest] tokus.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-8"><div class="chapter-heading"><span class="chapter-number">08</span><h2 id="chapter-8">{{text:[Clouds over the hills]}}</h2></div><div class="prose"><p>{{text:[the landscape] tsenil lenan [the hill path]. [the low clouds] passaamil. [the wind] sotsaamil. [the cold] saam. [a distant village] passaamomir.}}</p>
-<p>{{text:[the steep path] treenil. [the next stone] passaamil. [the next step] tokil. [the whole mountain] munekus. huumil.}}</p>
-<p>{{text:[a loose stone] lenat. [a small fear] rangat. [the falling stone] sotsaamat. [harm] rangek. [the path] tsenus.}}</p>
-<p>{{text:[a safe crossing] tokomam? Tok! [the shallow stream] passaamil. [the old plank] zumomir. [a different route] lenom. [patience] tokus.}}</p>
-<p>{{text:[the summit] lenat. [the clouds] tsenil. [the valley] passaamat. [a wide silence] saam. [the wind] lenil. [the plans] tsenil.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-9"><div class="chapter-heading"><span class="chapter-number">09</span><h2 id="chapter-9">{{text:[Words beside the fire]}}</h2></div><div class="prose"><p>{{text:[the small inn] lenat. [two friends] gos. [one friend] [the hearth] dom. [the other] [a walk in the rain] dap. ([warm tea] lumen) gem. [dry clothes] zumil. [warm tea] lumil. [the evening voices] sotsaamil.}}</p>
-<p>{{text:[a disagreement] rangil. [a sharp word] vakat. (hat [a listener] muul [a sharp word] dreken) rangat. [the room] tsenat. [silence] rangil.}}</p>
-<p>{{text:[anger] saam. ([anger] treenen) suunom. [the next word] munil. [the old argument] vakovus. drekekus. [the question] sotsaamus.}}</p>
-<p>{{text:[a different account] sotsaamat. [a new detail] passaamat. [the first account] tsenom muulan ([a different account] sotsaamen). [a fixed judgment] munekus. [a reply] vakus.}}</p>
-<p>{{text:[an apology] vakat. [the hurt] shenek. [one friend] [the other] sul. [repair] tokus. [the fire] tsenil. [the evening] lenil.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-10"><div class="chapter-heading"><span class="chapter-number">10</span><h2 id="chapter-10">{{text:[The garden after rain]}}</h2></div><div class="prose"><p>{{text:[the garden] lenil. [wet leaves] passaamil. [a bird] sotsaamil. [the soil] saam. [the rain] shenat.}}</p>
-<p>{{text:muul [a seed] hat [a tree] krenen. muul [water] hat [growth] krenen. muul [sunlight] hat [growth] krenen. [many conditions] munil. [the small garden] treenil.}}</p>
-<p>{{text:[a broken branch] passaamat. [a new shoot] passaamat. [loss] saam. [change] saam. [the two thoughts] rangil. [the two thoughts] tsenil.}}</p>
-<p>{{text:[the empty flowerpot] passaamil. [a planting] tokus. [a new flower] konom. [the missing flower] rangum. [expectation] treenil.}}</p>
-<p>{{text:[a dry leaf] lenil. [a green leaf] tsenil. [the bird] vakil. [the bird] vakum. [the garden] sotsaamil. [the evening light] shenil.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-11"><div class="chapter-heading"><span class="chapter-number">11</span><h2 id="chapter-11">{{text:[Lamplight and letters]}}</h2></div><div class="prose"><p>{{text:[home] lenat. [a small lamp] zumil. [the window] passaamil. [the distant city] sotsaamil. [the quiet room] saam.}}</p>
-<p>{{text:[the notebook] zumil. [a letter] konus. [the first sentence] munil. [the first sentence] tsenil. [the first sentence] konat.}}</p>
-<p>{{text:[a word] konil. [a space] konil. [another word] konil. treenmunvak tokil. [the spaces between words] treenil.}}</p>
-<p>{{text:[the written line] passaamil. [the written line] tsenom munan [a different phrasing]. [a different phrasing] konom. [the same intention] saamom. [the ink] tsenil.}}</p>
-<p>{{text:[the letter] konat. [the reply] rangomir. [the reply] rangilomir. [a little hope] saam. [the unopened envelope] passaamil. [the night] rangil.}}</p>
-</div></section><section class="chapter" aria-labelledby="chapter-12"><div class="chapter-heading"><span class="chapter-number">12</span><h2 id="chapter-12">{{text:[A day without an ending]}}</h2></div><div class="prose"><p>{{text:[the last cup] lumat. [the last page] passaamat. [the lamp] shenus. [the window] passaamil. [the stars] passaamom.}}</p>
-<p>{{text:[the city] numilomir. [one late train] sotsaamat. [a far window] passaamil. [another day] munom. [another beginning] rangom.}}</p>
-<p>{{text:[the day's work] tokat. [the unfinished work] shenek. [the unanswered question] rangil. [an opposite thought] muner. [a return] lenulom.}}</p>
-<p>{{text:[the wish to finish] selil. [the wish to rest] selil. [the two wishes] tsenil treenan [breath]. [the next action] munil. numus.}}</p>
-<p>{{text:([the day] saamen) tsenil. ([the day] munen) tsenil. [the next morning] rangom. [the last thought] shenom. treenmun lenil. rang. tsen. shen.}}</p>
-</div></section><div class="endmark">{{word:treen}}{{word:mun}}{{word:shen}}</div></main>
-<footer><p><a href="index.html#reading">← Back to the language guide</a> · <a href="training.html">Practice the signs and grammar</a></p><p>12 sections · 60 paragraphs · {{NATIVE_COUNT}} native words · {{GLYPH_COUNT}} glyph instances · {{SENTENCE_COUNT}} sentence endings</p>
-<p>The current core has {{MORPHEME_COUNT}} morphemes: {{ROOT_COUNT}} roots, {{SELECTOR_COUNT}} unsigned selectors, {{SUFFIX_COUNT}} endings, and {{MARKER_COUNT}} bracket markers. Its {{SIGN_COUNT}} signs comprise {{ROOT_SIGN_COUNT}} root signs, {{SUFFIX_COUNT}} endings, and {{MARKER_COUNT}} bracket markers. Hover over a native word for its reading and morpheme meanings.</p>
-<p>Roots and bracket markers use 60 × 80 cells, suffixes use centered 60 × 60 cells, and two-root compounds span 120 × 80; a centered dot marks each sentence end.</p>
-<p>Self-contained artwork · No external fonts, images, scripts, or network requests · A visual specimen, not a grammar reference</p></footer>
+<p class="deck">Follow a day from first light to the last lamp. Each chapter introduces new roots and one layer of grammar, then reuses what you have learned. Read the reference first, try the passage, and open the English reading to check yourself.</p>
+<nav aria-label="Chapters" class="contents">{{CONTENTS}}</nav></header>
+<main>{{CHAPTERS}}</main>
+<footer><p><a href="index.html#reading">← Back to the language guide</a> · <a href="training.html">Practice the signs and grammar</a></p><p>{{CHAPTER_COUNT}} chapters · {{PARAGRAPH_COUNT}} paragraphs · {{NATIVE_COUNT}} native words · {{GLYPH_COUNT}} glyph instances · {{SENTENCE_COUNT}} sentence endings</p>
+<p>The current core has {{MORPHEME_COUNT}} morphemes: {{ROOT_COUNT}} roots, {{SELECTOR_COUNT}} selectors, {{SUFFIX_COUNT}} endings, and {{MARKER_COUNT}} bracket markers. Its {{SIGN_COUNT}} signs comprise {{ROOT_SIGN_COUNT}} root signs, {{SELECTOR_COUNT}} selector signs, {{SUFFIX_COUNT}} endings, and {{MARKER_COUNT}} bracket markers. Hover over a native word for its reading and morpheme meanings.</p>
+<p>Roots, selectors, and bracket markers use 60 × 80 cells, suffixes use centered 60 × 60 cells, and two-root compounds span 120 × 80; a centered dot marks each sentence end.</p>
+<p>Self-contained artwork · No external fonts, images, scripts, or network requests · A graded reader for the current core language</p></footer>
 <script>
 const body = document.body;
 const size = document.getElementById('size');
