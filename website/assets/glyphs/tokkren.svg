@@ -1,5 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun tokkren</title>
-<desc id="description">action-conditioning (illustrative). Redrawn from tokkren.png. Composed from the exact same normalized constituent root glyphs; the source compound remains the reference for the sequence.</desc>
-<defs><g id="dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="support"><path d="M32 64 H96 M48 64 L24 88 M80 64 L104 88"/></g><g id="wave"><path d="M24 64 C40 32 48 32 64 64 S88 96 104 64"/></g><g id="word-kren"><g transform="matrix(1.0555555556 0 0 1.0555555556 -3.5555555556 9.1111111111)" stroke-width="3.7894736842" data-ink-height="80"><use href="#support"/></g><use href="#dot" transform="translate(64.0000000000 28.0000000000)"/></g><g id="word-tok"><g transform="matrix(0.9500000000 0 0 0.9500000000 3.2000000000 3.2000000000)" stroke-width="4.2105263158" data-ink-height="80"><use href="#wave"/><path d="M24 104 L104 24"/></g></g><g id="word-tokkren"><use href="#word-tok" transform="translate(0 0)"/><use href="#word-kren" transform="translate(128 0)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-tokkren"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun tokkren</title>
+  <desc id="description">tok + kren: two adjacent 60 × 80 cells.</desc>
+  <defs>
+    <g id="word-tokkren">
+      <use href="#word-tok" x="0" />
+      <use href="#word-kren" x="60" />
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-tok">
+      <path data-radical="wave" d="M3.5 40C14.1 18.8 19.4 18.8 30 40C40.6 61.2 45.9 61.2 56.5 40" />
+      <path d="M3.5 66.5 56.5 13.5" />
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-kren">
+      <path data-radical="support" d="M8.8 38.55H51.2M19.4 38.55 3.5 54.45M40.6 38.55 56.5 54.45" />
+      <circle data-radical="dot" cx="30" cy="27.55" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-tokkren" />
 </svg>

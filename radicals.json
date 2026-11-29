@@ -19,5 +19,10 @@
   "suffix-dot": "<circle cx=\"64\" cy=\"24\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/>",
   "dot": "<circle cx=\"0\" cy=\"0\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/>",
   "suffix-cap": "<path d=\"M32 56 A32 32 0 0 1 96 56\"/>",
-  "suffix-wave": "<path d=\"M28 40 C40 18.666667 52 18.666667 64 40 S88 61.333333 100 40\"/>"
+  "suffix-wave": "<path d=\"M28 40 C40 18.666667 52 18.666667 64 40 S88 61.333333 100 40\"/>",
+  "baseline": "<path d=\"M16 102 H112\"/>",
+  "three-rays": "<path d=\"M32 30 L44 42 M64 26 V42 M96 30 L84 42\"/>",
+  "open-diamond": "<path d=\"M27 59 L64 26 L101 59 M27 69 L64 102 L101 69\"/>",
+  "stem-fork": "<path d=\"M38 26 L64 46 L90 26 M64 46 V82\"/>",
+  "shallow-wave": "<path d=\"M24 64 C38 52 50 52 64 64 S90 76 104 64\"/>"
 }

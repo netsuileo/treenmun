@@ -17,16 +17,31 @@ SOURCE = BASE.parent / "svg"
 TITLE = "Treenmun, version 26.11.2026"
 ROOT_DESIGNS = json.loads((BASE.parent / "root-designs.json").read_text(encoding="utf-8"))
 MARKERS = {"[": "ka", "]": "tu", "(": "sha", ")": "lo"}
-ROOTS = {form: design for form, design in ROOT_DESIGNS.items() if form not in MARKERS.values()}
+ROOT_SIGNS = ROOT_DESIGNS.keys() - MARKERS.values()
 SUFFIXES = json.loads((BASE.parent / "suffix-designs.json").read_text(encoding="utf-8"))
 VOCABULARY = {}
+ROOTS = []
+SELECTORS = []
+section = None
 for line in (BASE.parent / "vocabulary.md").read_text(encoding="utf-8").splitlines():
-    if line.startswith("| !["):
+    if line.startswith("## "):
+        section = line[3:].strip()
+    if line.startswith("| ![") or (section in ("Roots", "Selectors") and line.startswith("| — |")):
         form, meaning, etymology = line.split("|")[-4:-1]
         form = form.strip().strip("`")
-        VOCABULARY[form] = dict(form=form, meaning=meaning.strip(), etymology=etymology.strip(), file=f"{form}.svg")
-if set(ROOTS) - VOCABULARY.keys():
+        if section == "Roots":
+            ROOTS.append(form)
+            if line.startswith("| ![") != (form in ROOT_SIGNS):
+                raise ValueError(f"Root sign and design inventory disagree: {form}")
+        elif section == "Selectors":
+            if not line.startswith("| — |"):
+                raise ValueError(f"Selectors have no sign: {form}")
+            SELECTORS.append(form)
+        VOCABULARY[form] = dict(meaning=meaning.strip(), etymology=etymology.strip())
+if ROOT_SIGNS - set(ROOTS):
     raise ValueError("Every root design needs a vocabulary entry")
+MORPHEME_COUNT = len(ROOTS) + len(SELECTORS) + len(SUFFIXES) + len(MARKERS)
+SIGN_COUNT = len(ROOT_SIGNS) + len(SUFFIXES) + len(MARKERS)
 SUFFIX_MEANINGS = dict(en="construct a relationship", an="view through the root’s perspective", ek="logical negation", om="possibility",
     us="intention", il="ongoing aspect", at="completed aspect", am="inquiry towards the marked element",
     ed="direct observation", ir="inference", ov="counteract or prevent", er="semantic opposite",
@@ -66,7 +81,7 @@ def sprite():
 @lru_cache(maxsize=None)
 def split_word(form):
     """Split a native word into roots and suffixes."""
-    roots = sorted(ROOTS, key=len, reverse=True)
+    roots = sorted(ROOT_SIGNS, key=len, reverse=True)
     suffixes = [key.lstrip("-") for key in SUFFIXES]
 
     def endings(rest):
@@ -98,12 +113,16 @@ def split_word(form):
 
 
 def glyph(form, category="root"):
-    width = 128 * len(split_word(form)) if form in VOCABULARY and category != "bracket" else 128
-    return (f'<svg class="glyph {category}" viewBox="0 0 {width} 128" aria-hidden="true" '
+    cells = len(split_word(form)) if category == "root" else 1
+    height = 60 if category == "suffix" else 80
+    return (f'<svg class="glyph {category}" viewBox="0 0 {60 * cells} {height}" aria-hidden="true" '
             f'focusable="false"><use href="#tm-word-{form}"></use></svg>')
 
 
 def native(form):
+    if form.lower() in SELECTORS:
+        meaning = VOCABULARY[form.lower()]["meaning"]
+        return f'<span class="word" title="{escape(meaning, quote=True)}">{escape(form)}</span>'
     parts = split_word(form.lower())
     stem_parts = tuple(part for part in parts if part not in SUFFIX_MEANINGS)
     stem = "".join(stem_parts)
@@ -132,8 +151,8 @@ def bracket(written):
 
 def render_text(text):
     rendered = []
-    end = ('<svg class="glyph sentence-end" viewBox="0 0 40 128" role="img" aria-label="Sentence end" '
-           'focusable="false"><circle cx="20" cy="64" r="7" fill="currentColor" stroke="none"></circle></svg>')
+    end = ('<svg class="glyph sentence-end" viewBox="0 0 20 80" role="img" aria-label="Sentence end" '
+           'focusable="false"><circle cx="10" cy="40" r="4" fill="currentColor" stroke="none"></circle></svg>')
     depth = 0
     for match in re.finditer(r"\[([^\[\]]*)\](am\b)?|\)am\b|[A-Za-z]+|[^\w\s]", text):
         token = match[0]
@@ -174,7 +193,10 @@ def reading_page():
         "ROOT_COUNT": len(ROOTS),
         "SUFFIX_COUNT": len(SUFFIXES),
         "MARKER_COUNT": len(MARKERS),
-        "CORE_COUNT": len(ROOTS) + len(SUFFIXES) + len(MARKERS),
+        "ROOT_SIGN_COUNT": len(ROOT_SIGNS),
+        "SELECTOR_COUNT": len(SELECTORS),
+                "MORPHEME_COUNT": MORPHEME_COUNT,
+                "SIGN_COUNT": SIGN_COUNT,
     }
     for name, count in counts.items():
         reading = reading.replace("{{" + name + "}}", f"{count:,}")
@@ -212,12 +234,39 @@ def vocabulary():
     for form in ROOTS:
         item = VOCABULARY[form]
         search = f'{form} {item["meaning"]} {item["etymology"]}'.lower()
+        heading = f'<h3>{escape(form)}</h3><p class="small">Romanization only</p>'
+        if form in ROOT_SIGNS:
+            heading = (f'<div class="vocab-symbol">{native(form)}</div>'
+                       f'<h3><a href="assets/glyphs/{form}.svg" title="Open the {form} SVG">{form}</a></h3>')
         cards.append(f'<article class="vocab-card" data-search="{escape(search, quote=True)}">'
-                     f'<div class="vocab-symbol">{native(form)}</div>'
-                     f'<h3><a href="assets/glyphs/{item["file"]}" title="Open the {form} SVG">{form}</a></h3>'
+                     f'{heading}'
                      f'<p>{escape(item["meaning"])}</p>'
                      f'<p class="small etymology">Etymology: {markdown_inline(item["etymology"])}</p></article>')
     return ''.join(cards)
+
+
+def training_page():
+    items = []
+    atlas = []
+    groups = [
+        ('root', 'Roots', [(form, VOCABULARY[form]['meaning'], form if form in ROOT_SIGNS else None) for form in ROOTS]),
+        ('selector', 'Selectors (romanization only)', [(form, VOCABULARY[form]['meaning'], None) for form in SELECTORS]),
+        ('suffix', 'Suffixes', [(form, SUFFIX_MEANINGS[form[1:]], 'suffix' + form) for form in SUFFIXES]),
+        ('marker', 'Spoken bracket markers', [(form, VOCABULARY[form]['meaning'] + f' ({written})', form) for written, form in MARKERS.items()]),
+    ]
+    for kind, title, entries in groups:
+        atlas.append(f'<h3>{title}</h3><dl class="atlas-grid">')
+        for form, meaning, glyph_name in entries:
+            sign = f'assets/glyphs/{glyph_name}.svg' if glyph_name else ''
+            items.append(dict(form=form, meaning=meaning, kind=kind, sign=sign))
+            height = 48 if kind == 'suffix' else 64
+            image = f'<img src="{sign}" width="48" height="{height}" alt="">' if sign else ''
+            atlas.append(f'<div><dt>{image}<code>{escape(form)}</code></dt><dd>{escape(meaning)}</dd></div>')
+        atlas.append('</dl>')
+    grammar = json.loads((BASE / 'content' / 'training-grammar.json').read_text(encoding='utf-8'))
+    payload = json.dumps(dict(items=items, grammar=grammar), ensure_ascii=False).replace('<', r'\u003c')
+    template = (BASE / 'content' / 'training.html').read_text(encoding='utf-8')
+    return template.replace('{{REFERENCE}}', ''.join(atlas)).replace('{{TRAINING_DATA}}', payload)
 
 
 def main():
@@ -241,6 +290,11 @@ def main():
         f'<p>{escape(VOCABULARY[form]["meaning"])}</p></div></article>'
         for written, form in MARKERS.items()
     )
+    selector_rows = ''.join(
+        f'<tr><th scope="row"><code>{escape(form)}</code></th><td>{escape(VOCABULARY[form]["meaning"])}</td>'
+        f'<td>{markdown_inline(VOCABULARY[form]["etymology"])}</td></tr>' for form in SELECTORS
+    )
+    grammar = grammar.replace('{{SELECTOR_ROWS}}', selector_rows)
     intro_text = '[fear] rang. [fear] tsen. [fear] shen.'
     introduction = example(intro_text, intro_text, 'Fear arises. Fear changes. Fear ceases.')
     html = f'''<!doctype html>
@@ -256,8 +310,8 @@ def main():
 <a class="skip-link" href="#main">Skip to content</a>
 <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false"><defs>{sprite()}</defs></svg>
 <header class="site-header"><div class="container header-inner">
-<a class="brand" href="#top" aria-label="Treenmun, version 26.11.2026 — home"><svg class="brand-mark" viewBox="0 0 256 128" aria-hidden="true"><use href="#tm-word-treenmun"></use></svg><span>Treenmun<small>version 26.11.2026</small></span></a>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#reading">Reading</a><a href="#vocabulary">Vocabulary</a><a href="#grammar">Grammar</a></nav>
+<a class="brand" href="#top" aria-label="Treenmun, version 26.11.2026 — home"><svg class="brand-mark" viewBox="0 0 120 80" aria-hidden="true"><use href="#tm-word-treenmun"></use></svg><span>Treenmun<small>version 26.11.2026</small></span></a>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#reading">Reading</a><a href="#vocabulary">Vocabulary</a><a href="#grammar">Grammar</a><a href="training.html">Training</a></nav>
 </div></header>
 <main id="main" class="container">
 <section class="hero" aria-labelledby="page-title"><div>
@@ -267,31 +321,35 @@ def main():
 <p class="hero-copy">A few roots for the things that happen. A place for any word you need. A language for noticing experience, expressing intention, and speaking with care.</p>
 <div class="actions"><a class="button" href="#about">Meet the language</a><a class="button secondary" href="reading.html">Read the script →</a></div>
 </div><div class="hero-signs"><div class="sign-trio">{trio}</div><p>Let the language grow through experience.</p></div></section>
-<dl class="stats" aria-label="Language at a glance"><div><dt>{len(ROOTS)}</dt><dd>native roots</dd></div><div><dt>{len(SUFFIXES)}</dt><dd>grammar endings</dd></div><div><dt>{len(MARKERS)}</dt><dd>bracket markers</dd></div><div><dt>{len(ROOTS) + len(SUFFIXES) + len(MARKERS)}</dt><dd>core morphemes</dd></div></dl>
+<dl class="stats" aria-label="Language at a glance"><div><dt>{len(ROOTS)}</dt><dd>native roots</dd></div><div><dt>{len(SUFFIXES)}</dt><dd>grammar endings</dd></div><div><dt>{len(MARKERS)}</dt><dd>bracket markers</dd></div><div><dt>{len(SELECTORS)}</dt><dd>selectors</dd></div></dl>
 <section id="about" class="section"><header class="section-heading"><p class="eyebrow">01 / Introduction</p><h2>A language of unfolding things</h2>
 <p class="lede">Treenmun is a Buddhist-inspired constructed language for mindful reflection, everyday conversation, journaling, and compassionate expression. It complements your ordinary language rather than replacing it.</p></header>
 <p>Its name joins <code>treen</code>, “attend mindfully,” with <code>mun</code>, “think”: <em>thinking with awareness</em>, pronounced /ˈtreːn.mun/ under the working phonology. Learn a small vocabulary of processes, then borrow other concepts inside <code>[ … ]</code>. Use <code>( … )</code> when a native expression needs to be treated as one unit. You can start using it before learning a large dictionary.</p>
 <div class="principles"><article><h3>Processes, not fixed labels</h3><p>Notice what arises, changes, and ceases. Express experience and behavior without turning a moment into a permanent identity.</p></article><article><h3>Relationships, not ownership</h3><p>Describe the guitar being used or the feeling being experienced. Make the relationship explicit rather than relying on a grammatical possessive.</p></article><article><h3>Care, not certainty</h3><p>Distinguish wanting, intending, and acting; distinguish direct observation from inference. Describe harm and relief without declaring an inherent moral essence.</p></article></div>
 {introduction}
-<p class="small">Current core: {len(ROOTS) + len(SUFFIXES) + len(MARKERS)} morphemes—{len(ROOTS)} native roots, {len(SUFFIXES)} grammar endings, and {len(MARKERS)} bracket markers. <code>Tok!</code> affirms: “Yes!” / “Indeed!” The script shown here includes the latest equal-height glyphs, enlarged dots, and centered-dot sentence endings.</p></section>
+{example('[Anna] huumil.', '[Anna] huumil.', 'Anna is breathing.')}
+<p class="small">Current core: {MORPHEME_COUNT} morphemes—{len(ROOTS)} native roots, {len(SELECTORS)} selectors, {len(SUFFIXES)} grammar endings, and {len(MARKERS)} bracket markers. There are {SIGN_COUNT} signs; selectors are written in romanization. <code>Tok!</code> affirms: “Yes!” / “Indeed!” Roots and bracket markers occupy 60 × 80 cells. Suffixes are 60 × 60 and sit at mid-height beside them. Two-root compounds span 120 × 80; a centered dot marks the end of a sentence.</p></section>
 <section id="reading" class="section"><header class="section-heading"><p class="eyebrow">02 / Reading</p><h2>Between rain and lamplight</h2><p class="lede">Borrowing corners enclose English words; rounded brackets group native expressions. Turn on romanization in the reader to see <code>[ ]</code> and <code>( )</code> alongside the glyphs.</p></header>
 <div class="reading-excerpt">{excerpt}</div>
 <p class="small">A visual specimen, not an authoritative grammar exercise. The full text has 12 sections and 60 paragraphs; some constructions are exploratory. Hover over native words for their readings and morpheme meanings.</p>
 <div class="actions"><a class="button" href="reading.html">Open the full reading sample →</a><a class="button secondary" href="#grammar">Understand the structure</a></div></section>
-<section id="vocabulary" class="section"><header class="section-heading"><p class="eyebrow">03 / Vocabulary</p><h2>{len(ROOTS)} roots. Many possibilities.</h2><p class="lede">Roots name concepts, experiences, modalities, and processes and can serve flexible grammatical roles. Compounds are head-final: earlier roots describe the final root. Click a root’s name to open its standalone SVG.</p></header>
+<section id="vocabulary" class="section"><header class="section-heading"><p class="eyebrow">03 / Vocabulary</p><h2>{len(ROOTS)} roots. Many possibilities.</h2><p class="lede">Roots name concepts, experiences, modalities, and processes and can serve flexible grammatical roles. Compounds are head-final: earlier roots describe the final root. {len(ROOT_SIGNS)} roots have signs. Select a linked root name to open its SVG. The <a href="#selectors">selectors</a> are listed separately and have no signs.</p></header>
 <div class="vocab-tools" role="search" aria-label="Filter vocabulary"><div class="field search"><label for="vocab-search">Find a root or meaning</label><input id="vocab-search" type="search" placeholder="Try “think”, “change”, or “mun”…" autocomplete="off" aria-controls="root-list"></div><button class="button secondary" id="reset-search" type="button">Reset</button></div>
 <p id="vocab-count" class="vocab-status" role="status" aria-live="polite">{len(ROOTS)} roots</p><noscript><p class="small">All roots are listed below. Filtering is an optional JavaScript enhancement.</p></noscript>
 <div id="root-list" class="vocabulary-grid">{vocabulary()}</div><p id="no-results" class="notice" hidden>No matching roots. Try a different word or reset the filters.</p>
+<h3>Reading related signs</h3><p>{native("baal")} (give) and {native("lom")} (receive) mirror the chevron and dot above the same baseline. {native("gos")} (meet) and {native("sul")} (accompany) share an open diamond: look for the solid dot in the first and the open ring in the second. These shared shapes are called radicals; they are not pronounced separately.</p>
 <h3 style="margin-top:32px">Borrowing and grouping brackets</h3><div class="borrowing-cards">{brackets}</div>
 <p class="small" style="margin-top:18px"><code>shen</code> means cease; <code>suun</code> means relieve suffering. They are distinct roots. Native roots are monosyllabic; native words stress the first syllable and distinguish long from short vowels. See <a href="#grammar-pronunciation">word shape</a>.</p></section>
 {grammar}
+<section id="training" class="section"><p class="eyebrow">05 / Training</p><h2>Put the guide away</h2><p>Can you tell giving from receiving by the sign alone? Read a glyph, recall a meaning, or test what changes when you move a question ending. Practice one topic at a time or mix them in a shuffled round.</p><a class="button" href="training.html">Open the practice desk →</a></section>
 </main>
 <footer class="site-footer"><div class="container footer-inner"><p><strong>{TITLE}</strong><br>A working language, growing through use.</p><p>Local artwork · No external fonts or services<br><a href="reading.html">Reading sample</a> · <a href="#vocabulary">Vocabulary</a> · <a href="#top">Back to top ↑</a></p></div></footer>
 </body></html>
 '''
     (BASE / "index.html").write_text(html, encoding="utf-8")
     (BASE / "reading.html").write_text(reading, encoding="utf-8")
-    print(f'Built {TITLE}: index.html, reading.html, and {len(source_files)} local SVG assets.')
+    (BASE / 'training.html').write_text(training_page(), encoding='utf-8')
+    print(f'Built {TITLE}: index.html, reading.html, training.html, and {len(source_files)} local SVG assets.')
 
 
 if __name__ == "__main__":

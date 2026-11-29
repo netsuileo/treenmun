@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun vak</title>
-<desc id="description">speak. Redrawn from vak.png. Keeps the left-facing open mouth and three separate rightward sound rays; makes all straight segments axial or 45 degrees.</desc>
-<defs><g id="speech-wedge"><path d="M64 24 L24 64 L64 104"/></g><g id="word-vak"><g transform="matrix(0.9500000000 0 0 0.9500000000 -0.6000000000 3.2000000000)" stroke-width="4.2105263158" data-ink-height="80"><use href="#speech-wedge"/><path d="M88 40 L104 24 M88 64 H112 M88 88 L104 104"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-vak"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun vak</title>
+  <desc id="description">speak. Left-pointing mouth chevron with three separate sound rays to the right.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-vak">
+      <path data-radical="speech-wedge" d="M32.25 11.25 3.5 40 32.25 68.75" />
+      <path d="M39.25 22.75 50.75 11.25M39.25 40H56.5M39.25 57.25 50.75 68.75" />
+    </g>
+  </defs>
+  <use href="#word-vak" />
 </svg>

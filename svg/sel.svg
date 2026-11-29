@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun sel</title>
-<desc id="description">want, desire. Redrawn from sel.png. Keeps the rising curved reach ending in a closed upper-right loop; shares the small loop with zum.</desc>
-<defs><g id="small-ring"><circle cx="64" cy="64" r="12"/></g><g id="word-sel"><g transform="matrix(0.9047619048 0 0 0.9047619048 6.0952380952 7.9047619048)" stroke-width="4.4210526316" data-ink-height="80"><use href="#small-ring" transform="translate(28 -32)"/><path d="M24 104 C24 64 48 32 80 32"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-sel"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun sel</title>
+  <desc id="description">want, desire. Rising curved reach ending in a small closed upper-right loop, shared with zum.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-sel">
+      <path data-radical="small-ring" d="M40.6 20.125C40.6 24.5157 44.1593 28.075 48.55 28.075C52.9407 28.075 56.5 24.5157 56.5 20.125C56.5 15.7343 52.9407 12.175 48.55 12.175C44.1593 12.175 40.6 15.7343 40.6 20.125Z" />
+      <path d="M3.5 67.825C3.5 41.325 19.4 20.125 40.6 20.125" />
+    </g>
+  </defs>
+  <use href="#word-sel" />
 </svg>

@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun sot</title>
-<desc id="description">sound, auditory modality. Redrawn from wen.png. Revised after the reading test: the enlarged dot sits inside the right-facing arc, shifted slightly left from the first revision.</desc>
-<defs><g id="arch"><path d="M24 64 A40 40 0 0 1 104 64"/></g><g id="dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="word-sot"><g transform="matrix(0.9500000000 0 0 0.9500000000 -15.8000000000 3.2000000000)" stroke-width="4.2105263158" data-ink-height="80"><use href="#arch" transform="rotate(90 64 64)"/></g><use href="#dot" transform="translate(60.2000000000 64.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-sot"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun sot</title>
+  <desc id="description">sound, auditory modality. Sideways arc with interior dot; reuses rang/shen arc.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-sot">
+      <path data-radical="arch" d="M11.75 3.5C31.9084 3.5 48.25 19.8416 48.25 40C48.25 60.1584 31.9084 76.5 11.75 76.5" />
+      <circle data-radical="dot" cx="26.35" cy="40" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-sot" />
 </svg>

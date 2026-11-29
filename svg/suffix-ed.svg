@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun -ed</title>
-<desc id="description">direct observation. Redrawn from suffix-ed.png. Keeps two identical rings and the dot inside the upper ring, with upper center at (64,44); fits the common-height suffix frame.</desc>
-<defs><g id="suffix-dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="word-ed"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/><use href="#suffix-ring" transform="translate(0 -48)"/></g><use href="#suffix-dot" transform="translate(64.0000000000 43.2727272727)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-ed"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun -ed</title>
+  <desc id="description">direct observation. Two equal rings stacked vertically; centered dot inside the upper ring.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-ed">
+      <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+      <circle data-radical="suffix-ring" cx="30" cy="16" r="11" />
+      <circle data-radical="suffix-dot" cx="30" cy="16" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-ed" />
 </svg>

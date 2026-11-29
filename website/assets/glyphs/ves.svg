@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun ves</title>
+  <desc id="description">touch, make contact. Five detached rays fan out above an open ring.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-ves">
+      <path data-radical="three-rays" d="M11.5652 20.413 18.4783 27.3261M30 18.1087V27.3261M48.4348 20.413 41.5217 27.3261" />
+      <path data-radical="small-ring" d="M19.6304 51.5217C19.6304 57.2487 24.273 61.8913 30 61.8913C35.727 61.8913 40.3696 57.2487 40.3696 51.5217C40.3696 45.7948 35.727 41.1522 30 41.1522C24.273 41.1522 19.6304 45.7948 19.6304 51.5217Z" />
+      <path d="M3.5 34.2391 11.5652 38.2717M56.5 34.2391 48.4348 38.2717" />
+    </g>
+  </defs>
+  <use href="#word-ves" />
+</svg>

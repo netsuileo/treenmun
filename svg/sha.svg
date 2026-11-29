@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun sha</title>
-<desc id="description">Open a Treenmun expression group. A single rounded parenthesis opening to the right.</desc>
-<defs><g id="grouping-parenthesis"><path d="M76 26 Q28 64 76 102"/></g><g id="word-sha"><use href="#grouping-parenthesis"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-sha"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun sha</title>
+  <desc id="description">Open a Treenmun expression group. Rounded opening bracket: a single curve opening to the right.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-sha">
+      <path data-radical="grouping-parenthesis" d="M41.5263 3.5Q-4.5789 40 41.5263 76.5" />
+    </g>
+  </defs>
+  <use href="#word-sha" />
 </svg>

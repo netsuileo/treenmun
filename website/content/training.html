@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training — Treenmun</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="training.css">
+  <script src="training.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to training</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/glyphs/treenmun.svg" width="51" height="34" alt=""> Treenmun</a>
+    <nav aria-label="Site"><a href="index.html">Language guide</a><a href="reading.html">Reader</a></nav>
+  </div></header>
+  <main class="container" id="main">
+    <header class="training-intro">
+      <p class="eyebrow">Treenmun / Study notebook</p>
+      <h1>Treenmun training</h1>
+      <p class="lede">An arch with a dot above means “arise.” Turn the whole sign over and it means “cease.” Start with that distinction, then follow a process from its first stroke to its place in a sentence.</p>
+      <div class="actions"><a class="button" href="#lessons">Learn the signs</a><a class="button secondary" href="#practice">Start practicing</a></div>
+    </header>
+    <section id="lessons" class="section" aria-labelledby="lesson-title">
+      <p class="eyebrow">01 / Guided study</p><h2 id="lesson-title">From stroke to sentence</h2>
+      <div class="lesson-grid">
+        <article><h3>1. Name the change</h3>
+          <div class="specimens"><figure><img src="assets/glyphs/rang.svg" alt="An arch with a dot above"><figcaption>rang · arise</figcaption></figure><figure><img src="assets/glyphs/shen.svg" alt="An inverted arch with a dot below"><figcaption>shen · cease</figcaption></figure></div>
+          <p>Trace the arch, then locate the dot. In <code>[fear] rang.</code> fear arises; replace the final root with <code>shen</code> and fear ceases. The participant stays the same.</p>
+          <p><strong>Try:</strong> Cover the captions. Name each process, then turn away and draw the two signs from memory. Check the orientation, not just the presence of a dot.</p></article>
+        <article><h3>2. Read the small difference</h3>
+          <div class="specimens"><figure><img src="assets/glyphs/suffix-en.svg" alt="A horizontal line above a ring"><figcaption>-en · relationship</figcaption></figure><figure><img src="assets/glyphs/suffix-an.svg" alt="A dot above a ring"><figcaption>-an · perspective</figcaption></figure></div>
+          <p>Both endings have a lower ring. Look above it: a line in <code>-en</code>, a dot in <code>-an</code>. With <code>-en</code>, ask “what is related through this process?” With <code>-an</code>, ask “through what lens?”</p>
+          <p><strong>Try:</strong> In <code>[music] sotsaamen</code>, hearing relates the listener and the music. In <code>kanan [bread]</code>, eating bread is the lens through which another process is viewed.</p></article>
+        <article><h3>3. Build a predicate</h3>
+          <p>Read <code>sot + saam</code> from the end back: <code>saam</code> is perception; <code>sot</code> makes it auditory. Together, <code>sotsaam</code> means “hear.” Now attach <code>-il</code>: <code>sotsaamil</code> presents the hearing as ongoing.</p>
+          <p><strong>Try:</strong> Swap <code>-il</code> for <code>-at</code>. The hearing is now viewed as complete. Neither ending tells you the date; both describe how you view the process.</p></article>
+        <article><h3>4. Find the question</h3>
+          <p>In <code>[music] sotsaamilam?</code>, the brackets enclose a borrowing and the process comes last. Split the tail: <code>-il</code> marks ongoing hearing; <code>-am</code> asks whether it is happening.</p>
+          <p><strong>Try:</strong> Compare <code>[music]am sotsaamil?</code> The question now targets the music: “What music is being heard now?” In the <a href="reading.html">reader</a>, find a bracketed borrowing before turning on romanization to check your reading.</p></article>
+      </div>
+    </section>
+    <section id="practice" class="section" aria-labelledby="practice-title">
+      <p class="eyebrow">02 / Recall</p><h2 id="practice-title">Practice desk</h2>
+      <p>Start with ten roots. When you can give both the meaning and a visual cue, switch to suffixes and markers. For selectors, match romanized forms to meanings; there are no signs to memorize. Finish with a mixed set. For each miss, compare the two forms in the atlas before trying again.</p>
+      <noscript><p class="notice">Interactive practice needs JavaScript. The lessons and study atlas can be read without it.</p></noscript>
+      <div class="practice-tools"><label class="field" for="practice-mode">Practice topic<select id="practice-mode"><option value="mixed">Mixed practice</option><option value="root">Roots</option><option value="selector">Selectors</option><option value="suffix">Suffixes</option><option value="marker">Markers</option><option value="sign">All signs</option><option value="grammar">Grammar</option></select></label>
+        <label class="field" for="practice-length">Set length<select id="practice-length"><option value="10">10 questions</option><option value="25">25 questions</option><option value="all">All questions</option></select></label>
+        <button class="button" type="button" id="start">Start practice</button>
+      </div>
+      <div id="exercise" hidden>
+        <p id="status" role="status"></p><h3 id="prompt" tabindex="-1"></h3>
+        <img id="symbol" alt="Practice glyph" width="96" hidden>
+        <div id="choices" role="group" aria-labelledby="prompt"></div><div id="feedback" role="status"></div>
+        <div class="actions"><button class="button" type="button" id="next" hidden>Next question</button><button class="button secondary" type="button" id="retry" hidden>Review missed questions</button></div>
+      </div>
+    </section>
+    <section id="atlas" class="section" aria-labelledby="atlas-title">
+      <p class="eyebrow">03 / Reference</p><h2 id="atlas-title">Visual study atlas</h2>
+      <p>Study these forms in pairs. Cover the meanings and name what you see; then cover the signs and sketch what you remember. For usage in context, consult the <a href="index.html#grammar">grammar guide</a>.</p>
+      {{REFERENCE}}
+    </section>
+  </main>
+  <script id="training-data" type="application/json">{{TRAINING_DATA}}</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun zim</title>
+  <desc id="description">recognize, identify. A tall open vessel surrounds a smaller top-right corner.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-zim">
+      <path data-radical="bowl" d="M3.5 28.075C3.5 49.275 14.1 65.175 30 65.175C45.9 65.175 56.5 49.275 56.5 28.075" />
+      <path data-radical="borrowing-corner" d="M14.153 23.782H39.593V49.222" />
+      <path d="M3.5 14.825V28.075M56.5 14.825V28.075" />
+    </g>
+  </defs>
+  <use href="#word-zim" />
+</svg>

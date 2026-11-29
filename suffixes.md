@@ -10,11 +10,11 @@ Suffixes are optional and have the form **VC**. Their signs share a lower ring.
 |---|---|---|---|
 | ![-en](svg/suffix-en.svg) | `-en` | construct a relationship | `zumen` — relationship through use |
 | ![-an](svg/suffix-an.svg) | `-an` | view through the root’s perspective | `zuman` — through use |
-| ![-ek](svg/suffix-ek.svg) | `-ek` | logical negation | `drekek` — not harm |
+| ![-ek](svg/suffix-ek.svg) | `-ek` | logical negation | `gemek` — not consent (not necessarily `dap`, an explicit refusal) |
 | ![-om](svg/suffix-om.svg) | `-om` | possibility | `tokom` — may / can act |
-| ![-us](svg/suffix-us.svg) | `-us` | intention | `lenus` — intend to go |
-| ![-il](svg/suffix-il.svg) | `-il` | ongoing aspect | `kanil` — currently eating |
-| ![-at](svg/suffix-at.svg) | `-at` | completed aspect | `lumat` — finished drinking |
+| ![-us](svg/suffix-us.svg) | `-us` | intention | `hepus` — intend to help |
+| ![-il](svg/suffix-il.svg) | `-il` | ongoing aspect | `huumil` — currently breathing |
+| ![-at](svg/suffix-at.svg) | `-at` | completed aspect | `lomat` — received |
 | ![-am](svg/suffix-am.svg) | `-am` | inquiry towards the marked element | `numam` — sleep? |
 | ![-ed](svg/suffix-ed.svg) | `-ed` | direct observation | `ranged` — arising, directly observed |
 | ![-ir](svg/suffix-ir.svg) | `-ir` | inference | `rangir` — arising, inferred |

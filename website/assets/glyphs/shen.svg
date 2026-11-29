@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun shen</title>
-<desc id="description">cease, end. Redrawn from shen.png. A precise vertical reflection of rang, keeping the lower arc and the dot below.</desc>
-<defs><g id="arch"><path d="M24 64 A40 40 0 0 1 104 64"/></g><g id="dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="word-shen"><g transform="matrix(1.1875000000 0 0 1.1875000000 -12.0000000000 -21.5000000000)" stroke-width="3.3684210526" data-ink-height="80"><use href="#arch" transform="translate(0 -24) rotate(180 64 64)"/></g><use href="#dot" transform="translate(64.0000000000 100.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-shen"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun shen</title>
+  <desc id="description">cease, end. Upward-opening arc with a detached centered dot below; vertical reflection of rang.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-shen">
+      <path data-radical="arch" d="M56.5 20.25C56.5 34.8855 44.6355 46.75 30 46.75C15.3645 46.75 3.5 34.8855 3.5 20.25" />
+      <circle data-radical="dot" cx="30" cy="57.75" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-shen" />
 </svg>

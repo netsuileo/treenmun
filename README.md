@@ -20,9 +20,11 @@ Treenmun is a Buddhist-inspired constructed language for reflection, meditation,
 [fear] shen.    Fear ceases.
 ```
 
+`[Anna] huumil.` means “Anna is breathing.” The [sign for `huum`](svg/huum.svg) means “breathe”; the ending `-il` marks the process as ongoing.
+
 ## Explore
 
-- [Vocabulary](vocabulary.md) — illustrated roots, bracket markers, and compounds.
+- [Vocabulary](vocabulary.md) — roots, selectors, bracket markers, and compounds.
 - [Suffixes](suffixes.md) — all fourteen endings, their meanings, available signs, and examples.
 - [Grammar](grammar.md) — clause structure, grouping, relationships, and examples.
 - [Language specification](treenmun.md) — complete working specification and design discussion.

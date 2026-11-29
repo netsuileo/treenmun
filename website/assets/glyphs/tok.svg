@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun tok</title>
-<desc id="description">do, act. Redrawn from tok.png. Keeps a wave crossed by an ascending stroke; straightens the crossing to exactly 45 degrees.</desc>
-<defs><g id="wave"><path d="M24 64 C40 32 48 32 64 64 S88 96 104 64"/></g><g id="word-tok"><g transform="matrix(0.9500000000 0 0 0.9500000000 3.2000000000 3.2000000000)" stroke-width="4.2105263158" data-ink-height="80"><use href="#wave"/><path d="M24 104 L104 24"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-tok"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun tok</title>
+  <desc id="description">do, act. Horizontal wave crossed by a rising diagonal.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-tok">
+      <path data-radical="wave" d="M3.5 40C14.1 18.8 19.4 18.8 30 40C40.6 61.2 45.9 61.2 56.5 40" />
+      <path d="M3.5 66.5 56.5 13.5" />
+    </g>
+  </defs>
+  <use href="#word-tok" />
 </svg>

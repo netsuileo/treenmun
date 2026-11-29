@@ -1,5 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun -at</title>
-<desc id="description">completed aspect. Redrawn from suffix-at.png. Retains two closely spaced horizontal strokes and a centered dot above them; regularizes the slight sag and unequal widths.</desc>
-<defs><g id="suffix-dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="suffix-line"><path d="M32 24 H96"/></g><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="word-at"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/><use href="#suffix-line" transform="translate(0 16)"/><use href="#suffix-line" transform="translate(0 28)"/></g><use href="#suffix-dot" transform="translate(64.0000000000 28.0000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-at"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun -at</title>
+  <desc id="description">completed aspect. Two closely spaced horizontal strokes with a centered dot above.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-at">
+      <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+      <path data-radical="suffix-line" d="M12.4 20.4 H47.6" />
+      <path data-radical="suffix-line" d="M12.4 27 H47.6" />
+      <circle data-radical="suffix-dot" cx="30" cy="11.6" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-at" />
 </svg>

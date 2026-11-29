@@ -1,5 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun passaam</title>
-<desc id="description">perceive visually, see. Composed from the unchanged pas and saam root glyphs in pronunciation order.</desc>
-<defs><g id="pas-dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="pas-eye-upper"><path d="M24 56 A40 24 0 0 1 104 56"/></g><g id="pas-word-pas"><g transform="matrix(1.1875000000 0 0 1.1875000000 -12.0000000000 -12.0000000000)" stroke-width="3.3684210526" data-ink-height="80"><use href="#pas-eye-upper"/><use href="#pas-eye-upper" transform="rotate(180 64 64)"/></g><use href="#pas-dot" transform="translate(64.0000000000 64.0000000000)"/></g><g id="saam-bowl"><path d="M24 48 C24 80 40 104 64 104 S104 80 104 48"/></g><g id="saam-dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="saam-word-saam"><g transform="matrix(0.9500000000 0 0 0.9500000000 3.2000000000 3.2000000000)" stroke-width="4.2105263158" data-ink-height="80"><use href="#saam-bowl"/><path d="M24 24 V48 M104 24 V48"/></g><use href="#saam-dot" transform="translate(64.0000000000 48.8000000000)"/></g><g id="word-passaam"><use href="#pas-word-pas"/><use href="#saam-word-saam" transform="translate(128 0)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-passaam"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun passaam</title>
+  <desc id="description">pas + saam: two adjacent 60 × 80 cells.</desc>
+  <defs>
+    <g id="word-passaam">
+      <use href="#word-pas" x="0" />
+      <use href="#word-saam" x="60" />
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-pas">
+      <path data-radical="eye-upper" d="M3.5 34.7C3.5 25.9187 15.3645 18.8 30 18.8C44.6355 18.8 56.5 25.9187 56.5 34.7" />
+      <path data-radical="eye-upper" d="M56.5 45.3C56.5 54.0813 44.6355 61.2 30 61.2C15.3645 61.2 3.5 54.0813 3.5 45.3" />
+      <circle data-radical="dot" cx="30" cy="40" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-saam">
+      <path data-radical="bowl" d="M3.5 29.4C3.5 50.6 14.1 66.5 30 66.5C45.9 66.5 56.5 50.6 56.5 29.4" />
+      <path d="M3.5 13.5V29.4M56.5 13.5V29.4" />
+      <circle data-radical="dot" cx="30" cy="29.4" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-passaam" />
 </svg>

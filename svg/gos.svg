@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun gos</title>
+  <desc id="description">meet, encounter one another. An open diamond surrounds a centered dot.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-gos">
+      <path data-radical="open-diamond" d="M3.5 36.4189 30 12.7838 56.5 36.4189M3.5 43.5811 30 67.2162 56.5 43.5811" />
+      <circle data-radical="dot" cx="30" cy="40" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-gos" />
+</svg>

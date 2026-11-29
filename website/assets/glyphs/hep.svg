@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun hep</title>
+  <desc id="description">help someone do something. An open ring rests above the support crossbar and its two sloping feet.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-hep">
+      <path data-radical="small-ring" d="M22.05 27.55C22.05 31.9407 25.6093 35.5 30 35.5C34.3907 35.5 37.95 31.9407 37.95 27.55C37.95 23.1593 34.3907 19.6 30 19.6C25.6093 19.6 22.05 23.1593 22.05 27.55Z" />
+      <path data-radical="support" d="M8.8 44.5H51.2M19.4 44.5 3.5 60.4M40.6 44.5 56.5 60.4" />
+    </g>
+  </defs>
+  <use href="#word-hep" />
+</svg>

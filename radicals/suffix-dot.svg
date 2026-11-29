@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun radical: suffix-dot</title>
-  <desc id="description">Enlarged filled suffix dot, 12 units in diameter.</desc>
-  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="64" cy="24" r="6" fill="currentColor" stroke="none"/>
+  <desc id="description">Enlarged filled suffix dot, 7 units in diameter.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="30" cy="25" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

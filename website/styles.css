@@ -27,7 +27,7 @@ code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: .88e
 .site-header { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
 .header-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 12px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font: 600 17px/1.25 var(--sans); }
-.brand-mark { width: 68px; height: 34px; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.brand-mark { width: 51px; height: 34px; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
 .brand small { display: block; font: 11px/1.8 var(--sans); color: var(--muted); letter-spacing: .06em; }
 nav { display: flex; flex-wrap: wrap; gap: 24px; font: 13px/1.5 var(--sans); }
 nav a { text-decoration: none; padding-block: 6px; }
@@ -46,7 +46,7 @@ h1 span { display: block; font-size: .42em; letter-spacing: -.015em; line-height
 .hero-signs { border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); padding: 36px 22px 28px; }
 .sign-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .sign-trio figure { margin: 0; text-align: center; }
-.sign-trio .glyph { width: 100%; height: auto; aspect-ratio: 1; }
+.sign-trio .glyph { width: auto; height: 100px; }
 .sign-trio figcaption { font: 13px/1.5 var(--sans); }
 .sign-trio figcaption span { display: block; color: var(--muted); font: italic 15px/1.6 Georgia, serif; }
 .hero-signs > p { text-align: center; font-size: 14px; color: var(--muted); padding-top: 20px; margin: 20px 0 0; border-top: 1px solid var(--rule); }
@@ -72,12 +72,12 @@ p { margin: 0 0 18px; }
 .reading-excerpt { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 26px 32px; margin-block: 24px; font-size: 20px; line-height: 2.75; }
 .reading-excerpt p { margin: 0 0 22px; }
 .reading-excerpt p:last-child { margin-bottom: 0; }
-.word { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: .08em .035em .12em; text-indent: 0; }
-.signs { display: inline-flex; align-items: center; gap: 0; line-height: 1; }
-.glyph { display: inline-block; flex: 0 0 auto; width: 1.65em; height: 1.65em; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; }
-.glyph.sentence-end { width: .5em; }
+.word { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: .08em .08em .12em; text-indent: 0; }
+.signs { display: inline-flex; align-items: center; gap: .06em; line-height: 1; }
+.glyph { display: inline-block; flex: 0 0 auto; width: auto; height: 1.65em; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; }
+.glyph.suffix { height: calc(1.65em * .75); }
 .sentence-tail { display: inline-block; white-space: nowrap; overflow-wrap: normal; }
-.loan { display: inline-flex; align-items: center; gap: .02em; max-width: 100%; vertical-align: middle; }
+.loan { display: inline-flex; align-items: center; gap: .08em; max-width: 100%; vertical-align: middle; }
 .english { line-height: 1.4; white-space: nowrap; min-width: 0; }
 .roman { display: none; }
 .vocab-tools { display: flex; gap: 18px; flex-wrap: wrap; align-items: end; margin-bottom: 12px; font: 13px/1.5 var(--sans); }
@@ -88,7 +88,7 @@ select { min-width: 140px; }
 .vocab-status { font: 12px/1.5 var(--sans); color: var(--muted); margin-block: 16px; }
 .vocabulary-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
 .vocab-card { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 20px 12px; border: 1px solid var(--rule); background: var(--surface); border-radius: 9px; }
-.vocab-symbol .glyph { width: 78px; height: 78px; }
+.vocab-symbol .glyph { height: 78px; }
 .vocab-card h3 { margin: 8px 0 5px; font: 600 18px/1.5 var(--sans); }
 .vocab-card h3 a { text-decoration: none; }
 .vocab-card h3 a:hover { text-decoration: underline; }
@@ -98,7 +98,7 @@ select { min-width: 140px; }
 .badge-proposed { background: #ece4ce; color: #67542c; }
 .borrowing-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
 .borrowing-card { display: flex; align-items: center; gap: 20px; padding: 16px; border: 1px solid var(--rule); border-radius: 8px; }
-.borrowing-card .glyph { width: 60px; height: 60px; }
+.borrowing-card .glyph { height: 60px; }
 .borrowing-card h3, .borrowing-card p { margin: 0; }
 .borrowing-card p { font-size: 14px; color: var(--muted); }
 #grammar { max-width: 880px; margin-inline: auto; }
@@ -112,7 +112,7 @@ caption { padding: 12px 18px; text-align: left; font: 12px/1.6 var(--sans); colo
 th, td { padding: 10px 18px; border-bottom: 1px solid var(--rule); vertical-align: middle; }
 thead th { font: 600 12px/1.5 var(--sans); background: var(--surface); }
 tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
-.reference-sign { display: block; width: 44px; height: 44px; max-width: none; }
+.reference-sign { display: block; width: 33px; height: 33px; max-width: none; }
 .site-footer { padding-block: 36px 48px; color: var(--muted); font: 12px/1.8 var(--sans); }
 .footer-inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 .site-footer p { margin: 0; }
@@ -120,19 +120,18 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .hero { gap: 28px; padding-top: 56px; }
   .vocabulary-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   nav { gap: 16px; }
-  .brand-mark { width: 52px; }
 }
 @media (max-width: 650px) {
   html { scroll-padding-top: 148px; }
   .container { width: calc(100% - 40px); }
   .header-inner { display: block; min-height: 0; padding-block: 11px 9px; }
   .brand { gap: 8px; }
-  .brand-mark { height: 28px; }
+  .brand-mark { width: 42px; height: 28px; }
   .brand small { display: inline; padding-left: 7px; font-size: 10px; }
   nav { margin-top: 8px; justify-content: space-between; gap: 5px 14px; font-size: 12px; }
   .hero { display: block; padding-block: 42px 32px; }
   .hero-signs { margin-top: 30px; padding-top: 18px; }
-  .sign-trio .glyph { width: 84px; height: 84px; }
+  .sign-trio .glyph { height: 84px; }
   .hero-signs > p { margin-top: 14px; padding-top: 14px; }
   .stats { grid-template-columns: repeat(2, 1fr); gap: 22px 0; }
   .stats div:nth-child(2) { border-right: 0; }

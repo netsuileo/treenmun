@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun radical: suffix-wave</title>
   <desc id="description">Shallow horizontal S-wave.</desc>
-  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M28 40 C40 18.666667 52 18.666667 64 40 S88 61.333333 100 40"/>
+  <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10.2 20.35 C16.8 8.6167 23.4 8.6167 30 20.35 S43.2 32.0833 49.8 20.35" />
   </g>
 </svg>

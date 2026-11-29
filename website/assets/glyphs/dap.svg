@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun dap</title>
+  <desc id="description">decline, refuse a proposal. A horizontal bar above a rounded arch with descending sides.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-dap">
+      <path data-radical="baseline" d="M3.5 20.0417H56.5" />
+      <path data-radical="arch" d="M7.9167 51.125C7.9167 38.9287 17.8037 29.0417 30 29.0417C42.1963 29.0417 52.0833 38.9287 52.0833 51.125" />
+      <path d="M7.9167 51.125V59.9583M52.0833 51.125V59.9583" />
+    </g>
+  </defs>
+  <use href="#word-dap" />
+</svg>

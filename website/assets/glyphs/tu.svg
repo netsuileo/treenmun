@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun tu</title>
-<desc id="description">close borrowing. Redrawn from tu.png. Keeps the closing bottom-right corner as an exact 180-degree counterpart to ka.</desc>
-<defs><g id="borrowing-corner"><path d="M104 24 H24 V104"/></g><g id="word-tu"><g transform="matrix(0.9500000000 0 0 0.9500000000 3.2000000000 3.2000000000)" stroke-width="4.2105263158" data-ink-height="80"><use href="#borrowing-corner" transform="rotate(180 64 64)"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-tu"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun tu</title>
+  <desc id="description">close borrowing. Bottom-right borrowing corner, like `┘`; 180-degree rotation of ka.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-tu">
+      <path data-radical="borrowing-corner" d="M3.5 66.5H56.5V13.5" />
+    </g>
+  </defs>
+  <use href="#word-tu" />
 </svg>

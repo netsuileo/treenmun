@@ -55,7 +55,7 @@ Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create c
 
 ## 4. Vocabulary
 
-**Core inventory: 24 roots + 14 suffixes + 4 bracket markers = 42 morphemes.** See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
+**Core inventory: 42 roots + 5 selectors + 14 suffixes + 4 bracket markers = 65 morphemes.** The [selectors](vocabulary.md#selectors) are independent monosyllables with the same sound shape as roots; they introduce participant groups and have no logographs yet. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
 
 ## 5. Grammar
 
@@ -74,9 +74,13 @@ Treenmun supports logographic signs for roots and endings alongside phonetic not
 | Element | Rule |
 |---|---|
 | Roots | Distinctive, preferably one to three simple strokes |
-| Suffixes | Smaller than roots, quick to attach |
+| Suffixes | Share a lower ring and attach after a root in the next cell |
 | Related meanings | Reuse graphical elements |
 | Overall design | Prioritize handwriting over ornament |
+
+Roots and bracket markers occupy **60 × 80** cells. Keep each component’s proportions: bring detached strokes closer instead of stretching an arch or loop to fill the cell. Short signs need not reach the top and bottom. Strokes are three units wide with round caps; filled dots are seven units across. A two-root compound occupies **120 × 80**, with each root unchanged.
+
+Suffixes occupy **60 × 60** cells, centered vertically beside roots in running text. Each has the same circular lower ring. The nearest edge of its upper mark sits four units from the ring, leaving the two shapes distinct.
 
 ### Root signs
 
@@ -87,27 +91,47 @@ Descriptions follow the visible forms in [`svg/`](svg/); see [radicals](radicals
 | rang | Rounded arch, open below, with a detached centered dot above |
 | shen | Upward-opening arc with a detached centered dot below; vertical reflection of rang |
 | tsen | Two identical horizontal waves, one above the other |
-| tok | Horizontal wave crossed by a rising 45-degree diagonal |
+| tok | Horizontal wave crossed by a rising diagonal |
 | zum | Broad right-side hook with a small closed loop at its lower-left end |
 | len | Single S-shaped movement stroke with balanced turns |
 | saam | Tall open-topped vessel: straight upper sides, rounded bowl and interior dot |
-| mun | Single open coil with a short 45-degree inward finish |
+| mun | Single open coil with a short diagonal inward finish |
 | treen | Wide upper eye arc, narrower lower arc, separate centered vertical ticks above and below |
 | kren | Horizontal crossbar, two short supports diagonally down and outward, detached centered dot above |
 | kan | Bowl-shaped mouth with a short horizontal stroke inside; shares saam/lum vessel curve |
 | lum | Compact S-shaped pouring stroke above the shared kan/saam vessel curve |
 | num | Closed lower eyelid with three downward lashes; outer lashes diagonal |
 | pas | Two reflected eyelid arcs, open at both ends, with a centered dot |
-| sot | Sideways semicircular arc with interior dot; reuses rang/shen arc |
+| sot | Sideways arc with interior dot; reuses rang/shen arc |
 | vak | Left-pointing mouth chevron with three separate sound rays to the right |
-| maak | Two offset opposing chevrons with unjoined tips; rotationally symmetric pair |
+| kon | Two offset opposing chevrons with unjoined tips; rotationally symmetric pair |
 | sel | Rising curved reach ending in a small closed upper-right loop, shared with zum |
-| drek | Tall continuous jagged stroke with two sharp horizontal reversals and 45-degree diagonals |
+| drek | Tall continuous jagged stroke with two sharp horizontal reversals and diagonals |
 | suun | Open bowl with two short diagonal release strokes extending outward and upward from its upper ends; no dot |
-| hat | Open V of two 45-degree strokes, detached centered dot above; the former suun glyph |
+| hat | Open V of two diagonal strokes, detached centered dot above; the former suun glyph |
 | muul | Pointed peak with a detached centered dot below; exact vertical reflection of hat |
 | tram | The `len` movement curve above the support radical |
-| lang | Left-pointing speech wedge with two detached, mirrored 45-degree strokes on its left side |
+| lang | Left-pointing speech wedge with two detached, mirrored diagonal strokes on its left side |
+| baal | A right-pointing chevron faces a dot above a baseline. |
+| dap | A horizontal bar above a rounded arch with descending sides. |
+| dom | A top-right corner encloses a short bar above a ring. |
+| duuk | Three parallel bars crossed by a stroke that bends from the upper right to the lower left. |
+| gem | Three rays above a rounded arch with short descending sides. |
+| gos | An open diamond surrounds a centered dot. |
+| guun | A shallow wave between two facing rounded arcs. |
+| hep | An open ring rests above the support crossbar and its two sloping feet. |
+| huum | Two shallow waves above a straight baseline. |
+| lom | A left-pointing chevron faces a dot above a baseline; horizontal reflection of baal. |
+| nek | An upright fork stands just above a detached baseline. |
+| nim | Three detached rays rise above a baseline. |
+| pel | A right-pointing chevron followed by a Y-shaped fork of equal width and height. |
+| rin | A tall open vessel encloses a pointed peak and a detached dot. |
+| sul | An open diamond surrounds a central ring. |
+| tek | A right-pointing chevron faces three detached rays. |
+| ves | Five detached rays fan out above an open ring. |
+| zim | A tall open vessel surrounds a smaller top-right corner. |
+
+The 18 source drawings are preserved in [`glyph-sketches/`](glyph-sketches/).
 
 The five compound SVGs (`treenmun`, `munrang`, `tokkren`, `passaam`, `sotsaam`) place unchanged root signs side by side in pronunciation order.
 
@@ -121,16 +145,16 @@ Suffix glyphs include a **common lower ring**; descriptions below specify the di
 | -an | One detached centered dot; no horizontal stroke |
 | -il | One horizontal stroke with a centered dot above |
 | -at | Two closely spaced horizontal strokes with a centered dot above |
-| -ek | One rising 45-degree diagonal |
+| -ek | One rising diagonal |
 | -om | Continuous horizontal S-wave, left crest and right trough |
-| -us | Pointed peak of two straight 45-degree strokes |
+| -us | Pointed peak of two straight diagonal strokes |
 | -am | Symmetric upward-opening fork with a short downward stem |
 | -ed | Two equal rings stacked vertically; centered dot inside the upper ring |
 | -ir | Three evenly spaced dots in a horizontal row |
 | -ov | Lower-left angle opening up and right: rising diagonal and horizontal base |
-| -er | Z-shaped mark with equal horizontal bars and a 45-degree diagonal |
+| -er | Z-shaped mark with equal horizontal bars and a diagonal |
 | -ul | Upper-left angle opening down and right: horizontal top and diagonal; vertical reflection of -ov’s upper mark |
-| -um | Rounded semicircular arch, open below; distinct from -us’s straight-sided peak |
+| -um | Rounded arch, open below; distinct from -us’s straight-sided peak |
 | ka (`[`) | Top-left borrowing corner with equal arms, like `┌` |
 | tu (`]`) | Bottom-right borrowing corner, like `┘`; 180-degree rotation of ka |
 | sha (`(`) | Rounded opening bracket: a single curve opening to the right |

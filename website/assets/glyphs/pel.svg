@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun pel</title>
+  <desc id="description">request an act or an item. A right-pointing chevron followed by a Y-shaped fork of equal width and height.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-pel">
+      <path data-radical="joining-chevron" d="M3.5 21 26.5 40 3.5 59" />
+      <path data-radical="stem-fork" d="M33.5 21 45 34.5714 56.5 21M45 34.5714V59" />
+    </g>
+  </defs>
+  <use href="#word-pel" />
+</svg>

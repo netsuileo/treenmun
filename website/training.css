@@ -1,0 +1,31 @@
+.atlas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: .75rem; }
+.atlas-grid > div { padding: .8rem; border: 1px solid var(--rule); background: var(--surface); border-radius: 6px; }
+.atlas-grid dt { min-height: 64px; display: flex; align-items: center; gap: .5rem; }
+.atlas-grid dd { margin: .4rem 0 0; }
+.training-intro { padding-block: clamp(3rem, 8vw, 6rem); border-bottom: 1px solid var(--rule); }
+.training-intro .lede, #practice > p, #atlas > p { max-width: 65ch; }
+.lesson-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.lesson-grid article, #exercise { padding: clamp(1rem, 3vw, 2rem); background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; }
+.lesson-grid article { border-top: 3px solid var(--accent); }
+.lesson-grid p:last-child { margin-bottom: 0; }
+.specimens { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1rem; }
+.specimens figure { display: grid; grid-template-rows: 4rem auto; align-items: center; row-gap: .25rem; flex: 1 1 7rem; text-align: center; margin: 0; padding: .75rem; border-radius: 6px; background: var(--soft); }
+.specimens img { display: block; width: 3rem; height: auto; margin: 0 auto; }
+.specimens figcaption, .practice-tools, #status { font: 600 .85rem/1.5 var(--sans); }
+.practice-tools { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
+.practice-tools .field { flex: 0 1 14rem; }
+.practice-tools select, .button, #choices button { min-height: 44px; }
+#exercise { margin-top: 1.5rem; max-width: 48rem; }
+#status { color: var(--accent); }
+#symbol { display: block; background: var(--paper); border-radius: 8px; margin-block: 1rem; }
+#choices { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+#choices button { font: 1rem/1.5 var(--sans); padding: .7rem 1rem; text-align: left; color: var(--ink); background: var(--surface); border: 1px solid var(--accent); border-radius: 5px; overflow-wrap: anywhere; cursor: pointer; }
+#choices button:hover:not(:disabled) { background: var(--soft); }
+#feedback:not(:empty) { padding: 1rem; margin-block: 1rem; background: var(--soft); border-left: 3px solid var(--accent); }
+@media (max-width: 42rem) {
+  .site-header { position: static; }
+  .lesson-grid { grid-template-columns: 1fr; }
+  .practice-tools { display: grid; align-items: stretch; }
+  .practice-tools select { min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

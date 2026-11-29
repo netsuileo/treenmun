@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun baal</title>
+  <desc id="description">give, hand over. A right-pointing chevron faces a dot above a baseline.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-baal">
+      <path data-radical="joining-chevron" d="M14.5417 19.0208 31.1042 35.5833 14.5417 52.1458" />
+      <path data-radical="baseline" d="M3.5 60.9792H56.5" />
+      <circle data-radical="dot" cx="44.3542" cy="35.5833" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-baal" />
+</svg>

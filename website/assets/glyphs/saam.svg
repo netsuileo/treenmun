@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun saam</title>
-<desc id="description">experience, perceive, feel. Redrawn from saam.png. Keeps the tall receiving vessel with an internal dot; straight upper sides and a symmetric lower bowl.</desc>
-<defs><g id="bowl"><path d="M24 48 C24 80 40 104 64 104 S104 80 104 48"/></g><g id="dot"><circle cx="0" cy="0" r="6" fill="currentColor" stroke="none"/></g><g id="word-saam"><g transform="matrix(0.9500000000 0 0 0.9500000000 3.2000000000 3.2000000000)" stroke-width="4.2105263158" data-ink-height="80"><use href="#bowl"/><path d="M24 24 V48 M104 24 V48"/></g><use href="#dot" transform="translate(64.0000000000 48.8000000000)"/></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-saam"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun saam</title>
+  <desc id="description">experience, perceive, feel. Tall open-topped vessel: straight upper sides, rounded bowl and interior dot.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-saam">
+      <path data-radical="bowl" d="M3.5 29.4C3.5 50.6 14.1 66.5 30 66.5C45.9 66.5 56.5 50.6 56.5 29.4" />
+      <path d="M3.5 13.5V29.4M56.5 13.5V29.4" />
+      <circle data-radical="dot" cx="30" cy="29.4" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+  </defs>
+  <use href="#word-saam" />
 </svg>

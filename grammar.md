@@ -6,6 +6,8 @@
 
 Default order is **Subject – Object – Process**: `[Anna] [bread] kan.` — Anna eats bread. Omit participants supplied by context; a process need not have an agent. Bare predicates leave tense and aspect to context. `Tok!` means “Yes!” or “Indeed!”
 
+`[Anna] [the station] dom. [the train] guunil.` — Anna is at the station. She is waiting for the train. `dom` is the first clause’s process, not a marker on the place; the second clause leaves Anna implicit.
+
 Treenmun has no native personal pronouns, grammatical gender, person agreement, articles, irregular conjugations or declensions, or grammatical possession. Use names when needed. Prefer descriptions of processes, functions, and relationships over unrestricted “X is Y” claims; avoid titles and honorific hierarchies.
 
 Compounds are head-final: earlier roots specify the last. See [phonology](treenmun.md#3-phonology) for word shape and [suffixes](suffixes.md#combining-suffixes) for optional predicate endings and their order.
@@ -29,6 +31,16 @@ Chained:     ka music tu sotsaamen lo ka joy tu krenen lo tsenil.
 ```
 
 `lo` completes a unit for the next construction. Skip predictable opening `sha` markers in a chain, but say `sha` to open a separate branch: `((A B R) (C D S) T)` can be spoken `A B R lo sha C D S lo T lo`. Use full delimiters if needed.
+
+## Participant groups
+
+Use **`(SELECTOR member member …)`** as one subject or object. The selector is spoken first, inside the usual `sha … lo` group; the rest of the clause keeps its ordinary order. The [selector inventory](vocabulary.md#selectors) distinguishes how many members satisfy a claim from whether they participate jointly.
+
+- `(sab [Anna] [Leo]) [bread] kanat.` — Anna and Leo each ate bread. They need not have shared a meal.
+- `(jom [Anna] [Leo]) [bread] kanat.` — Anna and Leo ate bread together.
+- `(nil [Anna] [Leo]) duuk.` — Neither is hurting. This says nothing about anyone outside the list.
+- `(kush [Anna] [Leo]) duuk.` — At least one is hurting; both might be. With `yek` instead, exactly one is hurting, but the speaker does not say which.
+- `[Anna] (yek [bread] [rice] [fruit]) tekat.` — Anna chose exactly one of bread, rice, and fruit. `yek` supplies the number; `tek` supplies the act of choosing.
 
 ## Directional questions with -am
 

@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun zum</title>
-<desc id="description">use. Redrawn from zum.png. Keeps the right-facing hook and its small loop at the lower left, not the earlier invented loop-and-tail glyph.</desc>
-<defs><g id="small-ring"><circle cx="64" cy="64" r="12"/></g><g id="word-zum"><g transform="matrix(0.9047619048 0 0 0.9047619048 7.9047619048 0.6666666667)" stroke-width="4.4210526316" data-ink-height="80"><use href="#small-ring" transform="translate(-32 36)"/><path d="M44 28 C76 28 104 44 104 64 S76 100 44 100"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-zum"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun zum</title>
+  <desc id="description">use. Broad right-side hook with a small closed loop at its lower-left end.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-zum">
+      <path data-radical="small-ring" d="M3.5 58.9286C3.5 63.1102 6.8898 66.5 11.0714 66.5C15.253 66.5 18.6429 63.1102 18.6429 58.9286C18.6429 54.747 15.253 51.3571 11.0714 51.3571C6.8898 51.3571 3.5 54.747 3.5 58.9286Z" />
+      <path d="M18.6429 13.5C38.8333 13.5 56.5 23.5952 56.5 36.2143C56.5 48.8333 38.8333 58.9286 18.6429 58.9286" />
+    </g>
+  </defs>
+  <use href="#word-zum" />
 </svg>

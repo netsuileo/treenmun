@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun -us</title>
-<desc id="description">intention. Redrawn from suffix-us.png. Revised after the reading test: two straight 45-degree strokes form the intention peak above the common ring.</desc>
-<defs><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="word-us"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/><path d="M44 44 L64 24 L84 44"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-us"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun -us</title>
+  <desc id="description">intention. Pointed peak of two straight diagonal strokes.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-us">
+      <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+      <path d="M19 30.75 L30 19.75 L41 30.75" />
+    </g>
+  </defs>
+  <use href="#word-us" />
 </svg>

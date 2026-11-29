@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
-<title id="title">Treenmun -er</title>
-<desc id="description">semantic opposite. Redrawn from suffix-er.png. Retains the Z-shaped upper mark with equal horizontal bars and an exact 45-degree diagonal, centered over the ring.</desc>
-<defs><g id="suffix-ring"><circle cx="64" cy="92" r="20"/></g><g id="suffix-slash"><path d="M48 56 L80 24"/></g><g id="word-er"><g transform="matrix(0.8636363636 0 0 0.8636363636 8.7272727273 5.2727272727)" stroke-width="4.6315789474" data-ink-height="80"><use href="#suffix-ring"/><use href="#suffix-slash"/><path d="M48 24 H80 M48 56 H80"/></g></g></defs><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><use href="#word-er"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun -er</title>
+  <desc id="description">semantic opposite. Z-shaped mark with equal horizontal bars and a diagonal.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-er">
+      <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+      <path data-radical="suffix-slash" d="M21.2 27 L38.8 9.4" />
+      <path d="M21.2 9.4 H38.8 M21.2 27 H38.8" />
+    </g>
+  </defs>
+  <use href="#word-er" />
 </svg>
