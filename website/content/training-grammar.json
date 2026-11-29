@@ -22,9 +22,9 @@
   },
   {
     "prompt": "Which clause uses the default order for ‘Anna eats bread’ and names both participants?",
-    "answer": "[Anna] kan [bread].",
-    "distractors": ["[bread] kan [Anna].", "[Anna] [bread] kan.", "Kan [Anna] [bread]."],
-    "explanation": "Put the eater before the process kan and the food after it. Swapping the two borrowings reverses who is eating what."
+    "answer": "[Anna] mok [bread].",
+    "distractors": ["[bread] mok [Anna].", "[Anna] [bread] mok.", "Mok [Anna] [bread]."],
+    "explanation": "Put the eater before the process mok and the food after it. Swapping the two borrowings reverses who is eating what."
   },
   {
     "prompt": "In ‘[Anna] dom [the station]. Guunil [the train].’, how do we know Anna is the one waiting?",
@@ -34,9 +34,9 @@
   },
   {
     "prompt": "The bread is already understood. Which clause says Anna eats without naming the food?",
-    "answer": "[Anna] kan.",
-    "distractors": ["Kan [bread].", "[Anna] kan [bread].", "Kan."],
-    "explanation": "Omitting the object leaves subject–process. Kan [bread] omits the subject instead, while Kan alone names neither participant."
+    "answer": "[Anna] mok.",
+    "distractors": ["Mok [bread].", "[Anna] mok [bread].", "Mok."],
+    "explanation": "Omitting the object leaves subject–process. Mok [bread] omits the subject instead, while Mok alone names neither participant."
   },
   {
     "prompt": "What timing does the bare predicate in ‘[fear] rang.’ specify on its own?",
@@ -178,9 +178,9 @@
   },
   {
     "prompt": "Complete ‘[hunger] shenil ___ [bread].’ to view the ceasing of hunger through eating bread.",
-    "answer": "kanan",
-    "distractors": ["kanen", "kanil", "kanam"],
-    "explanation": "Kan-an introduces eating as the lens, followed by bread as its focus. Kan-en would construct a relationship rather than introduce a perspective."
+    "answer": "mokan",
+    "distractors": ["moken", "mokil", "mokam"],
+    "explanation": "Mok-an introduces eating as the lens, followed by bread as its focus. Mok-en would construct a relationship rather than introduce a perspective."
   },
   {
     "prompt": "In ‘[fear] tsenil muulan ([breath] treenen).’, which interpretation keeps the perspective non-exclusive?",

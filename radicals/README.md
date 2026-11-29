@@ -11,7 +11,7 @@ Root, enclosure, and selector components are shown on **60 × 80** plates; suffi
 | ![Arch](arch.svg) | `arch` | Rounded arch, open below; rotated or reflected in `rang`, `shen`, `num`, and `sot`. |
 | ![Upper eye arc](eye-upper.svg) | `eye-upper` | Wide upper eyelid; used in `pas` and `treen`. |
 | ![Small lower eye arc](eye-small-lower.svg) | `eye-small-lower` | Narrow lower eyelid; used in `treen`. |
-| ![Bowl](bowl.svg) | `bowl` | Open-topped rounded vessel shared by `saam`, `kan`, `lum`, and `suun`; suun adds outward release strokes. |
+| ![Bowl](bowl.svg) | `bowl` | Open-topped rounded vessel shared by `saam`, `mok`, `lum`, and `suun`; suun adds outward release strokes. |
 | ![Wave](wave.svg) | `wave` | Horizontal wave; doubled in `tsen` and crossed by a diagonal in `tok`. |
 | ![Flow](flow.svg) | `flow` | Tall S-shaped movement stroke forming `len`; placed above `support` in `tram`. |
 | ![Pour](pour.svg) | `pour` | Compact S-shaped pouring stroke above the bowl in `lum`. |

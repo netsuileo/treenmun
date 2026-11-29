@@ -18,6 +18,6 @@ A selector introduces a list of participants. Write **`(selector member member â
 
 All five signs use the same [selector base](radicals/selector-base.svg): a horizontal bar with two short downward legs. The mark above it distinguishes the selector. The number of legs does **not** limit the number of group members.
 
-- **`sab` / `jom`:** three separate dots mean *each*; one arch means *jointly*. `(sab [Anna] [Leo]) kanat [bread].` says each ate bread, possibly at different meals. Replacing `sab` with `jom` says they ate together.
+- **`sab` / `jom`:** three separate dots mean *each*; one arch means *jointly*. `(sab [Anna] [Leo]) mokat [bread].` says each ate bread, possibly at different meals. Replacing `sab` with `jom` says they ate together.
 - **`kush` / `yek`:** a rising stroke followed by a dot means *at least one*; a single centered dot means *exactly one*. `[Anna] tekat (yek [bread] [rice] [fruit]).` says Anna chose exactly one of the three. `kush` would leave open whether she chose more.
 - **`nil`:** the rising stroke recalls `-ek`, but its base is a bar with legs, not a ring. `(nil [Anna] [Leo]) dap [the invitation].` â€” neither declines; this does not imply either consents.

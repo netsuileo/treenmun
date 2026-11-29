@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun kan</title>
+  <title id="title">Treenmun mok</title>
   <desc id="description">eat. Bowl-shaped mouth with a short horizontal stroke inside; shares saam/lum vessel curve.</desc>
   <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-kan">
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-mok">
       <path data-radical="bowl" d="M3.5 21.45C3.5 42.65 14.1 58.55 30 58.55C45.9 58.55 56.5 42.65 56.5 21.45" />
       <path d="M19.4 26.75H40.6" />
     </g>
   </defs>
-  <use href="#word-kan" />
+  <use href="#word-mok" />
 </svg>

@@ -15,7 +15,7 @@ Suffixes are optional and have the form **VC**. Their signs share a lower ring. 
 | ![-us](svg/suffix-us.svg) | `-us` | intention | `hepus` — intend to help |
 | ![-il](svg/suffix-il.svg) | `-il` | ongoing aspect | `huumil` — currently breathing |
 | ![-at](svg/suffix-at.svg) | `-at` | completed aspect | `lomat` — received |
-| ![-am](svg/suffix-am.svg) | `-am` | inquiry towards the marked element | `[Anna] kanilam [bread]?` — Is Anna eating bread? |
+| ![-am](svg/suffix-am.svg) | `-am` | inquiry towards the marked element | `[Anna] mokilam [bread]?` — Is Anna eating bread? |
 | ![-ed](svg/suffix-ed.svg) | `-ed` | direct observation | `ranged` — arising, directly observed |
 | ![-ir](svg/suffix-ir.svg) | `-ir` | inference | `rangir` — arising, inferred |
 | ![-ov](svg/suffix-ov.svg) | `-ov` | counteract or prevent | `rangov` — prevent arising |

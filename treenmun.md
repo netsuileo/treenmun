@@ -100,8 +100,8 @@ Descriptions follow the visible forms in [`svg/`](svg/); see [radicals](radicals
 | mun | Single open coil with a short diagonal inward finish |
 | treen | Wide upper eye arc, narrower lower arc, separate centered vertical ticks above and below |
 | kren | Horizontal crossbar, two short supports diagonally down and outward, detached centered dot above |
-| kan | Bowl-shaped mouth with a short horizontal stroke inside; shares saam/lum vessel curve |
-| lum | Compact S-shaped pouring stroke above the shared kan/saam vessel curve |
+| mok | Bowl-shaped mouth with a short horizontal stroke inside; shares saam/lum vessel curve |
+| lum | Compact S-shaped pouring stroke above the shared mok/saam vessel curve |
 | num | Closed lower eyelid with three downward lashes; outer lashes diagonal |
 | pas | Two reflected eyelid arcs, open at both ends, with a centered dot |
 | sot | Sideways arc with interior dot; reuses rang/shen arc |

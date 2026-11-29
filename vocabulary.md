@@ -18,7 +18,7 @@ Roots are flexible: `mun` can mean thought or thinking.
 | ![mun](svg/mun.svg) | `mun` | think, thought | invented from scratch |
 | ![treen](svg/treen.svg) | `treen` | attend mindfully, awareness | invented from scratch |
 | ![kren](svg/kren.svg) | `kren` | condition, contribute to | invented from scratch |
-| ![kan](svg/kan.svg) | `kan` | eat | invented from scratch |
+| ![mok](svg/mok.svg) | `mok` | eat | Korean **먹다** (*meokda*) — to eat; adapted from the stem 먹 (*meok*) as `mok`. |
 | ![lum](svg/lum.svg) | `lum` | drink | invented from scratch |
 | ![num](svg/num.svg) | `num` | sleep, rest | invented from scratch |
 | ![pas](svg/pas.svg) | `pas` | sight, visual modality | Pali **passati** — sees; shortened and adapted as a modality root |

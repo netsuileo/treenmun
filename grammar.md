@@ -4,7 +4,7 @@
 
 ## Basic clauses
 
-Default order is **Subject – Process – Object (SVO)**: `[Anna] kan [bread].` — Anna eats bread. Omit participants supplied by context without moving any remaining participant: `[Anna] kanil.` leaves the object implicit; `Kanil [bread].` leaves the subject implicit. A process need not have an agent. Bare predicates leave tense and aspect to context. `Tok!` means “Yes!” or “Indeed!”
+Default order is **Subject – Process – Object (SVO)**: `[Anna] mok [bread].` — Anna eats bread. Omit participants supplied by context without moving any remaining participant: `[Anna] mokil.` leaves the object implicit; `Mokil [bread].` leaves the subject implicit. A process need not have an agent. Bare predicates leave tense and aspect to context. `Tok!` means “Yes!” or “Indeed!”
 
 `[Anna] dom [the station]. Guunil [the train].` — Anna is at the station. She is waiting for the train. `dom` is the first clause’s process, not a marker on the place; the second clause leaves Anna implicit.
 
@@ -36,8 +36,8 @@ Chained:     ka music tu sotsaamen lo krenen ka joy tu lo tsenil.
 
 Use **`(SELECTOR member member …)`** as one subject or object. The selector is spoken first, inside the usual `sha … lo` group; the rest of the clause keeps its ordinary order. The [selector inventory](selectors.md) distinguishes how many members satisfy a claim from whether they participate jointly.
 
-- `(sab [Anna] [Leo]) kanat [bread].` — Anna and Leo each ate bread. They need not have shared a meal.
-- `(jom [Anna] [Leo]) kanat [bread].` — Anna and Leo ate bread together.
+- `(sab [Anna] [Leo]) mokat [bread].` — Anna and Leo each ate bread. They need not have shared a meal.
+- `(jom [Anna] [Leo]) mokat [bread].` — Anna and Leo ate bread together.
 - `(nil [Anna] [Leo]) duuk.` — Neither is hurting. This says nothing about anyone outside the list.
 - `(kush [Anna] [Leo]) duuk.` — At least one is hurting; both might be. With `yek` instead, exactly one is hurting, but the speaker does not say which.
 - `[Anna] tekat (yek [bread] [rice] [fruit]).` — Anna chose exactly one of bread, rice, and fruit. `yek` supplies the number; `tek` supplies the act of choosing.
@@ -72,7 +72,7 @@ To use `muul` or `hat` as a predicate rather than a role marker, place an explic
 
 **`EXPRESSION ROOT-an PERSPECTIVE-FOCUS`** considers a concept, process, or relationship through the root’s lens. A sentence boundary ends a simple perspective; parentheses mark nested scope.
 
-- `[hunger] shenil kanan [bread].` — Hunger is ceasing, viewed through eating bread.
+- `[hunger] shenil mokan [bread].` — Hunger is ceasing, viewed through eating bread.
 - `[fear] tsenil muulan ([breath] treenen).` — Fear is changing, viewed through mindful attention to the breath as a source.
 
 Perspectives can coexist. `muulan` (through the source) can translate as “because” or “because of” in context, but `-an` itself does not assert cause, means, or consequence. `hatan` (through the affected) does not inherently mean “therefore.”
