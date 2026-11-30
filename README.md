@@ -21,7 +21,7 @@ Mun tsen.    The thought changes.
 Mun shen.    The thought ceases.
 ```
 
-`[Anna] huumil.` means “Anna is breathing.” The [sign for `huum`](svg/huum.svg) means “breathe”; the ending `-il` marks the process as ongoing.
+`[Anna] huumil.` means “Anna is breathing.” The [sign for `huum`](symbols/roots/huum.svg) means “breathe”; the ending `-il` marks the process as ongoing.
 
 ## Explore
 
@@ -30,6 +30,6 @@ Mun shen.    The thought ceases.
 - [Suffixes](suffixes.md) — all fourteen endings, their meanings, available signs, and examples.
 - [Grammar](grammar.md) — clause structure, grouping, relationships, and examples.
 - [Language specification](treenmun.md) — complete working specification and design discussion.
-- [Symbol SVGs](svg/) — root signs, grammatical signs, and compounds.
-- [Radicals](radicals/README.md) — illustrated graphical building blocks of the script.
+- [Symbol SVGs](symbols/) — categorized roots, suffixes, selectors, grouping signs, and radicals.
+- [Radical artwork](symbols/radicals/) — reusable graphical building blocks of the script.
 - [Website](website/index.html) — a local language guide and reading sample.

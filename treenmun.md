@@ -53,7 +53,7 @@ Compounds are head-final: earlier roots specify the final root. Native words con
 
 Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create consonant sequences (`munrang`, `tokkren`); no linking vowel, simplification or compound restriction has been adopted.
 
-Spaces signal written word boundaries; pauses and intonation signal spoken ones. If a spoken word break would be unclear, say `ye` (as in `mun ye rang`, not `munrang`). The ordinary [sentence dot](svg/ey.svg) may be voiced as `ey`, pronounced with short `e` followed by the glide `y`. Neither form is a root, suffix, or part-of-speech marker.
+Spaces signal written word boundaries; pauses and intonation signal spoken ones. If a spoken word break would be unclear, say `ye` (as in `mun ye rang`, not `munrang`). The ordinary sentence dot may be voiced as `ey`, pronounced with short `e` followed by the glide `y`. Neither form is a root, suffix, or part-of-speech marker.
 
 ## 4. Vocabulary
 
@@ -73,7 +73,7 @@ Still open: argument structure; participant selection and larger relationships; 
 
 ## 6. Writing system
 
-Treenmun supports logographic signs for roots and endings alongside phonetic notation. Latin romanization currently supplies the latter; a dedicated phonetic script is not yet designed. Scripts may mix, and borrowed expressions may retain their script. Romanization uses `[ ]` for borrowing and `( )` for expression grouping; logographs use corner and curved bracket signs, respectively. Preserve romanized punctuation where needed, including the ordinary sentence dot `.`. The explicit word separator is rarely needed in writing: when used, write ` | ` with spaces around it. The script uses the same [vertical stroke](svg/ye.svg). Signs retain their identity when pronunciations change; exact digital outlines may be refined.
+Treenmun supports logographic signs for roots and endings alongside phonetic notation. Latin romanization currently supplies the latter; a dedicated phonetic script is not yet designed. Scripts may mix, and borrowed expressions may retain their script. Romanization uses `[ ]` for borrowing and `( )` for expression grouping; logographs use corner and curved bracket signs, respectively. Preserve romanized punctuation where needed, including the ordinary sentence dot `.`. The explicit word separator is rarely needed in writing: when used, write ` | ` with spaces around it. The script uses the same vertical stroke. Signs retain their identity when pronunciations change; exact digital outlines may be refined.
 
 ### Design rules
 
@@ -90,7 +90,7 @@ Suffixes occupy **60 × 60** cells, centered vertically beside roots in running 
 
 ### Root signs
 
-Descriptions follow the visible forms in [`svg/`](svg/); see [radicals](radicals/README.md) for shared components.
+Descriptions follow the visible forms in [`symbols/roots/`](symbols/roots/) and their designs in [`symbols/designs/roots.json`](symbols/designs/roots.json); shared components are catalogued in [`symbols/designs/radicals.json`](symbols/designs/radicals.json) and [`symbols/radicals/`](symbols/radicals/).
 
 | Root | Glyph description |
 |---|---|
@@ -137,9 +137,7 @@ Descriptions follow the visible forms in [`svg/`](svg/); see [radicals](radicals
 | ves | Five detached rays fan out above an open ring. |
 | zim | A tall open vessel surrounds a smaller top-right corner. |
 
-The 18 source drawings are preserved in [`glyph-sketches/`](glyph-sketches/).
-
-The five compound SVGs (`treenmun`, `munrang`, `tokkren`, `passaam`, `sotsaam`) place unchanged root signs side by side in pronunciation order.
+The root designs are maintained in `symbols/designs/roots.json`, with their reusable components in `symbols/radicals/`. Compound spellings such as `treenmun`, `munrang`, `tokkren`, `passaam`, and `sotsaam` place unchanged root signs side by side in pronunciation order.
 
 ### Suffix and bracket signs
 

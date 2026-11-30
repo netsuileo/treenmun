@@ -145,9 +145,64 @@ def generate_grouping():
         (output / f"{name}.svg").write_text(svg, encoding="utf-8")
 
 
+def append_radical(group, radical_name, transform=None):
+    radical_path = HERE / "radicals" / f"{radical_name}.svg"
+    radical_root = ET.parse(radical_path).getroot()
+    radical_group = next((element for element in radical_root.iter()
+                          if element.tag.endswith("g") and element.get("id") is None), None)
+    if radical_group is None:
+        radical_group = next((element for element in radical_root.iter()
+                              if element.tag.endswith("g")), None)
+    if radical_group is None:
+        raise ValueError(f"No drawable group in radical: {radical_path}")
+    target = ET.SubElement(group, f"{{http://www.w3.org/2000/svg}}g") if transform else group
+    if transform:
+        target.set("transform", transform)
+    for element in radical_group:
+        target.append(ET.fromstring(ET.tostring(element, encoding="unicode")))
+
+
+def render_design(name, design, title):
+    root = ET.Element(f"{{http://www.w3.org/2000/svg}}svg", {
+        "width": "60", "height": "80", "viewBox": "0 0 60 80",
+        "role": "img", "aria-labelledby": "title description",
+    })
+    title_node = ET.SubElement(root, f"{{http://www.w3.org/2000/svg}}title", {"id": "title"})
+    title_node.text = title
+    description = ET.SubElement(root, f"{{http://www.w3.org/2000/svg}}desc", {"id": "description"})
+    description.text = design.get("meaning", "") + ". " + design["note"]
+    definitions = ET.SubElement(root, f"{{http://www.w3.org/2000/svg}}defs")
+    group = ET.SubElement(definitions, f"{{http://www.w3.org/2000/svg}}g", {
+        "id": f"word-{name}", "fill": "none", "stroke": "currentColor",
+        "stroke-width": "3", "stroke-linecap": "round", "stroke-linejoin": "round",
+    })
+
+    for use in design.get("uses", []):
+        append_radical(group, use["radical"], use.get("transform"))
+    for path_data in design.get("paths", []):
+        ET.SubElement(group, f"{{http://www.w3.org/2000/svg}}path", {"d": path_data})
+    for x, y in design.get("dots", []):
+        ET.SubElement(group, f"{{http://www.w3.org/2000/svg}}circle", {
+            "cx": str(x), "cy": str(y), "r": "3.5", "fill": "currentColor", "stroke": "none",
+        })
+    ET.SubElement(root, f"{{http://www.w3.org/2000/svg}}use", {"href": f"#word-{name}"})
+    return ET.ElementTree(root)
+
+
+
+def generate_roots_without_sound():
+    roots = load_inventory("roots")
+    output = output_directory("roots")
+    for name, design in roots.items():
+        if design.get("sound", name) is None:
+            target = output / f"{name}.svg"
+            write_svg_tree(render_design(name, design, f"Treenmun root: {name}"), target)
+
+
 def main():
     copy_radicals()
     generate_grouping()
+    generate_roots_without_sound()
     copy_category("roots", "")
     copy_category("suffixes", "suffix-")
     copy_category("selectors", "selector-")

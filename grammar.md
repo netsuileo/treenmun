@@ -14,9 +14,9 @@ Compounds are head-final: earlier roots specify the last. A native form can serv
 
 ## Word and sentence boundaries
 
-Spaces mark word boundaries in writing; pauses and intonation signal boundaries in speech. Say `ye` to separate words explicitly when the break would otherwise be unclear: `mun ye rang` makes clear that `mun rang` is two words, not the compound `munrang`. If a space alone is insufficient in writing, the rare explicit form is ` | `, as in `mun | rang`. The script uses the same [vertical stroke](svg/ye.svg).
+Spaces mark word boundaries in writing; pauses and intonation signal boundaries in speech. Say `ye` to separate words explicitly when the break would otherwise be unclear: `mun ye rang` makes clear that `mun rang` is two words, not the compound `munrang`. If a space alone is insufficient in writing, the rare explicit form is ` | `, as in `mun | rang`. The script uses the same vertical stroke.
 
-The ordinary [sentence dot](svg/ey.svg) `.` may be voiced as `ey` (short `e` followed by the glide `y`): `Mun rang.` can end with spoken `ey`. Keep romanized punctuation where needed (for example, `?` in `Sotsaamilam sot?`); `ey` voices the dot, not other sentence punctuation. `ey` and `ye` are punctuation, not roots, suffixes, or part-of-speech markers.
+The ordinary sentence dot `.` may be voiced as `ey` (short `e` followed by the glide `y`): `Mun rang.` can end with spoken `ey`. Keep romanized punctuation where needed (for example, `?` in `Sotsaamilam sot?`); `ey` voices the dot, not other sentence punctuation. `ey` and `ye` are punctuation, not roots, suffixes, or part-of-speech markers.
 
 ## Borrowing and grouping
 

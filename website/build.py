@@ -18,7 +18,8 @@ LEGACY_SVG = BASE.parent / "svg"
 TITLE = "Treenmun, version 26.11.2026"
 ROOT_DESIGNS = json.loads((SYMBOLS / "designs" / "roots.json").read_text(encoding="utf-8"))
 MARKERS = {"[": "ka", "]": "tu", "(": "sha", ")": "lo"}
-ROOT_SIGNS = ROOT_DESIGNS.keys() - MARKERS.values()
+ROOTS_WITHOUT_SOUND = {name for name, design in ROOT_DESIGNS.items() if design.get("sound", name) is None}
+ROOT_SIGNS = set(ROOT_DESIGNS) - set(MARKERS.values())
 SUFFIXES = json.loads((SYMBOLS / "designs" / "suffixes.json").read_text(encoding="utf-8"))
 SELECTOR_DESIGNS = json.loads((SYMBOLS / "designs" / "selectors.json").read_text(encoding="utf-8"))
 VOCABULARY = {}
@@ -221,7 +222,8 @@ def graded_chapters():
     lessons = json.loads((BASE / 'content' / 'reading-chapters.json').read_text(encoding='utf-8'))
     chapters, links, seen = [], [], set()
     passages = []
-    inventory = set(ROOTS) | set(SELECTORS) | set(SUFFIX_MEANINGS) | set(MARKERS.values())
+    spoken_roots = set(ROOTS) - ROOTS_WITHOUT_SOUND
+    inventory = spoken_roots | set(SELECTORS) | set(SUFFIX_MEANINGS) | set(MARKERS.values())
     for number, lesson in enumerate(lessons, 1):
         if not lesson['grammar'] or not lesson['paragraphs'] or len(lesson['paragraphs']) != len(lesson['guide']):
             raise ValueError(f'Incomplete reading lesson {number}')
@@ -233,12 +235,12 @@ def graded_chapters():
         forms = dict.fromkeys(re.findall(r'<use href="#tm-word-([a-z]+)"', prose))
         new = [form for form in forms if form not in seen]
         seen.update(forms)
-        roots = [form for form in new if form in ROOTS]
+        roots = [form for form in new if form in spoken_roots]
         if not roots:
             raise ValueError(f'No new root in chapter {number}')
 
         reference = ''
-        groups = [('New roots', 'root', ROOTS), ('New endings', 'suffix', SUFFIX_MEANINGS),
+        groups = [('New roots', 'root', spoken_roots), ('New endings', 'suffix', SUFFIX_MEANINGS),
                   ('New selectors', 'selector', SELECTORS), ('New bracket markers', 'bracket', MARKERS.values())]
         for heading, kind, members in groups:
             entries = []
@@ -253,7 +255,7 @@ def graded_chapters():
         guide = ''.join(f'<li>{escape(p)}</li>' for p in lesson['guide'])
         chapters.append(f'<section class="chapter" aria-labelledby="chapter-{number}"><div class="chapter-heading">'
                         f'<span class="chapter-number">{number:02}</span><h2 id="chapter-{number}">{title}</h2></div>'
-                        f'<details open class="lesson"><summary>New grammar and roots · {len(seen.intersection(ROOTS))}/{len(ROOTS)} roots so far</summary>'
+                        f'<details open class="lesson"><summary>New grammar and roots · {len(seen.intersection(spoken_roots))}/{len(spoken_roots)} roots so far</summary>'
                         f'<dl>{reference}</dl><b>New grammar</b><ul>{grammar}</ul></details>'
                         f'<div class="prose">{prose}</div><details class="sense"><summary>English reading, paragraph by paragraph</summary>'
                         f'<ol>{guide}</ol></details></section>')
@@ -275,7 +277,7 @@ def reading_page(sources):
         "GLYPH_COUNT": prose.count('class="glyph '),
         "NATIVE_COUNT": prose.count('class="word"'),
         "SENTENCE_COUNT": prose.count('class="glyph sentence-end"'),
-        "ROOT_COUNT": len(ROOTS),
+        "ROOT_COUNT": len(ROOTS) - len(ROOTS_WITHOUT_SOUND),
         "SUFFIX_COUNT": len(SUFFIXES),
         "MARKER_COUNT": len(MARKERS),
         "ROOT_SIGN_COUNT": len(ROOT_SIGNS),
@@ -418,6 +420,7 @@ def index_page(sources, reading):
         f'<p>{escape(VOCABULARY[form]["meaning"])}</p></div></article>'
         for written, form in MARKERS.items()
     )
+
     selector_rows = ''.join(
         f'<tr><td>{glyph(form, "selector")}</td><th scope="row"><a href="assets/glyphs/{form}.svg">'
                 f'<code>{escape(form)}</code></a></th><td>{escape(VOCABULARY[form]["meaning"])}</td>'
@@ -467,6 +470,7 @@ def index_page(sources, reading):
 <div class="vocab-tools" role="search" aria-label="Filter vocabulary"><div class="field search"><label for="vocab-search">Find a root or meaning</label><input id="vocab-search" type="search" placeholder="Try “think”, “change”, or “mun”…" autocomplete="off" aria-controls="root-list"></div><button class="button secondary" id="reset-search" type="button">Reset</button></div>
 <p id="vocab-count" class="vocab-status" role="status" aria-live="polite">{len(ROOTS)} roots</p><noscript><p class="small">All roots are listed below. Filtering is an optional JavaScript enhancement.</p></noscript>
 <div id="root-list" class="vocabulary-grid">{vocabulary()}</div><p id="no-results" class="notice" hidden>No matching roots. Try a different word or reset the filters.</p>
+
 <h3>Reading related signs</h3><p>{native("baal")} (give) and {native("lom")} (receive) mirror the chevron and dot above the same baseline. {native("gos")} (meet) and {native("sul")} (accompany) share an open diamond: look for the solid dot in the first and the open ring in the second. These shared shapes are called radicals; they are not pronounced separately.</p>
 <h3 style="margin-top:32px">Borrowing and grouping brackets</h3><div class="borrowing-cards">{brackets}</div>
 <p class="small" style="margin-top:18px"><code>shen</code> means cease; <code>suun</code> means relieve suffering. They are distinct roots. Native roots are monosyllabic; native words stress the first syllable and distinguish long from short vowels. See <a href="#grammar-pronunciation">word shape</a>.</p></section>
