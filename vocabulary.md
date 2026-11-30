@@ -50,6 +50,7 @@ Roots are flexible: `mun` can mean “thought” or “think,” depending on co
 | ![sul](symbols/roots/sul.svg) | `sul` | stay with, accompany | invented from scratch |
 | ![nek](symbols/roots/nek.svg) | `nek` | need, require | invented from scratch |
 | ![gos](symbols/roots/gos.svg) | `gos` | meet, encounter one another | invented from scratch |
+| ![gang](symbols/roots/gang.svg) | `gang` | river | Korean **강** (*gang*) — river. |
 | ![care](symbols/roots/care.svg) | `care` | attentive support | No sound yet. |
 | ![cycle](symbols/roots/cycle.svg) | `cycle` | return | No sound yet. |
 | ![gather](symbols/roots/gather.svg) | `gather` | bring together | No sound yet. |
