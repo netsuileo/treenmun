@@ -13,12 +13,14 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-SOURCE = BASE.parent / "svg"
+SYMBOLS = BASE.parent / "symbols"
+LEGACY_SVG = BASE.parent / "svg"
 TITLE = "Treenmun, version 26.11.2026"
-ROOT_DESIGNS = json.loads((BASE.parent / "root-designs.json").read_text(encoding="utf-8"))
+ROOT_DESIGNS = json.loads((SYMBOLS / "designs" / "roots.json").read_text(encoding="utf-8"))
 MARKERS = {"[": "ka", "]": "tu", "(": "sha", ")": "lo"}
 ROOT_SIGNS = ROOT_DESIGNS.keys() - MARKERS.values()
-SUFFIXES = json.loads((BASE.parent / "suffix-designs.json").read_text(encoding="utf-8"))
+SUFFIXES = json.loads((SYMBOLS / "designs" / "suffixes.json").read_text(encoding="utf-8"))
+SELECTOR_DESIGNS = json.loads((SYMBOLS / "designs" / "selectors.json").read_text(encoding="utf-8"))
 VOCABULARY = {}
 ROOTS = []
 SELECTORS = []
@@ -37,34 +39,57 @@ for filename, sections in [("vocabulary.md", {"Roots", "Bracket markers", "Compo
             if line.startswith("| ![") != (form in ROOT_SIGNS):
                 raise ValueError(f"Root sign and design inventory disagree: {form}")
         elif section == "Selectors":
-            if line.split("|")[1].strip() != f"![{form}](svg/selector-{form}.svg)":
+            if line.split("|")[1].strip() != f"![{form}](symbols/selectors/{form}.svg)":
                 raise ValueError(f"Expected standalone selector sign for {form}")
             SELECTORS.append(form)
         VOCABULARY[form] = dict(meaning=meaning.strip(), etymology=etymology.strip())
-if not SELECTORS:
-    raise ValueError("Expected a selector table in selectors.md")
+if set(SELECTORS) != set(SELECTOR_DESIGNS):
+    raise ValueError("Selector table and symbol design inventory disagree")
 if ROOT_SIGNS - set(ROOTS):
     raise ValueError("Every root design needs a vocabulary entry")
 MORPHEME_COUNT = len(ROOTS) + len(SELECTORS) + len(SUFFIXES) + len(MARKERS)
 SIGN_COUNT = len(ROOT_SIGNS) + len(SELECTORS) + len(SUFFIXES) + len(MARKERS)
-SUFFIX_MEANINGS = dict(en="construct a relationship", an="view through the root’s perspective", ek="logical negation", om="possibility",
-    us="intention", il="ongoing aspect", at="completed aspect", am="inquiry towards the marked element",
-    ed="direct observation", ir="inference", ov="counteract or prevent", er="semantic opposite",
-    ul="undo effects", um="absence / without")
+SUFFIX_MEANINGS = {
+    "en": "construct a relationship",
+    "an": "view through the root’s perspective",
+    "ek": "logical negation",
+    "om": "possibility",
+    "us": "intention",
+    "il": "ongoing aspect",
+    "at": "completed aspect",
+    "am": "inquiry towards the marked element",
+    "ed": "direct observation",
+    "ir": "inference",
+    "ov": "counteract or prevent",
+    "er": "semantic opposite",
+    "ul": "undo effects",
+    "um": "absence / without",
+}
 SVG_NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG_NS)
 
 
-def sprite():
+def artwork_sources():
+    """Map each public glyph filename to its categorized symbol or legacy artwork."""
+    sources = {}
+    for category in ("roots", "suffixes", "selectors", "grouping"):
+        for path in (SYMBOLS / category).glob("*.svg"):
+            sources[path.name] = (path, path.stem)
+    for path in LEGACY_SVG.glob("*.svg"):
+        if path.stem == "preview" or path.name in sources:
+            continue
+        sources[path.name] = (path, path.stem)
+    return sources
+
+
+def sprite(sources):
     """Import source paths with per-file IDs and stable public word IDs."""
     definitions = []
-    for path in sorted(SOURCE.glob("*.svg")):
-        if path.stem == "preview":
-            continue
+    for filename, (path, form_source) in sorted(sources.items()):
         tree = ET.parse(path).getroot()
-        ids = {node.attrib["id"]: f"tm-{path.stem}-{node.attrib['id']}"
+        ids = {node.attrib["id"]: f"tm-{Path(filename).stem}-{node.attrib['id']}"
                for node in tree.iter() if "id" in node.attrib}
-        form = path.stem.removeprefix("suffix-").removeprefix("selector-")
+        form = Path(filename).stem
         ids[f"word-{form}"] = f"tm-word-{form}"
         for node in tree.iter():
             for key, value in list(node.attrib.items()):
@@ -119,8 +144,9 @@ def split_word(form):
 
 def glyph(form, category="root"):
     cells = len(split_word(form)) if category == "root" else 1
-    height = 60 if category == "suffix" else 80
-    return (f'<svg class="glyph {category}" viewBox="0 0 {60 * cells} {height}" aria-hidden="true" '
+    height = 60 if category in ("suffix", "selector") else 80
+    width = 40 if category == "bracket" else 60 * cells
+    return (f'<svg class="glyph {category}" viewBox="0 0 {width} {height}" aria-hidden="true" '
             f'focusable="false"><use href="#tm-word-{form}"></use></svg>')
 
 
@@ -236,9 +262,9 @@ def graded_chapters():
     return ''.join(chapters), '<ol>' + ''.join(links) + '</ol>', ''.join(passages)
 
 
-def reading_page():
+def reading_page(sources):
     template = (BASE / "content" / "reading.html").read_text(encoding="utf-8")
-    template = template.replace("{{DEFINITIONS}}", sprite())
+    template = template.replace("{{DEFINITIONS}}", sprite(sources))
     template = re.sub(r"\{\{text:([^}]+)\}\}", lambda m: render_text(m[1]), template)
     reading = re.sub(r"\{\{word:([^}]+)\}\}", lambda m: native(m[1]), template)
     chapters, contents, prose = graded_chapters()
@@ -309,8 +335,8 @@ def training_page():
     atlas = []
     groups = [
         ('root', 'Roots', [(form, VOCABULARY[form]['meaning'], form if form in ROOT_SIGNS else None) for form in ROOTS]),
-        ('selector', 'Selectors', [(form, VOCABULARY[form]['meaning'], 'selector-' + form) for form in SELECTORS]),
-        ('suffix', 'Suffixes', [(form, SUFFIX_MEANINGS[form[1:]], 'suffix' + form) for form in SUFFIXES]),
+        ('selector', 'Selectors', [(form, VOCABULARY[form]['meaning'], form) for form in SELECTORS]),
+        ('suffix', 'Suffixes', [(form, SUFFIX_MEANINGS[form[1:]], form[1:]) for form in SUFFIXES]),
         ('marker', 'Spoken bracket markers', [(form, VOCABULARY[form]['meaning'] + f' ({written})', form) for written, form in MARKERS.items()]),
     ]
     for kind, title, entries in groups:
@@ -318,7 +344,7 @@ def training_page():
         for form, meaning, glyph_name in entries:
             sign = f'assets/glyphs/{glyph_name}.svg' if glyph_name else ''
             items.append(dict(form=form, meaning=meaning, kind=kind, sign=sign))
-            height = 48 if kind == 'suffix' else 64
+            height = 48 if kind in ('suffix', 'selector') else 64
             image = f'<img src="{sign}" width="48" height="{height}" alt="">' if sign else ''
             atlas.append(f'<div><dt>{image}<code>{escape(form)}</code></dt><dd>{escape(meaning)}</dd></div>')
         atlas.append('</dl>')
@@ -328,21 +354,64 @@ def training_page():
     return template.replace('{{REFERENCE}}', ''.join(atlas)).replace('{{TRAINING_DATA}}', payload)
 
 
-def main():
-    assets = BASE / "assets" / "glyphs"
-    assets.mkdir(parents=True, exist_ok=True)
-    source_files = {path.name for path in SOURCE.glob("*.svg")}
-    for path in assets.glob("*.svg"):
-        if path.name not in source_files:
+def asset_category(filename):
+    stem = Path(filename).stem.removeprefix("suffix-").removeprefix("selector-")
+    if stem in {suffix.lstrip("-") for suffix in SUFFIXES}:
+        return "suffixes"
+    if stem in SELECTORS:
+        return "selectors"
+    if stem in MARKERS.values():
+        return "grouping"
+    return "roots"
+
+
+def rewrite_asset_urls(content, sources):
+    def replace(match):
+        name = match.group(1)
+        stem = Path(name).stem
+        category = asset_category(name)
+        if category == "suffixes":
+            stem = stem.removeprefix("suffix-")
+        elif category == "selectors":
+            stem = stem.removeprefix("selector-")
+        return f"assets/symbols/{category}/{stem}.svg"
+    return re.sub(r"assets/glyphs/([^\"']+\.svg)", replace, content)
+
+
+def sync_symbol_assets(assets, sources):
+    source_files = set(sources)
+    for category in ("roots", "suffixes", "selectors", "radicals", "grouping"):
+        directory = assets / category
+        directory.mkdir(parents=True, exist_ok=True)
+        names = {name for name in source_files if asset_category(name) == category}
+        for path in directory.glob("*.svg"):
+            if path.name not in names:
+                path.unlink()
+        for name in names:
+            source, _ = sources[name]
+            shutil.copy2(source, directory / name)
+
+
+def sync_radical_assets(radical_assets):
+    radicals = SYMBOLS / "radicals"
+    for path in radical_assets.glob("*.svg"):
+        if not (radicals / path.name).is_file():
             path.unlink()
-    for name in sorted(source_files):
-        shutil.copy2(SOURCE / name, assets / name)
-    reading = reading_page()
+    for path in radicals.glob("*.svg"):
+        shutil.copy2(path, radical_assets / path.name)
+
+
+def reading_excerpt(reading):
+    prose = reading.split('<div class="prose">', 1)[1]
+    paragraphs = re.findall(r"<p>(.*?)</p>", prose, re.DOTALL)
+    return "".join(f"<p>{paragraph}</p>" for paragraph in paragraphs[:2])
+
+
+def index_page(sources, reading):
     grammar = fill_examples((BASE / "content" / "grammar.html").read_text(encoding="utf-8"))
     trio = ''.join(f'<figure>{glyph(word)}<figcaption>{word}<span>{meaning}</span></figcaption></figure>'
                    for word, meaning in [("rang", "Arise."), ("tsen", "Change."), ("shen", "Cease.")])
-    excerpt = "".join(f"<p>{paragraph}</p>" for paragraph in
-                      re.findall(r"<p>(.*?)</p>", reading.split('<div class="prose">', 1)[1], re.DOTALL)[:2])
+    excerpt = reading_excerpt(reading)
     brackets = ''.join(
         f'<article class="borrowing-card">{glyph(form, "bracket")}<div>'
         f'<h3><code>{written}</code> · <a href="assets/glyphs/{form}.svg"><code>{form}</code></a></h3>'
@@ -350,14 +419,14 @@ def main():
         for written, form in MARKERS.items()
     )
     selector_rows = ''.join(
-        f'<tr><td>{glyph(form, "selector")}</td><th scope="row"><a href="assets/glyphs/selector-{form}.svg">'
+        f'<tr><td>{glyph(form, "selector")}</td><th scope="row"><a href="assets/glyphs/{form}.svg">'
                 f'<code>{escape(form)}</code></a></th><td>{escape(VOCABULARY[form]["meaning"])}</td>'
         f'<td>{markdown_inline(VOCABULARY[form]["etymology"])}</td></tr>' for form in SELECTORS
     )
     grammar = grammar.replace('{{SELECTOR_ROWS}}', selector_rows)
     intro_text = '[fear] rang. [fear] tsen. [fear] shen.'
     introduction = example(intro_text, intro_text, 'Fear arises. Fear changes. Fear ceases.')
-    html = f'''<!doctype html>
+    return f'''<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Treenmun, version 26.11.2026: a small language for thinking with awareness. Explore the script, {len(ROOTS)} roots, grammar, and a long reading sample.">
@@ -368,7 +437,7 @@ def main():
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
-<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false"><defs>{sprite()}</defs></svg>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false"><defs>{sprite(sources)}</defs></svg>
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="#top" aria-label="Treenmun, version 26.11.2026 — home"><svg class="brand-mark" viewBox="0 0 120 80" aria-hidden="true"><use href="#tm-word-treenmun"></use></svg><span>Treenmun<small>version 26.11.2026</small></span></a>
 <nav aria-label="Main navigation"><a href="#about">About</a><a href="#reading">Reading</a><a href="#vocabulary">Vocabulary</a><a href="#grammar">Grammar</a><a href="training.html">Training</a></nav>
@@ -407,10 +476,27 @@ def main():
 <footer class="site-footer"><div class="container footer-inner"><p><strong>{TITLE}</strong><br>A working language, growing through use.</p><p>Local artwork · No external fonts or services<br><a href="reading.html">Reading sample</a> · <a href="#vocabulary">Vocabulary</a> · <a href="#top">Back to top ↑</a></p></div></footer>
 </body></html>
 '''
-    (BASE / "index.html").write_text(html, encoding="utf-8")
-    (BASE / "reading.html").write_text(reading, encoding="utf-8")
-    (BASE / 'training.html').write_text(training_page(), encoding='utf-8')
-    print(f'Built {TITLE}: index.html, reading.html, training.html, and {len(source_files)} local SVG assets.')
+
+
+def write_page(filename, content, sources):
+    (BASE / filename).write_text(rewrite_asset_urls(content, sources), encoding="utf-8")
+
+
+def main():
+    sources = artwork_sources()
+    assets = BASE / "assets" / "symbols"
+    sync_symbol_assets(assets, sources)
+    sync_radical_assets(assets / "radicals")
+
+    reading = reading_page(sources)
+    index = index_page(sources, reading)
+    old_assets = BASE / "assets" / "glyphs"
+    if old_assets.exists():
+        shutil.rmtree(old_assets)
+    write_page("index.html", index, sources)
+    write_page("reading.html", reading, sources)
+    write_page("training.html", training_page(), sources)
+    print(f'Built {TITLE}: index.html, reading.html, training.html, and {len(sources)} local SVG assets.')
 
 
 if __name__ == "__main__":

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="80" viewBox="0 0 40 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun ka</title>
+  <desc id="description">open borrowing. Top-left borrowing corner with equal arms, like `┌`.</desc>
+  <defs>
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-ka" transform="scale(0.666667 1)">
+      <path data-radical="borrowing-corner" d="M56.5 13.5H3.5V66.5" />
+    </g>
+  </defs>
+  <use href="#word-ka" />
+</svg>

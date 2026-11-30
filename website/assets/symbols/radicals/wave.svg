@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun radical: wave</title>
+  <desc id="description">Horizontal wave with a left crest and right trough.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 40C16.8 22.4 21.2 22.4 30 40C38.8 57.6 43.2 57.6 52 40" />
+  </g>
+</svg>

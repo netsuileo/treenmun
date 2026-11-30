@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="80" viewBox="0 0 40 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun lo</title>
+  <desc id="description">Closing native-expression delimiter, reflected from sha.</desc>
+  <defs><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-lo" transform="scale(0.666667 1)"><g transform="translate(60 0) scale(-1 1)"><path d="M36.6 19.1Q10.2 40 36.6 60.9" /></g></g></defs>
+  <use href="#word-lo" />
+</svg>

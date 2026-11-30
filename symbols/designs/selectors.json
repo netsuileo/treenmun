@@ -1,0 +1,74 @@
+{
+  "sab": {
+    "uses": [
+      {
+        "radical": "selector-base"
+      }
+    ],
+    "dots": [
+      [
+        42,
+        26
+      ],
+      [
+        64,
+        26
+      ],
+      [
+        86,
+        26
+      ]
+    ]
+  },
+  "nil": {
+    "uses": [
+      {
+        "radical": "selector-base"
+      },
+      {
+        "radical": "suffix-slash",
+        "transform": "translate(0 16)"
+      }
+    ]
+  },
+  "jom": {
+    "uses": [
+      {
+        "radical": "selector-base"
+      },
+      {
+        "radical": "suffix-cap",
+        "transform": "translate(0 30)"
+      }
+    ]
+  },
+  "kush": {
+    "uses": [
+      {
+        "radical": "selector-base"
+      }
+    ],
+    "paths": [
+      "M44 30 L64 10 L84 30"
+    ],
+    "dots": [
+      [
+        64,
+        8
+      ]
+    ]
+  },
+  "yek": {
+    "uses": [
+      {
+        "radical": "selector-base"
+      }
+    ],
+    "dots": [
+      [
+        64,
+        20
+      ]
+    ]
+  }
+}

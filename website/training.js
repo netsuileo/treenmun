@@ -42,9 +42,17 @@
       }
     }
     for (const row of data.grammar || []) {
-      const prompt = text(row.prompt), answer = text(row.answer);
-      if (prompt && answer) add({ group: 'grammar', topic: row.topic, prompt, answer, explanation: text(row.explanation),
-        distractors: Array.isArray(row.distractors) ? row.distractors.map(text) : [] });
+      const prompt = text(row.prompt);
+      const answer = text(row.answer);
+      if (!prompt || !answer) continue;
+      add({
+        group: 'grammar',
+        topic: row.topic,
+        prompt,
+        answer,
+        explanation: text(row.explanation),
+        distractors: Array.isArray(row.distractors) ? row.distractors.map(text) : [],
+      });
     }
 
     for (const q of questions.values()) {
@@ -55,9 +63,13 @@
     return [...questions.values()];
   }
 
+  function matchesMode(question, mode) {
+    if (mode === 'mixed' || question.group === mode) return true;
+    return mode === 'selector' && (question.item?.kind === mode || question.topic === mode);
+  }
+
   function selectRound(deck, mode, length) {
-    const pool = shuffle(deck.filter(q => mode === 'mixed' || q.group === mode ||
-          (mode === 'selector' && (q.item?.kind === mode || q.topic === mode))));
+    const pool = shuffle(deck.filter(question => matchesMode(question, mode)));
     if (length === 'all') return pool;
     const limit = length === '25' ? 25 : 10;
     if (pool.length <= limit || (mode !== 'mixed' && mode !== 'selector')) return pool.slice(0, limit);
@@ -89,13 +101,45 @@
     } catch {
       deck = [];
     }
-    let round = [], misses = [], index = 0, phase = 'idle', review = false;
+    let round = [];
+        let misses = [];
+        let index = 0;
+        let phase = 'idle';
+        let review = false;
 
     function showSymbol(src, alt) {
       symbol.hidden = !src;
       symbol.alt = src ? alt : '';
       if (src) symbol.setAttribute('src', src);
       else symbol.removeAttribute('src');
+    }
+
+    function finishRound() {
+      phase = 'done';
+      status.textContent = round.length
+        ? `${review ? 'Review' : 'Practice'} complete: ${round.length - misses.length} of ${round.length} correct.`
+        : 'No questions available.';
+      prompt.textContent = misses.length
+        ? `Review ${misses.length} missed question${misses.length === 1 ? '' : 's'}, or start a new round.`
+        : 'Start a new round to practice again.';
+      retry.hidden = retry.disabled = !misses.length;
+      (misses.length ? retry : start).focus();
+    }
+
+    function answerQuestion(question, option, activeRound) {
+      if (phase !== 'asking' || round !== activeRound || round[index] !== question) return;
+      phase = 'answered';
+      const correct = option === question.answer;
+      if (!correct) misses.push(question);
+      for (const choice of choices.children) choice.disabled = true;
+
+      const detail = question.item
+        ? `${question.item.form} — ${question.item.meaning}.`
+        : [question.answer, question.explanation].filter(Boolean).join(' ');
+      feedback.textContent = `${correct ? 'Correct.' : 'Incorrect.'} ${detail}`;
+      if (question.item) showSymbol(question.item.sign, `Sign for ${question.item.form}`);
+      next.hidden = next.disabled = false;
+      next.focus();
     }
 
     function render() {
@@ -105,11 +149,7 @@
       showSymbol('', '');
       const q = round[index];
       if (!q) {
-        phase = 'done';
-        status.textContent = round.length ? `${review ? 'Review' : 'Practice'} complete: ${round.length - misses.length} of ${round.length} correct.` : 'No questions available.';
-        prompt.textContent = misses.length ? `Review ${misses.length} missed question${misses.length === 1 ? '' : 's'}, or start a new round.` : 'Start a new round to practice again.';
-        retry.hidden = retry.disabled = !misses.length;
-        (misses.length ? retry : start).focus();
+        finishRound();
         return;
       }
       phase = 'asking';
@@ -121,18 +161,7 @@
         const button = document.createElement('button');
         button.type = 'button';
         button.textContent = option;
-        button.addEventListener('click', () => {
-          if (phase !== 'asking' || round !== activeRound || round[index] !== q) return;
-          phase = 'answered';
-          const correct = option === q.answer;
-          if (!correct) misses.push(q);
-          for (const choice of choices.children) choice.disabled = true;
-          const detail = q.item ? `${q.item.form} — ${q.item.meaning}.` : [q.answer, q.explanation].filter(Boolean).join(' ');
-          feedback.textContent = `${correct ? 'Correct.' : 'Incorrect.'} ${detail}`;
-          if (q.item) showSymbol(q.item.sign, `Sign for ${q.item.form}`);
-          next.hidden = next.disabled = false;
-          next.focus();
-        });
+        button.addEventListener('click', () => answerQuestion(q, option, activeRound));
         choices.append(button);
       }
       prompt.focus();

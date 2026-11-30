@@ -8,11 +8,11 @@ A selector introduces a list of participants. Write **`(selector member member �
 
 | Sign | Selector | Core meaning | Etymology |
 |---|---|---|---|
-| ![sab](svg/selector-sab.svg) | `sab` | all of; the claim holds for each listed member | Pali **sabba** — all; shortened to one syllable |
-| ![nil](svg/selector-nil.svg) | `nil` | none of the listed members | English *nil* — zero, nothing |
-| ![jom](svg/selector-jom.svg) | `jom` | together; the listed members participate as one group | invented from scratch |
-| ![kush](svg/selector-kush.svg) | `kush` | at least one of the listed members, possibly all | invented from scratch |
-| ![yek](svg/selector-yek.svg) | `yek` | exactly one of the listed members | Adapted from Pali **eka** — one; initial `y` added and final `a` dropped |
+| ![sab](symbols/selectors/sab.svg) | `sab` | all of; the claim holds for each listed member | Pali **sabba** — all; shortened to one syllable |
+| ![nil](symbols/selectors/nil.svg) | `nil` | none of the listed members | English *nil* — zero, nothing |
+| ![jom](symbols/selectors/jom.svg) | `jom` | together; the listed members participate as one group | invented from scratch |
+| ![kush](symbols/selectors/kush.svg) | `kush` | at least one of the listed members, possibly all | invented from scratch |
+| ![yek](symbols/selectors/yek.svg) | `yek` | exactly one of the listed members | Adapted from Pali **eka** — one; initial `y` added and final `a` dropped |
 
 ## Reading the signs
 

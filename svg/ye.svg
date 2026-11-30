@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20" height="80" viewBox="0 0 20 80" role="img" aria-labelledby="title">
-  <title id="title">Treenmun word separator: ye</title>
-  <defs>
-    <path id="separator" d="M10 20V60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-  </defs>
-  <use href="#separator" />
-</svg>

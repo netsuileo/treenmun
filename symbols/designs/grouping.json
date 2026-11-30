@@ -1,0 +1,36 @@
+{
+  "sha": {
+    "uses": [
+      {
+        "radical": "grouping-parenthesis"
+      }
+    ],
+    "note": "Opening native-expression delimiter."
+  },
+  "lo": {
+    "uses": [
+      {
+        "radical": "grouping-parenthesis",
+        "transform": "translate(60 0) scale(-1 1)"
+      }
+    ],
+    "note": "Closing native-expression delimiter, reflected from sha."
+  },
+  "ka": {
+    "uses": [
+      {
+        "radical": "borrowing-corner"
+      }
+    ],
+    "note": "Opening borrowed-material delimiter."
+  },
+  "tu": {
+    "uses": [
+      {
+        "radical": "borrowing-corner",
+        "transform": "rotate(180 64 64)"
+      }
+    ],
+    "note": "Closing borrowed-material delimiter, reflected from ka."
+  }
+}

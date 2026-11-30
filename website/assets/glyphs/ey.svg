@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20" height="80" viewBox="0 0 20 80" role="img" aria-labelledby="title">
-  <title id="title">Treenmun sentence dot: optionally spoken ey</title>
-  <defs>
-    <circle id="dot" cx="10" cy="40" r="4" fill="currentColor" stroke="none" />
-  </defs>
-  <use href="#dot" />
-</svg>
