@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun suun</title>
-  <desc id="description">relieve suffering. Open bowl with two short diagonal release strokes extending outward and upward from its upper ends; no dot.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-suun">
-      <path data-radical="bowl" d="M11.0714 30.5357C11.0714 45.6786 18.6429 57.0357 30 57.0357C41.3571 57.0357 48.9286 45.6786 48.9286 30.5357" />
-      <path d="M11.0714 30.5357 3.5 22.9643M48.9286 30.5357 56.5 22.9643" />
-    </g>
-  </defs>
-  <use href="#word-suun" />
+  <title id="title">Treenmun root: suun</title>
+  <desc id="description">Open bowl with two short 45-degree release strokes extending outward and upward from its upper ends; no dot.</desc>
+  <g id="word-suun" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 48 C24 80 40 104 64 104 S104 80 104 48" vector-effect="non-scaling-stroke" />
+    <path d="M24 48 L8 32 M104 48 L120 32" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

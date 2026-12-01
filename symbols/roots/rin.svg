@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun rin</title>
-  <desc id="description">remember, recall. A tall open vessel encloses a pointed peak and a detached dot.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-rin">
-      <path data-radical="bowl" d="M3.5 28.075C3.5 49.275 14.1 65.175 30 65.175C45.9 65.175 56.5 49.275 56.5 28.075" />
-      <path d="M3.5 14.825V28.075M56.5 14.825V28.075" />
-      <path d="M15.425 43.3125 30 18.8 44.575 43.3125" />
-      <circle data-radical="dot" cx="30" cy="47.95" r="3.5" fill="currentColor" stroke="none" />
+  <title id="title">Treenmun root: rin</title>
+  <desc id="description">A tall open vessel encloses a pointed peak and a detached dot.</desc>
+  <g id="word-rin" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 -2)">
+      <path d="M24 48 C24 80 40 104 64 104 S104 80 104 48" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-rin" />
+    <path d="M24 26 V46 M104 26 V46" vector-effect="non-scaling-stroke" />
+    <path d="M42 69 L64 32 L86 69" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="76" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

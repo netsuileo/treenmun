@@ -1,12 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun treen</title>
-  <desc id="description">attend mindfully, awareness. Wide upper eye arc, narrower lower arc, separate centered vertical ticks above and below.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-treen">
-      <path data-radical="eye-upper" d="M3.5 34.7C3.5 25.9187 15.3645 18.8 30 18.8C44.6355 18.8 56.5 25.9187 56.5 34.7" />
-      <path data-radical="eye-small-lower" d="M14.1 50.6C14.1 56.4542 21.2187 61.2 30 61.2C38.7813 61.2 45.9 56.4542 45.9 50.6" />
-      <path d="M30 8.2V29.4M30 66.5V71.8" />
-    </g>
-  </defs>
-  <use href="#word-treen" />
+  <title id="title">Treenmun root: treen</title>
+  <desc id="description">Wide upper eye arc, narrower lower arc, and separate centered vertical ticks above and below.</desc>
+  <g id="word-treen" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 34.7C3.5 25.9187 15.3645 18.8 30 18.8C44.6355 18.8 56.5 25.9187 56.5 34.7" vector-effect="non-scaling-stroke" />
+    <path d="M14.1 50.6C14.1 56.4542 21.2187 61.2 30 61.2C38.7813 61.2 45.9 56.4542 45.9 50.6" vector-effect="non-scaling-stroke" />
+    <path d="M30 8.2V29.4M30 66.5V71.8" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

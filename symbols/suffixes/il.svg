@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun -il</title>
-  <desc id="description">ongoing aspect. One horizontal stroke with a centered dot above.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-il">
-      <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-      <path data-radical="suffix-line" d="M12.4 27 H47.6" />
-      <circle data-radical="suffix-dot" cx="30" cy="16" r="3.5" fill="currentColor" stroke="none" />
+  <title id="title">Treenmun suffix: -il</title>
+  <desc id="description">Retains the horizontal stroke with one centered dot above it and the separate lower ring.</desc>
+  <g id="word-il" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
+    <g transform="translate(0 20)">
+      <path d="M32 24 H96" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-il" />
+    <circle cx="64" cy="24" r="6" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

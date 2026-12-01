@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun kon</title>
-  <desc id="description">make, create. Two offset opposing chevrons with unjoined tips; rotationally symmetric pair.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-kon">
-      <path data-radical="joining-chevron" d="M3.5 18.8 30 45.3 3.5 71.8" />
-      <path data-radical="joining-chevron" d="M56.5 61.2 30 34.7 56.5 8.2" />
+  <title id="title">Treenmun root: kon</title>
+  <desc id="description">Keeps the two offset opposing chevrons without joining their tips; makes the pair rotationally symmetric with 45-degree strokes.</desc>
+  <g id="word-kon" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 32 L64 72 L24 112" vector-effect="non-scaling-stroke" />
+    <g transform="rotate(180 64 64)">
+      <path d="M24 32 L64 72 L24 112" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-kon" />
+  </g>
 </svg>

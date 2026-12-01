@@ -2,7 +2,8 @@
   "sab": {
     "uses": [
       {
-        "radical": "selector-base"
+        "radical": "selector-base",
+        "transform": "scale(2.1333333333)"
       }
     ],
     "dots": [
@@ -23,7 +24,8 @@
   "nil": {
     "uses": [
       {
-        "radical": "selector-base"
+        "radical": "selector-base",
+        "transform": "scale(2.1333333333)"
       },
       {
         "radical": "suffix-slash",
@@ -34,18 +36,20 @@
   "jom": {
     "uses": [
       {
-        "radical": "selector-base"
+        "radical": "selector-base",
+        "transform": "scale(2.1333333333)"
       },
       {
         "radical": "suffix-cap",
-        "transform": "translate(0 30)"
+        "transform": "translate(0 18)"
       }
     ]
   },
   "kush": {
     "uses": [
       {
-        "radical": "selector-base"
+        "radical": "selector-base",
+        "transform": "scale(2.1333333333)"
       }
     ],
     "paths": [
@@ -61,7 +65,8 @@
   "mer": {
     "uses": [
       {
-        "radical": "selector-base"
+        "radical": "selector-base",
+        "transform": "scale(2.1333333333)"
       }
     ],
     "paths": [
@@ -77,7 +82,8 @@
   "yek": {
     "uses": [
       {
-        "radical": "selector-base"
+        "radical": "selector-base",
+        "transform": "scale(2.1333333333)"
       }
     ],
     "dots": [

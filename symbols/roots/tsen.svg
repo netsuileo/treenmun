@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun tsen</title>
-  <desc id="description">change, transform. Two identical horizontal waves, one above the other.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-tsen">
-      <path data-radical="wave" d="M3.5 29.4C14.1 8.2 19.4 8.2 30 29.4C40.6 50.6 45.9 50.6 56.5 29.4" />
-      <path data-radical="wave" d="M3.5 50.6C14.1 29.4 19.4 29.4 30 50.6C40.6 71.8 45.9 71.8 56.5 50.6" />
+  <title id="title">Treenmun root: tsen</title>
+  <desc id="description">Keeps two separate flowing strokes; both reuse the identical wave at fixed vertical spacing.</desc>
+  <g id="word-tsen" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 -16)">
+      <path d="M24 64 C40 32 48 32 64 64 S88 96 104 64" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-tsen" />
+    <g transform="translate(0 16)">
+      <path d="M24 64 C40 32 48 32 64 64 S88 96 104 64" vector-effect="non-scaling-stroke" />
+    </g>
+  </g>
 </svg>

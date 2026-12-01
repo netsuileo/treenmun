@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun huum</title>
-  <desc id="description">breathe. Two shallow waves above a straight baseline.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-huum">
-      <path data-radical="shallow-wave" d="M7.9167 27.4948C15.6458 20.8698 22.2708 20.8698 30 27.4948C37.7292 34.1198 44.3542 34.1198 52.0833 27.4948" />
-      <path data-radical="shallow-wave" d="M7.9167 43.5052C15.6458 36.8802 22.2708 36.8802 30 43.5052C37.7292 50.1302 44.3542 50.1302 52.0833 43.5052" />
-      <path data-radical="baseline" d="M3.5 57.474H56.5" />
+  <title id="title">Treenmun root: huum</title>
+  <desc id="description">Two shallow waves above a straight baseline.</desc>
+  <g id="word-huum" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 -29)">
+      <path d="M24 64 C38 52 50 52 64 64 S90 76 104 64" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-huum" />
+    <g transform="translate(0 0)">
+      <path d="M24 64 C38 52 50 52 64 64 S90 76 104 64" vector-effect="non-scaling-stroke" />
+    </g>
+    <path d="M16 102 H112" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun -ir</title>
-  <desc id="description">inference. Three evenly spaced dots in a horizontal row.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-ir">
-      <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-      <circle data-radical="suffix-dot" cx="16.8" cy="25" r="3.5" fill="currentColor" stroke="none" />
-      <circle data-radical="suffix-dot" cx="30" cy="25" r="3.5" fill="currentColor" stroke="none" />
-      <circle data-radical="suffix-dot" cx="43.2" cy="25" r="3.5" fill="currentColor" stroke="none" />
-    </g>
-  </defs>
-  <use href="#word-ir" />
+  <title id="title">Treenmun suffix: -ir</title>
+  <desc id="description">Retains three separate dots in a horizontal row above the ring; gives them equal size and symmetric spacing.</desc>
+  <g id="word-ir" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
+    <circle cx="40" cy="24" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="24" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="88" cy="24" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

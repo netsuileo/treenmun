@@ -113,9 +113,12 @@ def sprite(sources):
                         value = value.replace(f"url(#{old})", f"url(#{new})")
                 node.set(key, value)
         defs = tree.find(f"{{{SVG_NS}}}defs")
-        if defs is None:
-            raise ValueError(f"Missing SVG definitions: {path}")
-        definitions.extend(ET.tostring(node, encoding="unicode") for node in defs)
+        nodes = list(defs) if defs is not None else [
+            node for node in tree if node.get("id") == f"tm-word-{form}"
+        ]
+        if not nodes:
+            raise ValueError(f"Missing SVG glyph artwork: {path}")
+        definitions.extend(ET.tostring(node, encoding="unicode") for node in nodes)
     return "".join(definitions)
 
 
@@ -333,6 +336,8 @@ def root_card(form):
     if form in VOCABULARY_SIGNS:
         heading = (f'<div class="vocab-symbol">{native(form)}</div>'
                    f'<h4><a href="assets/glyphs/{form}.svg" title="Open the {form} SVG">{form}</a></h4>')
+    if ROOT_DESIGNS.get(form, {}).get("proposed"):
+        heading += '<p class="small">Proposed sign</p>'
     return (f'<article class="vocab-card" data-search="{escape(search, quote=True)}">'
             f'{heading}<p>{escape(item["meaning"])}</p>'
             f'<p class="small etymology">Etymology: {markdown_inline(item["etymology"])}</p></article>')
@@ -457,7 +462,7 @@ def index_page(sources, reading):
 <a class="skip-link" href="#main">Skip to content</a>
 <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false"><defs>{sprite(sources)}</defs></svg>
 <header class="site-header"><div class="container header-inner">
-<a class="brand" href="#top" aria-label="Treenmun, version 26.11.2026 — home"><svg class="brand-mark" viewBox="0 0 120 80" aria-hidden="true"><use href="#tm-word-treenmun"></use></svg><span>Treenmun<small>version 26.11.2026</small></span></a>
+<a class="brand" href="#top" aria-label="Treenmun, version 26.11.2026 — home"><svg class="brand-mark" viewBox="0 0 120 80" aria-hidden="true"><use href="#tm-word-treen"></use><use href="#tm-word-mun" x="60"></use></svg><span>Treenmun<small>version 26.11.2026</small></span></a>
 <nav aria-label="Main navigation"><a href="#about">About</a><a href="#reading">Reading</a><a href="#vocabulary">Vocabulary</a><a href="#grammar">Grammar</a><a href="training.html">Training</a></nav>
 </div></header>
 <main id="main" class="container">

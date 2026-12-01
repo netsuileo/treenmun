@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun baal</title>
-  <desc id="description">give, hand over. A right-pointing chevron faces a dot above a baseline.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-baal">
-      <path data-radical="joining-chevron" d="M14.5417 19.0208 31.1042 35.5833 14.5417 52.1458" />
-      <path data-radical="baseline" d="M3.5 60.9792H56.5" />
-      <circle data-radical="dot" cx="44.3542" cy="35.5833" r="3.5" fill="currentColor" stroke="none" />
+  <title id="title">Treenmun root: baal</title>
+  <desc id="description">A right-pointing chevron faces a dot above a baseline.</desc>
+  <g id="word-baal" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(18 2) scale(.75)">
+      <path d="M24 32 L64 72 L24 112" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-baal" />
+    <path d="M16 102 H112" vector-effect="non-scaling-stroke" />
+    <circle cx="90" cy="56" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

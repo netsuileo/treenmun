@@ -1,10 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun len</title>
-  <desc id="description">go, move. Single S-shaped movement stroke with balanced turns.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-len">
-      <path data-radical="flow" d="M56.5 13.5C3.5 13.5 3.5 34.7 30 40C56.5 45.3 56.5 66.5 3.5 66.5" />
-    </g>
-  </defs>
-  <use href="#word-len" />
+  <title id="title">Treenmun root: len</title>
+  <desc id="description">Keeps the single S-shaped movement stroke; makes the two turns rotationally balanced.</desc>
+  <g id="word-len" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 24 C24 24 24 56 64 64 C104 72 104 104 24 104" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

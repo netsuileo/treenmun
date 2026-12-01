@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun -an</title>
-  <desc id="description">perspective. One detached centered dot; no horizontal stroke.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-an">
-      <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-      <circle data-radical="suffix-dot" cx="30" cy="25" r="3.5" fill="currentColor" stroke="none" />
-    </g>
-  </defs>
-  <use href="#word-an" />
+  <title id="title">Treenmun suffix: -an</title>
+  <desc id="description">Perspectival sign: the common lower suffix ring with one detached centered dot above, without a horizontal stroke.</desc>
+  <g id="word-an" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="24" r="6" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

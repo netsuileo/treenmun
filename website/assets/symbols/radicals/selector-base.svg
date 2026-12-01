@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
   <title id="title">Treenmun radical: selector-base</title>
-  <desc id="description">Horizontal bar with two short downward legs, shared by all five selector signs.</desc>
   <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M9 46 H51 M12 46 V54 M48 46 V54"/>
+    <path d="M9 46 H51 M12 46 V54 M48 46 V54" />
   </g>
 </svg>

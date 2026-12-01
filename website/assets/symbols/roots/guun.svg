@@ -1,12 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun guun</title>
-  <desc id="description">wait for. A shallow wave between two facing rounded arcs.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-guun">
-      <path data-radical="eye-upper" d="M3.5 30.725C3.5 21.9437 15.3645 14.825 30 14.825C44.6355 14.825 56.5 21.9437 56.5 30.725" />
-      <path data-radical="eye-upper" d="M56.5 49.275C56.5 58.0563 44.6355 65.175 30 65.175C15.3645 65.175 3.5 58.0563 3.5 49.275" />
-      <path data-radical="shallow-wave" d="M10.125 40C17.0813 34.0375 23.0438 34.0375 30 40C36.9562 45.9625 42.9187 45.9625 49.875 40" />
+  <title id="title">Treenmun root: guun</title>
+  <desc id="description">A shallow wave between two facing rounded arcs.</desc>
+  <g id="word-guun" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 -6)">
+      <path d="M24 56 A40 24 0 0 1 104 56" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-guun" />
+    <g transform="translate(128 134) rotate(180)">
+      <path d="M24 56 A40 24 0 0 1 104 56" vector-effect="non-scaling-stroke" />
+    </g>
+    <g transform="translate(16 16) scale(.75)">
+      <path d="M24 64 C38 52 50 52 64 64 S90 76 104 64" vector-effect="non-scaling-stroke" />
+    </g>
+  </g>
 </svg>

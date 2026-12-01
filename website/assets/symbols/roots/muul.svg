@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun muul</title>
-  <desc id="description">source, origin of an influence. Pointed peak with a detached centered dot below; exact vertical reflection of hat.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-muul">
-      <path d="M3.5 46.75 30 20.25 56.5 46.75" />
-      <circle data-radical="dot" cx="30" cy="57.75" r="3.5" fill="currentColor" stroke="none" />
-    </g>
-  </defs>
-  <use href="#word-muul" />
+  <title id="title">Treenmun root: muul</title>
+  <desc id="description">Vertical reflection of the entire hat glyph: a pointed peak with a centered dot below, suggesting a source of influence.</desc>
+  <g id="word-muul" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 80 L64 40 L104 80" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="104" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="40" height="80" viewBox="0 0 40 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun sha</title>
+  <title id="title">Treenmun delimiter: sha</title>
   <desc id="description">Opening native-expression delimiter.</desc>
-  <defs><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-sha" transform="scale(0.666667 1)"><path d="M36.6 19.1Q10.2 40 36.6 60.9" /></g></defs>
-  <use href="#word-sha" />
+  <g id="word-sha" transform="translate(0 20) scale(0.3125)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 26 Q28 64 76 102" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

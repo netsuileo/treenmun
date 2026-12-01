@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun -en</title>
-  <desc id="description">relationship. One horizontal stroke.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-en">
-      <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-      <path data-radical="suffix-line" d="M12.4 27 H47.6" />
-    </g>
-  </defs>
-  <use href="#word-en" />
+  <title id="title">Treenmun suffix: -en</title>
+  <desc id="description">Retains the single horizontal stroke above the shared lower ring; removes only the hand-drawn drift.</desc>
+  <g id="word-en" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
+    <path d="M32 24 H96" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

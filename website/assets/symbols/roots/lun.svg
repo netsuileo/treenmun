@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun root: lun</title>
+  <desc id="description">day. A short rising stroke above an open arch and a straight horizon marks the arrival of day.</desc>
+  <g id="word-lun" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 30)">
+      <path d="M24 64 A40 40 0 0 1 104 64" vector-effect="non-scaling-stroke" />
+    </g>
+    <g transform="translate(0 -8)">
+      <path d="M64 24 V40" vector-effect="non-scaling-stroke" />
+    </g>
+    <path d="M16 102 H112" vector-effect="non-scaling-stroke" />
+  </g>
+</svg>

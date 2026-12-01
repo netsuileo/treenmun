@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun sul</title>
-  <desc id="description">stay with, accompany. An open diamond surrounds a central ring.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-sul">
-      <path data-radical="open-diamond" d="M3.5 36.4189 30 12.7838 56.5 36.4189M3.5 43.5811 30 67.2162 56.5 43.5811" />
-      <path data-radical="small-ring" d="M21.4054 40C21.4054 44.7467 25.2533 48.5946 30 48.5946C34.7467 48.5946 38.5946 44.7467 38.5946 40C38.5946 35.2533 34.7467 31.4054 30 31.4054C25.2533 31.4054 21.4054 35.2533 21.4054 40Z" />
-    </g>
-  </defs>
-  <use href="#word-sul" />
+  <title id="title">Treenmun root: sul</title>
+  <desc id="description">An open diamond surrounds a central ring.</desc>
+  <g id="word-sul" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 59 L64 26 L101 59 M27 69 L64 102 L101 69" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="64" r="12" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

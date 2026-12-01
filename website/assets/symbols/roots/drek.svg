@@ -1,10 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun drek</title>
-  <desc id="description">harm, cause harm. Tall continuous jagged stroke with two sharp horizontal reversals and diagonals.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-drek">
-      <path d="M48.25 3.5 23.9167 27.8333H48.25L11.75 64.3333H36.0833L23.9167 76.5" />
-    </g>
-  </defs>
-  <use href="#word-drek" />
+  <title id="title">Treenmun root: drek</title>
+  <desc id="description">Keeps the tall jagged stroke and its two sharp reversals; snaps all segments to horizontal or 45 degrees.</desc>
+  <g id="word-drek" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 16 L56 48 H88 L40 96 H72 L56 112" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

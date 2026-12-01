@@ -96,20 +96,7 @@
     ],
     "note": "Revised after the reading test: a single open coil with a short 45-degree inward finish, removing the tight inner turns."
   },
-  "treen": {
-    "uses": [
-      {
-        "radical": "eye-upper"
-      },
-      {
-        "radical": "eye-small-lower"
-      }
-    ],
-    "paths": [
-      "M64 16 V48 M64 104 V112"
-    ],
-    "note": "Keeps the wide upper eye arc, narrower lower arc, and separate centered upper and lower ticks."
-  },
+  "treen": {"paths": ["M3.5 34.7C3.5 25.9187 15.3645 18.8 30 18.8C44.6355 18.8 56.5 25.9187 56.5 34.7", "M14.1 50.6C14.1 56.4542 21.2187 61.2 30 61.2C38.7813 61.2 45.9 56.4542 45.9 50.6", "M30 8.2V29.4M30 66.5V71.8"], "transform": "translate(0 0)", "note": "Wide upper eye arc, narrower lower arc, and separate centered vertical ticks above and below."},
   "kren": {
     "uses": [
       {
@@ -553,14 +540,25 @@
     ],
     "note": "An open diamond surrounds a centered dot."
   },
-  "care": {"sound": null, "meaning": "attentive support", "uses": [{"radical": "grouping-parenthesis", "transform": "translate(-8 0)"}, {"radical": "grouping-parenthesis", "transform": "translate(8 0) scale(-1 1)"}, {"radical": "small-ring"}], "dots": [], "note": "A point is held between two enclosing curves."},
-  "pun": {"sound": "pun", "meaning": "again, anew, cycle, repeat", "uses": [], "paths": ["M36 20 C20 12 8 29 14 43 C20 59 42 61 50 46 C56 35 50 23 40 20", "M40 20 L48 17 M40 20 L44 28"], "dots": [], "note": "A nearly closed loop with a directional arrowhead suggests a path returning around to its beginning."},
-  "gather": {"sound": null, "meaning": "bring together", "uses": [{"radical": "joining-chevron", "transform": "translate(20 10) rotate(180 30 40)"}, {"radical": "joining-chevron", "transform": "translate(-20 -10)"}], "dots": [[30, 40]], "note": "Two inward movements converge around a central point."},
-  "grow": {"sound": null, "meaning": "unfold, develop", "uses": [{"radical": "bowl"}, {"radical": "three-rays", "transform": "translate(0 -22)"}], "note": "A vessel opens beneath three rising lines, with a clear gap between the lines and the arch."},
-  "zer": {"sound": "zer", "meaning": "precipitation in any form, including rain, snow, hail and sleet", "uses": [{"radical": "shallow-wave", "transform": "translate(0 -12)"}], "paths": ["M18 40 L14 50", "M30 40 L30 54", "M42 40 L46 50"], "note": "A low cloudlike wave releases three falling strokes."},
-  "gang": {"sound": "gang", "meaning": "water", "uses": [{"radical": "shallow-wave", "transform": "translate(0 92) scale(1 -1)"}], "paths": ["M18 40 L14 30", "M30 40 L30 26", "M42 40 L46 30"], "note": "A vertically reversed rain sign: three strokes rise from a wave."},
-  "reflect": {"sound": null, "meaning": "retain an experience", "uses": [{"radical": "speech-wedge"}, {"radical": "speech-wedge", "transform": "translate(60 0) scale(-1 1)"}], "note": "Opposed speech wedges frame a shared space."},
+  "yum": {"sound": "yum", "meaning": "attentive support", "uses": [{"radical": "grouping-parenthesis", "transform": "translate(-8 0) translate(0 10) scale(0.46875)"}, {"radical": "grouping-parenthesis", "transform": "translate(68 0) scale(-1 1) translate(0 10) scale(0.46875)"}, {"radical": "small-ring", "transform": "translate(0 10) scale(0.46875)"}], "dots": [], "note": "A point is held between two enclosing curves.", "transform": "translate(0 0)"},
+  "pun": {"sound": "pun", "meaning": "again, anew, cycle, repeat", "uses": [], "paths": ["M36 20 C20 12 8 29 14 43 C20 59 42 61 50 46 C56 35 50 23 40 20", "M40 20 L48 17 M40 20 L44 28"], "dots": [], "note": "A nearly closed loop with a directional arrowhead suggests a path returning around to its beginning.", "transform": "translate(0 0)"},
+  "chuk": {"sound": "chuk", "meaning": "bring together", "uses": [{"radical": "joining-chevron", "transform": "translate(10 -2) translate(0 10) scale(0.46875)"}, {"radical": "joining-chevron", "transform": "translate(50 82) rotate(180) translate(0 10) scale(0.46875)"}], "dots": [[30, 40]], "note": "Two inward movements converge around a central point.", "transform": "translate(0 0)"},
+  "vad": {"sound": "vad", "meaning": "unfold, develop", "uses": [{"radical": "bowl"}, {"radical": "three-rays", "transform": "translate(0 -22)"}], "note": "A vessel opens beneath three rising lines, with a clear gap between the lines and the arch."},
+  "zer": {"sound": "zer", "meaning": "precipitation in any form, including rain, snow, hail and sleet", "uses": [{"radical": "shallow-wave", "transform": "translate(0 -12) translate(0 10) scale(0.46875)"}], "paths": ["M18 40 L14 50", "M30 40 L30 54", "M42 40 L46 50"], "note": "A low cloudlike wave releases three falling strokes.", "transform": "translate(0 0)"},
+  "gang": {"sound": "gang", "meaning": "water", "uses": [{"radical": "shallow-wave", "transform": "translate(0 92) scale(1 -1) translate(0 10) scale(0.46875)"}], "paths": ["M18 40 L14 30", "M30 40 L30 26", "M42 40 L46 30"], "dots": [], "note": "A vertically reversed rain sign: three strokes rise from a wave.", "transform": "translate(0 0)"},
+  "lun": {"sound": "lun", "meaning": "day", "uses": [{"radical": "arch", "transform": "translate(0 30)"}, {"radical": "short-stem", "transform": "translate(0 -8)"}, {"radical": "baseline"}], "paths": [], "dots": [], "note": "A short rising stroke above an open arch and a straight horizon marks the arrival of day."},
+  "ter": {"sound": "ter", "meaning": "earth, land, ground", "uses": [{"radical": "double-arch"}, {"radical": "short-stem", "transform": "translate(0 -16)"}], "paths": ["M16 102 H112"], "dots": [], "note": "A short vertical marker rises above two nested land contours."},
+  "sool": {"sound": "sool", "meaning": "sun", "uses": [], "paths": ["M64 46 A18 18 0 0 1 64 82 A18 18 0 0 1 64 46 Z", "M64 18 V30", "M64 98 V110", "M18 64 H30", "M98 64 H110", "M31 31 L40 40", "M88 88 L97 97", "M97 31 L88 40", "M40 88 L31 97"], "dots": [], "note": "A clear circular sun radiates eight short rays in the cardinal and diagonal directions."},
+  "steel": {"sound": "steel", "meaning": "star", "uses": [], "paths": ["M64 20 V108", "M20 64 H108", "M32 32 L96 96", "M96 32 L32 96"], "dots": [[64, 64]], "note": "Four balanced crossing rays meet at a centered point to form a star."},
+  "vek": {"sound": "vek", "meaning": "retain an experience", "uses": [{"radical": "speech-wedge"}, {"radical": "speech-wedge", "transform": "translate(128 0) scale(-1 1)"}], "note": "Opposed speech wedges frame a shared space."},
 
-  "seed": {"sound": null, "meaning": "potential growth", "uses": [{"radical": "small-ring"}, {"radical": "bowl", "transform": "translate(0 12)"}], "note": "A small enclosed seed above an open vessel."},
-  "thing": {"sound": null, "meaning": "expressed or exchanged", "uses": [{"radical": "eye-upper"}, {"radical": "small-ring", "transform": "translate(0 12)"}], "note": "An attentive arc looks toward a retained point."}
+  "sid": {"sound": "sid", "meaning": "potential growth", "uses": [{"radical": "small-ring"}, {"radical": "bowl", "transform": "translate(0 12)"}], "note": "A small enclosed seed above an open vessel."},
+  "shech": {"sound": "shech", "meaning": "expressed or exchanged", "uses": [{"radical": "eye-upper"}, {"radical": "small-ring", "transform": "translate(0 12)"}], "note": "An attentive arc looks toward a retained point."},
+  "jaan": {"meaning": "meditation, contemplation", "paths": ["M14 31 Q30 15 46 31", "M14 47 Q30 63 46 47", "M25 39 H35"], "transform": "translate(0 0)", "proposed": true},
+  "kum": {"meaning": "dream", "paths": ["M10 45 Q30 65 50 45", "M16 33 C22 22 31 44 43 26"], "transform": "translate(0 0)", "proposed": true},
+  "luun": {"meaning": "moon", "paths": ["M36 19 C11 16 8 52 28 59 C41 64 49 56 50 48 C33 55 21 32 36 19 Z"], "transform": "translate(0 0)", "proposed": true},
+  "nam": {"meaning": "name, designation", "paths": ["M12 32 H38 L48 41 L38 50 H12 Z", "M18 41 H25"], "transform": "translate(0 0)", "proposed": true},
+  "noy": {"meaning": "new", "paths": ["M12 55 H42 V29", "M19 48 L36 31", "M26 26 H36 V36"], "transform": "translate(0 0)", "proposed": true},
+  "sat": {"meaning": "being, existent entity", "paths": ["M30 33 V53", "M18 53 H42"], "transform": "translate(0 0)", "proposed": true, "dots": [[30, 24]]},
+  "voy": {"meaning": "night", "paths": ["M12 50 Q12 24 30 24 Q48 24 48 50", "M15 57 H45"], "transform": "translate(0 0)", "proposed": true, "dots": [[23, 42], [37, 42]]}
 }

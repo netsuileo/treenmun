@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun hat</title>
-  <desc id="description">affected, undergo an influence or effect. Open V of two diagonal strokes, detached centered dot above; the former suun glyph.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-hat">
-      <path d="M3.5 33.25 30 59.75 56.5 33.25" />
-      <circle data-radical="dot" cx="30" cy="22.25" r="3.5" fill="currentColor" stroke="none" />
-    </g>
-  </defs>
-  <use href="#word-hat" />
+  <title id="title">Treenmun root: hat</title>
+  <desc id="description">Takes the former suun glyph unchanged: an open V with a centered dot above, suggesting reception of an influence.</desc>
+  <g id="word-hat" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 48 L64 88 L104 48" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="24" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

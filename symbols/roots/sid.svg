@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun root: sid</title>
+  <desc id="description">potential growth. A small enclosed seed above an open vessel.</desc>
+  <g id="word-sid" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="64" r="12" vector-effect="non-scaling-stroke" />
+    <g transform="translate(0 12)">
+      <path d="M24 48 C24 80 40 104 64 104 S104 80 104 48" vector-effect="non-scaling-stroke" />
+    </g>
+  </g>
+</svg>

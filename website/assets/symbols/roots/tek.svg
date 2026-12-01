@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun tek</title>
-  <desc id="description">choose, select. A right-pointing chevron faces three detached rays.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-tek">
-      <path data-radical="joining-chevron" d="M3.5 14.5707 28.9293 40 3.5 65.4293" />
-      <path d="M33.0783 27.9545 45.7929 15.2399M37.7626 40H56.5M33.0783 52.0455 45.7929 64.7601" />
+  <title id="title">Treenmun root: tek</title>
+  <desc id="description">A right-pointing chevron faces three detached rays.</desc>
+  <g id="word-tek" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(2 -4.4) scale(.95)">
+      <path d="M24 32 L64 72 L24 112" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-tek" />
+    <path d="M69 46 L88 27 M76 64 H104 M69 82 L88 101" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

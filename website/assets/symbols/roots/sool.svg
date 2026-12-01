@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun root: sool</title>
+  <desc id="description">sun. A clear circular sun radiates eight short rays in the cardinal and diagonal directions.</desc>
+  <g id="word-sool" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 46 A18 18 0 0 1 64 82 A18 18 0 0 1 64 46 Z" vector-effect="non-scaling-stroke" />
+    <path d="M64 18 V30" vector-effect="non-scaling-stroke" />
+    <path d="M64 98 V110" vector-effect="non-scaling-stroke" />
+    <path d="M18 64 H30" vector-effect="non-scaling-stroke" />
+    <path d="M98 64 H110" vector-effect="non-scaling-stroke" />
+    <path d="M31 31 L40 40" vector-effect="non-scaling-stroke" />
+    <path d="M88 88 L97 97" vector-effect="non-scaling-stroke" />
+    <path d="M97 31 L88 40" vector-effect="non-scaling-stroke" />
+    <path d="M40 88 L31 97" vector-effect="non-scaling-stroke" />
+  </g>
+</svg>

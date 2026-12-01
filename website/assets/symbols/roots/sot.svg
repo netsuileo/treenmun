@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun sot</title>
-  <desc id="description">sound, auditory modality. Sideways arc with interior dot; reuses rang/shen arc.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-sot">
-      <path data-radical="arch" d="M11.75 3.5C31.9084 3.5 48.25 19.8416 48.25 40C48.25 60.1584 31.9084 76.5 11.75 76.5" />
-      <circle data-radical="dot" cx="26.35" cy="40" r="3.5" fill="currentColor" stroke="none" />
+  <title id="title">Treenmun root: sot</title>
+  <desc id="description">Revised after the reading test: the enlarged dot sits inside the right-facing arc, shifted slightly left from the first revision.</desc>
+  <g id="word-sot" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(90 64 64)">
+      <path d="M24 64 A40 40 0 0 1 104 64" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-sot" />
+    <circle cx="80" cy="64" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

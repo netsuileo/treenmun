@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun lang</title>
-  <desc id="description">Language, sign system. Left-pointing speech wedge with two detached, mirrored diagonal strokes on its left side.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-lang">
-      <path data-radical="speech-wedge" d="M47.2895 5.4211 12.7105 40 47.2895 74.5789" />
-      <path d="M16.5526 3.5 28.0789 15.0263M16.5526 76.5 28.0789 64.9737" />
+  <title id="title">Treenmun root: lang</title>
+  <desc id="description">Left-pointing speech wedge with two detached 45-degree strokes on its left side, mirrored above and below.</desc>
+  <g id="word-lang" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(24.4 6.4) scale(0.9)">
+      <path d="M64 24 L24 64 L64 104" vector-effect="non-scaling-stroke" />
     </g>
-  </defs>
-  <use href="#word-lang" />
+    <path d="M50 26 L62 38 M50 102 L62 90" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>

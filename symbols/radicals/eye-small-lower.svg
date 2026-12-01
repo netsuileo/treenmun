@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
   <title id="title">Treenmun radical: eye-small-lower</title>
-  <desc id="description">Narrow lower eyelid arc.</desc>
   <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M16.8 35.6C16.8 40.4601 22.7098 44.4 30 44.4C37.2902 44.4 43.2 40.4601 43.2 35.6" />
+    <path d="M40 80 A24 16 0 0 0 88 80" />
   </g>
 </svg>

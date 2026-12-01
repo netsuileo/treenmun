@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
-  <title id="title">Treenmun lum</title>
-  <desc id="description">drink. Compact S-shaped pouring stroke above the shared mok/saam vessel curve.</desc>
-  <defs>
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="word-lum">
-      <path data-radical="bowl" d="M3.5 32.05C3.5 53.25 14.1 69.15 30 69.15C45.9 69.15 56.5 53.25 56.5 32.05" />
-      <path data-radical="pour" d="M35.3 10.85C19.4 10.85 19.4 18.8 30 21.45C40.6 24.1 40.6 32.05 24.7 32.05" />
-    </g>
-  </defs>
-  <use href="#word-lum" />
+  <title id="title">Treenmun root: lum</title>
+  <desc id="description">Keeps a compact flowing stroke above the same symmetric vessel curve used for mok and saam.</desc>
+  <g id="word-lum" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 48 C24 80 40 104 64 104 S104 80 104 48" vector-effect="non-scaling-stroke" />
+    <path d="M72 16 C48 16 48 28 64 32 C80 36 80 48 56 48" vector-effect="non-scaling-stroke" />
+  </g>
 </svg>
