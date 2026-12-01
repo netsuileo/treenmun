@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun suffix: -ed</title>
   <desc id="description">Keeps two identical rings and the dot inside the upper ring, with upper center at (64,44); fits the common-height suffix frame.</desc>
-  <g id="word-ed" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-ed" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
     <g transform="translate(0 -48)">
       <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
     </g>
     <g transform="translate(0 20)">
-      <circle cx="64" cy="24" r="6" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+      <circle cx="64" cy="24" r="8" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
     </g>
   </g>
 </svg>

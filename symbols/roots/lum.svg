@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: lum</title>
   <desc id="description">Keeps a compact flowing stroke above the same symmetric vessel curve used for mok and saam.</desc>
-  <g id="word-lum" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-lum" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M24 48 C24 80 40 104 64 104 S104 80 104 48" vector-effect="non-scaling-stroke" />
     <path d="M72 16 C48 16 48 28 64 32 C80 36 80 48 56 48" vector-effect="non-scaling-stroke" />
   </g>

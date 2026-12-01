@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: tram</title>
   <desc id="description">The len movement curve above the support radical: supported movement.</desc>
-  <g id="word-tram" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-tram" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <g transform="translate(28.8 12.8) scale(0.55)">
       <path d="M104 24 C24 24 24 56 64 64 C104 72 104 104 24 104" vector-effect="non-scaling-stroke" />
     </g>

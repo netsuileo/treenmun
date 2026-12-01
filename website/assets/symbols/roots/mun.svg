@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: mun</title>
   <desc id="description">Revised after the reading test: a single open coil with a short 45-degree inward finish, removing the tight inner turns.</desc>
-  <g id="word-mun" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-mun" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M40 104 H64 C88 104 104 88 104 64 C104 40 88 24 64 24 C40 24 24 40 24 64 C24 80 40 88 56 88 L72 72" vector-effect="non-scaling-stroke" />
   </g>
 </svg>

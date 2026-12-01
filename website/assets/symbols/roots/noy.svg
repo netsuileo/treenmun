@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: noy</title>
   <desc id="description">new Upper-right star marks this sign as proposed.</desc>
-  <g id="word-noy" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-noy" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 55 H42 V29" vector-effect="non-scaling-stroke" />
     <path d="M19 48 L36 31" vector-effect="non-scaling-stroke" />
     <path d="M26 26 H36 V36" vector-effect="non-scaling-stroke" />

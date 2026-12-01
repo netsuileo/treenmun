@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: pas</title>
   <desc id="description">Keeps the open gaps at both ends of the eye and the centered dot; the two eyelids are exact reflections.</desc>
-  <g id="word-pas" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-pas" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M24 56 A40 24 0 0 1 104 56" vector-effect="non-scaling-stroke" />
     <g transform="rotate(180 64 64)">
       <path d="M24 56 A40 24 0 0 1 104 56" vector-effect="non-scaling-stroke" />
     </g>
-    <circle cx="64" cy="64" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="64" r="5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
   </g>
 </svg>

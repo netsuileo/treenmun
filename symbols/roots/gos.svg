@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: gos</title>
   <desc id="description">An open diamond surrounds a centered dot.</desc>
-  <g id="word-gos" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-gos" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M27 59 L64 26 L101 59 M27 69 L64 102 L101 69" vector-effect="non-scaling-stroke" />
-    <circle cx="64" cy="64" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="64" r="5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
   </g>
 </svg>

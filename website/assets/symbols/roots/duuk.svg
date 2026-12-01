@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: duuk</title>
   <desc id="description">Three parallel bars crossed by a stroke that bends from the upper right to the lower left.</desc>
-  <g id="word-duuk" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-duuk" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M24 44 H104 M24 64 H104 M24 84 H104" vector-effect="non-scaling-stroke" />
     <path d="M78 26 C78 56 66 76 38 102" vector-effect="non-scaling-stroke" />
   </g>

@@ -9,6 +9,7 @@ ET.register_namespace("", "http://www.w3.org/2000/svg")
 SVG = "http://www.w3.org/2000/svg"
 HERE = Path(__file__).resolve().parent
 DESIGNS = HERE / "designs"
+STROKE_WIDTH = "2"
 
 
 def load_inventory(category):
@@ -51,7 +52,7 @@ def render_design(name, design, radicals, title, width, height, scale):
         "transform": design.get("transform", scale),
         "fill": "none",
         "stroke": "currentColor",
-        "stroke-width": "3",
+        "stroke-width": STROKE_WIDTH,
         "stroke-linecap": "round",
         "stroke-linejoin": "round",
     })
@@ -72,7 +73,7 @@ def render_design(name, design, radicals, title, width, height, scale):
         ET.SubElement(group, f"{{{SVG}}}circle", {
             "cx": str(x),
             "cy": str(y),
-            "r": "3.5",
+            "r": "5",
             "fill": "currentColor",
             "stroke": "none",
         })
@@ -134,7 +135,7 @@ def generate_radicals(radicals):
         group = ET.SubElement(root, f"{{{SVG}}}g", {
             "fill": "none",
             "stroke": "currentColor",
-            "stroke-width": "3",
+            "stroke-width": STROKE_WIDTH,
             "stroke-linecap": "round",
             "stroke-linejoin": "round",
         })

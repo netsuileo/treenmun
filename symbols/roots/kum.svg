@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: kum</title>
   <desc id="description">dream Upper-right star marks this sign as proposed.</desc>
-  <g id="word-kum" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-kum" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M10 45 Q30 65 50 45" vector-effect="non-scaling-stroke" />
     <path d="M16 33 C22 22 31 44 43 26" vector-effect="non-scaling-stroke" />
     <path d="M53 3 V13 M48 8 H58 M49.5 4.5 L56.5 11.5 M56.5 4.5 L49.5 11.5" stroke-width="1.25" vector-effect="non-scaling-stroke" />

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: nek</title>
   <desc id="description">An upright fork stands just above a detached baseline.</desc>
-  <g id="word-nek" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-nek" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M38 26 L64 46 L90 26 M64 46 V82" vector-effect="non-scaling-stroke" />
     <path d="M16 102 H112" vector-effect="non-scaling-stroke" />
   </g>

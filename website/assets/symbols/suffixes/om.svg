@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun suffix: -om</title>
   <desc id="description">Retains the continuous S-wave, with a left crest, right trough, and upturned ends; preserves curves rather than substituting a zigzag.</desc>
-  <g id="word-om" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-om" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
     <path d="M28 40 C40 18.666667 52 18.666667 64 40 S88 61.333333 100 40" vector-effect="non-scaling-stroke" />
   </g>

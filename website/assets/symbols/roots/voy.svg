@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: voy</title>
   <desc id="description">night Upper-right star marks this sign as proposed.</desc>
-  <g id="word-voy" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-voy" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 50 Q12 24 30 24 Q48 24 48 50" vector-effect="non-scaling-stroke" />
     <path d="M15 57 H45" vector-effect="non-scaling-stroke" />
-    <circle cx="23" cy="42" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
-    <circle cx="37" cy="42" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="23" cy="42" r="5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="37" cy="42" r="5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
     <path d="M53 3 V13 M48 8 H58 M49.5 4.5 L56.5 11.5 M56.5 4.5 L49.5 11.5" stroke-width="1.25" vector-effect="non-scaling-stroke" />
   </g>
 </svg>

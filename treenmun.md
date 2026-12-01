@@ -84,7 +84,7 @@ Treenmun supports logographic signs for roots and endings alongside phonetic not
 | Related meanings | Reuse graphical elements |
 | Overall design | Prioritize handwriting over ornament |
 
-Roots, selectors, and bracket markers occupy **60 × 80** cells. Keep each component’s proportions: bring detached strokes closer instead of stretching an arch or loop to fill the cell. Short signs need not reach the top and bottom. Strokes are three units wide with round caps; filled dots are seven units across. A two-root compound occupies **120 × 80**, with each root unchanged.
+Roots, selectors, and bracket markers occupy **60 × 80** cells. Keep each component’s proportions: bring detached strokes closer instead of stretching an arch or loop to fill the cell. Short signs need not reach the top and bottom. Strokes are 2 units wide with round caps; filled dots are sized relative to the glyph’s coordinate scale. A two-root compound occupies **120 × 80**, with each root unchanged.
 
 Suffixes occupy **60 × 60** cells, centered vertically beside roots in running text. Each has the same circular lower ring. The nearest edge of its upper mark sits four units from the ring, leaving the two shapes distinct.
 

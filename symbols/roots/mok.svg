@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: mok</title>
   <desc id="description">Keeps the bowl-shaped mouth and a short interior horizontal stroke; reuses the same lower vessel curve as saam and lum.</desc>
-  <g id="word-mok" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-mok" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M24 48 C24 80 40 104 64 104 S104 80 104 48" vector-effect="non-scaling-stroke" />
     <path d="M48 56 H80" vector-effect="non-scaling-stroke" />
   </g>

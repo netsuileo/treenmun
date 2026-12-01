@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: ves</title>
   <desc id="description">Five detached rays fan out above an open ring.</desc>
-  <g id="word-ves" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-ves" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 30 L44 42 M64 26 V42 M96 30 L84 42" vector-effect="non-scaling-stroke" />
     <g transform="translate(-32 -12) scale(1.5)">
       <circle cx="64" cy="64" r="12" vector-effect="non-scaling-stroke" />

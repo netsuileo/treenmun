@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun selector: sab</title>
   <desc id="description" />
-  <g id="word-sab" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-sab" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <g transform="scale(2.1333333333)">
       <path d="M9 46 H51 M12 46 V54 M48 46 V54" vector-effect="non-scaling-stroke" />
     </g>
-    <circle cx="42" cy="26" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
-    <circle cx="64" cy="26" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
-    <circle cx="86" cy="26" r="3.5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="42" cy="26" r="5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="64" cy="26" r="5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="86" cy="26" r="5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
   </g>
 </svg>

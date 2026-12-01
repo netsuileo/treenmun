@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: kon</title>
   <desc id="description">Keeps the two offset opposing chevrons without joining their tips; makes the pair rotationally symmetric with 45-degree strokes.</desc>
-  <g id="word-kon" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-kon" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M24 32 L64 72 L24 112" vector-effect="non-scaling-stroke" />
     <g transform="rotate(180 64 64)">
       <path d="M24 32 L64 72 L24 112" vector-effect="non-scaling-stroke" />

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: lang</title>
   <desc id="description">Left-pointing speech wedge with two detached 45-degree strokes on its left side, mirrored above and below.</desc>
-  <g id="word-lang" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="word-lang" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <g transform="translate(24.4 6.4) scale(0.9)">
       <path d="M64 24 L24 64 L64 104" vector-effect="non-scaling-stroke" />
     </g>
