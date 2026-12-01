@@ -16,7 +16,7 @@ Roots are flexible: `mun` can mean “thought” or “think,” depending on co
 | ![len](symbols/roots/len.svg) | `len` | go, move | invented from scratch |
 | ![saam](symbols/roots/saam.svg) | `saam` | experience, perceive, feel | invented from scratch |
 | ![mun](symbols/roots/mun.svg) | `mun` | think, thought | invented from scratch |
-| ![treen](symbols/roots/treen.svg) | `treen` | attend mindfully, awareness | invented from scratch |
+| — | `treen` | mindful awareness, conscious perception, attentive presence | Tibetan **dran** |
 | ![kren](symbols/roots/kren.svg) | `kren` | condition, contribute to | invented from scratch |
 | ![mok](symbols/roots/mok.svg) | `mok` | eat | Korean **먹다** (*meokda*) — to eat; adapted from the stem 먹 (*meok*) as `mok`. |
 | ![lum](symbols/roots/lum.svg) | `lum` | drink | invented from scratch |
@@ -59,6 +59,18 @@ Roots are flexible: `mun` can mean “thought” or “think,” depending on co
 | ![reflect](symbols/roots/reflect.svg) | `reflect` | retain an experience | No sound yet. |
 | ![seed](symbols/roots/seed.svg) | `seed` | potential growth | No sound yet. |
 | ![thing](symbols/roots/thing.svg) | `thing` | expressed or exchanged | No sound yet. |
+| — | `kum` | dream | Korean **꿈** (*kkum*) |
+| — | `lun` | day | Komi **лун** (*lun*) |
+| — | `voy` | night | Komi **вой** (*voy*) |
+| — | `pun` | again, anew, cycle, repeat | Sanskrit **punar** |
+| — | `noy` | new, not previously seen or encountered, recently created or brought into use | German **neu** |
+| — | `zer` | precipitation in any form, including rain, snow, hail and sleet | Komi **зэр** (*zer*) |
+| — | `nam` | name, designation | Proto-Germanic **namô** |
+| — | `jaan` | meditation, contemplation, meditative absorption | Pāli **jhāna** |
+| — | `sool` | sun | Latin **sōl** |
+| — | `luun` | moon | Latin **lūna** |
+| — | `steel` | star | Latin **stēlla** |
+| — | `ter` | earth, land, ground | Latin **terra** |
 
 `[Leo] duuk.` means “Leo is hurting”; unlike `drek` (cause harm), `duuk` does not identify a source. `dap` describes an actual refusal, whereas `gemek` (not consent) does not say whether anyone was asked. `[Anna] dom [station].` means “Anna is at the station”; `dom` is an ordinary predicate, not a position marker.
 
