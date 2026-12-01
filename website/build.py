@@ -23,21 +23,26 @@ ROOT_SIGNS = set(ROOT_DESIGNS) - set(MARKERS.values())
 SUFFIXES = json.loads((SYMBOLS / "designs" / "suffixes.json").read_text(encoding="utf-8"))
 SELECTOR_DESIGNS = json.loads((SYMBOLS / "designs" / "selectors.json").read_text(encoding="utf-8"))
 VOCABULARY = {}
-ROOTS = []
+ROOT_THEMES = {}
 VOCABULARY_SIGNS = set()
 SELECTORS = []
 for filename, sections in [("vocabulary.md", {"Roots", "Bracket markers", "Compounds"}),
                            ("selectors.md", {"Selectors"})]:
-    section = None
+    section = theme = None
     for line in (BASE.parent / filename).read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             section = line[3:].strip()
+            theme = None
+        elif section == "Roots" and line.startswith("### "):
+            theme = line[4:].strip()
         if section not in sections or not line.startswith(("| ![", "| — |")):
             continue
         form, meaning, etymology = line.split("|")[-4:-1]
         form = form.strip().strip("`")
         if section == "Roots":
-            ROOTS.append(form)
+            if not theme:
+                raise ValueError(f"Root needs a theme heading: {form}")
+            ROOT_THEMES.setdefault(theme, []).append(form)
             if line.startswith("| !["):
                 if form not in ROOT_SIGNS:
                     raise ValueError(f"Root sign missing from design inventory: {form}")
@@ -49,6 +54,7 @@ for filename, sections in [("vocabulary.md", {"Roots", "Bracket markers", "Compo
         VOCABULARY[form] = dict(meaning=meaning.strip(), etymology=etymology.strip())
 if set(SELECTORS) != set(SELECTOR_DESIGNS):
     raise ValueError("Selector table and symbol design inventory disagree")
+ROOTS = [form for forms in ROOT_THEMES.values() for form in forms]
 if ROOT_SIGNS - set(ROOTS):
     raise ValueError("Every root design needs a vocabulary entry")
 MORPHEME_COUNT = len(ROOTS) + len(SELECTORS) + len(SUFFIXES) + len(MARKERS)
@@ -319,20 +325,24 @@ def fill_examples(fragment):
     return re.sub(r'<div class="example" data-treenmun="[^"]*"[^>]*></div>', replace, fragment)
 
 
+def root_card(form):
+    item = VOCABULARY[form]
+    search = f'{form} {item["meaning"]} {item["etymology"]}'.lower()
+    heading = f'<h4>{escape(form)}</h4><p class="small">Romanization only</p>'
+    if form in VOCABULARY_SIGNS:
+        heading = (f'<div class="vocab-symbol">{native(form)}</div>'
+                   f'<h4><a href="assets/glyphs/{form}.svg" title="Open the {form} SVG">{form}</a></h4>')
+    return (f'<article class="vocab-card" data-search="{escape(search, quote=True)}">'
+            f'{heading}<p>{escape(item["meaning"])}</p>'
+            f'<p class="small etymology">Etymology: {markdown_inline(item["etymology"])}</p></article>')
+
+
 def vocabulary():
-    cards = []
-    for form in ROOTS:
-        item = VOCABULARY[form]
-        search = f'{form} {item["meaning"]} {item["etymology"]}'.lower()
-        heading = f'<h3>{escape(form)}</h3><p class="small">Romanization only</p>'
-        if form in VOCABULARY_SIGNS:
-            heading = (f'<div class="vocab-symbol">{native(form)}</div>'
-                       f'<h3><a href="assets/glyphs/{form}.svg" title="Open the {form} SVG">{form}</a></h3>')
-        cards.append(f'<article class="vocab-card" data-search="{escape(search, quote=True)}">'
-                     f'{heading}'
-                     f'<p>{escape(item["meaning"])}</p>'
-                     f'<p class="small etymology">Etymology: {markdown_inline(item["etymology"])}</p></article>')
-    return ''.join(cards)
+    return '\n'.join(
+        f'<section class="vocab-theme"><h3>{escape(theme)}</h3>'
+        f'<div class="vocabulary-grid">{"".join(root_card(form) for form in forms)}</div></section>'
+        for theme, forms in ROOT_THEMES.items()
+    )
 
 
 def training_page():
@@ -472,7 +482,7 @@ def index_page(sources, reading):
 <section id="vocabulary" class="section"><header class="section-heading"><p class="eyebrow">03 / Vocabulary</p><h2>{len(ROOTS)} roots. Many possibilities.</h2><p class="lede">Roots name concepts, experiences, modalities, and processes and can serve flexible grammatical roles. Compounds are head-final: earlier roots describe the final root. {len(ROOT_SIGNS)} roots have signs. Select a linked root name to open its SVG. The <a href="#selectors">selectors</a> have a separate sign table in the grammar guide.</p></header>
 <div class="vocab-tools" role="search" aria-label="Filter vocabulary"><div class="field search"><label for="vocab-search">Find a root or meaning</label><input id="vocab-search" type="search" placeholder="Try “think”, “change”, or “mun”…" autocomplete="off" aria-controls="root-list"></div><button class="button secondary" id="reset-search" type="button">Reset</button></div>
 <p id="vocab-count" class="vocab-status" role="status" aria-live="polite">{len(ROOTS)} roots</p><noscript><p class="small">All roots are listed below. Filtering is an optional JavaScript enhancement.</p></noscript>
-<div id="root-list" class="vocabulary-grid">{vocabulary()}</div><p id="no-results" class="notice" hidden>No matching roots. Try a different word or reset the filters.</p>
+<div id="root-list">{vocabulary()}</div><p id="no-results" class="notice" hidden>No matching roots. Try a different word or reset the filters.</p>
 
 <h3>Reading related signs</h3><p>{native("baal")} (give) and {native("lom")} (receive) mirror the chevron and dot above the same baseline. {native("gos")} (meet) and {native("sul")} (accompany) share an open diamond: look for the solid dot in the first and the open ring in the second. These shared shapes are called radicals; they are not pronounced separately.</p>
 <h3 style="margin-top:32px">Borrowing and grouping brackets</h3><div class="borrowing-cards">{brackets}</div>

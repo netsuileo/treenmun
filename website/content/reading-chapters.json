@@ -253,6 +253,7 @@
     "title": "A day without an ending",
     "grammar": [
       "nek means need or require. Wanting an answer tonight is not the same as needing one tonight.",
+      "pun expresses repetition. In punrangom, punrang means ‘arise again’, and -om makes it a possibility.",
       "If a pause or intonation is not enough to keep adjacent native words distinct, say ye. In writing, a space normally suffices; a spaced vertical bar ( | ) can show that you intend to say ye. Read nek | num as nek ye num: ‘needs rest’, two words rather than one possible compound, neknum. The separator is optional: it marks a word break, not a sentence break or a grammatical role.",
       "-er picks out a semantic opposite where the context defines one. The lamplight supplies the contrast for rangeril here: after the light coming up, the light dying down. rangek would only deny arising; it would not say that the light was fading. There is no universal opposite for every root.",
       "-um expresses absence: sotum describes the room as without sound. Unlike sotek, it frames sound as missing rather than simply negating a predicate.",
@@ -265,14 +266,14 @@
       "[the lamplight] rangeril. passaamil [the stars]. [the city] numilomir. sotsaamat [one late train].",
       "[the train] sotsaamen. rin [the day of travel]. (([the train] sotsaamen) krenen num) tsenil. len shenat.",
       "[the room] sotum. tok shenek. (sel shen) tsenil treenan huum. numus.",
-      "[the letter] dom [the table]. [the next morning] rangom. mun shenil. rang. tsen. shen."
+      "[the letter] dom [the table]. [morning] punrangom. mun shenil. rang. tsen. shen."
     ],
     "guide": [
       "The writer drinks the last cup and sees the last page. The writer wants an answer tonight but does not need one tonight. The writer needs rest.",
       "The lamplight is dying down. The writer sees the stars. The city seems as though it might be sleeping. The writer heard one late train.",
       "There is the experience of hearing the train. The writer remembers the day of travel. The way hearing the train contributes to rest is changing. The journey is over.",
       "The room is without sound. The unfinished work is not over. With attention on the breath, the wish to finish is changing. The writer intends to rest.",
-      "The letter is on the table. Another morning may come. The last thought is passing. Arising. Changing. Ceasing."
+      "The letter is on the table. Morning may come again. The last thought is passing. Arising. Changing. Ceasing."
     ]
   }
 ]
