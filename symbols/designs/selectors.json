@@ -58,6 +58,22 @@
       ]
     ]
   },
+  "mer": {
+    "uses": [
+      {
+        "radical": "selector-base"
+      }
+    ],
+    "paths": [
+      "M74 26 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z"
+    ],
+    "dots": [
+      [
+        47,
+        26
+      ]
+    ]
+  },
   "yek": {
     "uses": [
       {

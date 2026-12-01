@@ -141,19 +141,20 @@
     "grammar": [
       "Parentheses group a Treenmun expression into one participant. Say sha for ( and lo for ) when speaking the delimiters: (jom [Ana] [Bo]) is sha jom ka Ana tu ka Bo tu lo. Unlike borrowed words inside brackets, the selector inside parentheses is interpreted as Treenmun.",
       "The first word inside the group tells how the list participates. (sab [Ana] [Bo]) means the claim holds for each; (jom [Ana] [Bo]) means they act together. With nil it holds for neither, not for nobody in the whole kitchen.",
+      "mer means some but not all. In the kitchen, one or two of the three listed participants used the ladle, but not all three.",
       "kush means at least one, possibly all; yek means exactly one. In tekat (yek [bread] [rice]), the group is the object: yek counts the items and tek supplies ‘choose’. pel asks for something; hep means ‘help’ or ‘helping’. In pelat hep, helping is what the traveler requests."
     ],
     "paragraphs": [
       "[the traveler] lenat [the communal kitchen]. (sab [Ana] [Bo]) passaamat [the table]. [the traveler] pelat hep.",
       "(jom [Ana] [Bo]) hepat [the traveler]. (jom [Ana] [Bo]) tramat [the table]. [the table] dom [the stove].",
-      "[steam] rangil. (kush [Ana] [Bo]) pelat [a ladle]. [the cook] baalat [a ladle].",
+      "[steam] rangil. (kush [Ana] [Bo]) pelat [a ladle]. [the cook] baalat [a ladle]. (mer [Ana] [Bo] [the traveler]) zumat [the ladle].",
       "[the traveler] tekat (yek [bread] [rice]). lomat [the bread]. (nil [Ana] [Bo]) pelat [bread].",
       "(jom [the traveler] [Ana] [Bo]) mokil [soup]. [the traveler] rin [the mill road]. vakat [an old joke]."
     ],
     "guide": [
       "The traveler arrived at the communal kitchen. Ana and Bo each saw the table. The traveler asked for help.",
       "Ana and Bo helped the traveler carry the table together. It stands by the stove.",
-      "Steam is rising. At least one of the two, Ana or Bo, asked for a ladle. The cook handed one over.",
+      "Steam is rising. At least one of the two, Ana or Bo, asked for a ladle. The cook handed one over. Some of Ana, Bo, and the traveler used the ladle, but not all three.",
       "The traveler chose one of the two, bread or rice, and received the bread. Neither Ana nor Bo asked for bread.",
       "The traveler, Ana and Bo are eating soup together. The traveler remembers the mill road and tells an old joke."
     ]

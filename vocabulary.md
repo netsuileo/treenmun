@@ -115,7 +115,7 @@ Roots are flexible: `mun` can mean “thought” or “think,” depending on co
 
 ## Selectors
 
-See the [illustrated selector inventory](selectors.md) for the five independent words that introduce participant groups: `sab`, `nil`, `jom`, `kush`, and `yek`.
+See the [illustrated selector inventory](selectors.md) for the six independent words that introduce participant groups: `sab`, `nil`, `jom`, `kush`, `mer`, and `yek`.
 
 ## Bracket markers
 
@@ -128,7 +128,7 @@ Independent CV markers are written as brackets (or their glyphs). Pronounce them
 | ![sha](symbols/grouping/sha.svg) | `(` | `sha` | open a Treenmun expression group | invented from scratch |
 | ![lo](symbols/grouping/lo.svg) | `)` | `lo` | close an expression group | invented from scratch |
 
-The spoken punctuation forms `ey` (sentence dot) and `ye` (explicit word break) are outside the 73-item core inventory. See [word and sentence boundaries](grammar.md#word-and-sentence-boundaries).
+The spoken punctuation forms `ey` (sentence dot) and `ye` (explicit word break) are outside the core inventory. See [word and sentence boundaries](grammar.md#word-and-sentence-boundaries).
 
 ## Compounds
 

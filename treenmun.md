@@ -57,7 +57,7 @@ Spaces signal written word boundaries; pauses and intonation signal spoken ones.
 
 ## 4. Vocabulary
 
-**Core inventory: 42 roots + 5 selectors + 14 suffixes + 4 bracket markers = 65 morphemes and their corresponding signs.** Punctuation, including the boundary marks voiced as `ey` and `ye`, is not counted. The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
+**Core inventory: 61 roots + 6 selectors + 14 suffixes + 4 bracket markers = 85 entries, with 75 signs.** Punctuation, including the boundary marks voiced as `ey` and `ye`, is not counted. The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
 
 ## 5. Grammar
 

@@ -46,6 +46,7 @@ Use **`(SELECTOR member member …)`** as one subject or object. The selector is
 - `(jom [Anna] [Leo]) mokat.` — Anna and Leo ate together.
 - `(nil [Anna] [Leo]) duuk.` — Neither is hurting. This says nothing about anyone outside the list.
 - `(kush [Anna] [Leo]) duuk.` — At least one is hurting; both might be. With `yek` instead, exactly one is hurting, but the speaker does not say which.
+- `(mer [Anna] [Leo] [Mara]) mokat.` — At least one ate and at least one did not. Unlike `kush`, `mer` rules out all three; unlike `yek`, it allows two.
 - `[Anna] tekat (yek num len mun).` — Anna chose exactly one of resting, moving, and thinking. `yek` supplies the number; `tek` supplies the act of choosing.
 
 ## Directional questions with -am
