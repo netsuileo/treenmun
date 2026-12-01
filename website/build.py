@@ -24,6 +24,7 @@ SUFFIXES = json.loads((SYMBOLS / "designs" / "suffixes.json").read_text(encoding
 SELECTOR_DESIGNS = json.loads((SYMBOLS / "designs" / "selectors.json").read_text(encoding="utf-8"))
 VOCABULARY = {}
 ROOTS = []
+VOCABULARY_SIGNS = set()
 SELECTORS = []
 for filename, sections in [("vocabulary.md", {"Roots", "Bracket markers", "Compounds"}),
                            ("selectors.md", {"Selectors"})]:
@@ -37,8 +38,10 @@ for filename, sections in [("vocabulary.md", {"Roots", "Bracket markers", "Compo
         form = form.strip().strip("`")
         if section == "Roots":
             ROOTS.append(form)
-            if line.startswith("| ![") != (form in ROOT_SIGNS):
-                raise ValueError(f"Root sign and design inventory disagree: {form}")
+            if line.startswith("| !["):
+                if form not in ROOT_SIGNS:
+                    raise ValueError(f"Root sign missing from design inventory: {form}")
+                VOCABULARY_SIGNS.add(form)
         elif section == "Selectors":
             if line.split("|")[1].strip() != f"![{form}](symbols/selectors/{form}.svg)":
                 raise ValueError(f"Expected standalone selector sign for {form}")
@@ -222,7 +225,7 @@ def graded_chapters():
     lessons = json.loads((BASE / 'content' / 'reading-chapters.json').read_text(encoding='utf-8'))
     chapters, links, seen = [], [], set()
     passages = []
-    spoken_roots = set(ROOTS) - ROOTS_WITHOUT_SOUND
+    spoken_roots = ROOT_SIGNS - ROOTS_WITHOUT_SOUND
     inventory = spoken_roots | set(SELECTORS) | set(SUFFIX_MEANINGS) | set(MARKERS.values())
     for number, lesson in enumerate(lessons, 1):
         if not lesson['grammar'] or not lesson['paragraphs'] or len(lesson['paragraphs']) != len(lesson['guide']):
@@ -277,7 +280,7 @@ def reading_page(sources):
         "GLYPH_COUNT": prose.count('class="glyph '),
         "NATIVE_COUNT": prose.count('class="word"'),
         "SENTENCE_COUNT": prose.count('class="glyph sentence-end"'),
-        "ROOT_COUNT": len(ROOTS) - len(ROOTS_WITHOUT_SOUND),
+        "ROOT_COUNT": len(ROOT_SIGNS - ROOTS_WITHOUT_SOUND),
         "SUFFIX_COUNT": len(SUFFIXES),
         "MARKER_COUNT": len(MARKERS),
         "ROOT_SIGN_COUNT": len(ROOT_SIGNS),
@@ -322,7 +325,7 @@ def vocabulary():
         item = VOCABULARY[form]
         search = f'{form} {item["meaning"]} {item["etymology"]}'.lower()
         heading = f'<h3>{escape(form)}</h3><p class="small">Romanization only</p>'
-        if form in ROOT_SIGNS:
+        if form in VOCABULARY_SIGNS:
             heading = (f'<div class="vocab-symbol">{native(form)}</div>'
                        f'<h3><a href="assets/glyphs/{form}.svg" title="Open the {form} SVG">{form}</a></h3>')
         cards.append(f'<article class="vocab-card" data-search="{escape(search, quote=True)}">'
@@ -336,7 +339,7 @@ def training_page():
     items = []
     atlas = []
     groups = [
-        ('root', 'Roots', [(form, VOCABULARY[form]['meaning'], form if form in ROOT_SIGNS else None) for form in ROOTS]),
+        ('root', 'Roots', [(form, VOCABULARY[form]['meaning'], form if form in VOCABULARY_SIGNS else None) for form in ROOTS]),
         ('selector', 'Selectors', [(form, VOCABULARY[form]['meaning'], form) for form in SELECTORS]),
         ('suffix', 'Suffixes', [(form, SUFFIX_MEANINGS[form[1:]], form[1:]) for form in SUFFIXES]),
         ('marker', 'Spoken bracket markers', [(form, VOCABULARY[form]['meaning'] + f' ({written})', form) for written, form in MARKERS.items()]),

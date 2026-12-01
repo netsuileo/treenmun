@@ -55,7 +55,6 @@ Roots are flexible: `mun` can mean “thought” or “think,” depending on co
 | ![cycle](symbols/roots/cycle.svg) | `cycle` | return | No sound yet. |
 | ![gather](symbols/roots/gather.svg) | `gather` | bring together | No sound yet. |
 | ![grow](symbols/roots/grow.svg) | `grow` | unfold, develop | No sound yet. |
-| ![rain](symbols/roots/rain.svg) | `rain` | falling water | No sound yet. |
 | ![reflect](symbols/roots/reflect.svg) | `reflect` | retain an experience | No sound yet. |
 | ![seed](symbols/roots/seed.svg) | `seed` | potential growth | No sound yet. |
 | ![thing](symbols/roots/thing.svg) | `thing` | expressed or exchanged | No sound yet. |
@@ -64,7 +63,7 @@ Roots are flexible: `mun` can mean “thought” or “think,” depending on co
 | — | `voy` | night | Komi **вой** (*voy*) |
 | — | `pun` | again, anew, cycle, repeat | Sanskrit **punar** |
 | — | `noy` | new, not previously seen or encountered, recently created or brought into use | German **neu** |
-| — | `zer` | precipitation in any form, including rain, snow, hail and sleet | Komi **зэр** (*zer*) |
+| ![zer](symbols/roots/zer.svg) | `zer` | precipitation in any form, including rain, snow, hail and sleet | Komi **зэр** (*zer*) |
 | — | `nam` | name, designation | Proto-Germanic **namô** |
 | — | `jaan` | meditation, contemplation, meditative absorption | Pāli **jhāna** |
 | — | `sool` | sun | Latin **sōl** |
