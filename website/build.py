@@ -59,22 +59,23 @@ if ROOT_SIGNS - set(ROOTS):
     raise ValueError("Every root design needs a vocabulary entry")
 MORPHEME_COUNT = len(ROOTS) + len(SELECTORS) + len(SUFFIXES) + len(MARKERS)
 SIGN_COUNT = len(ROOT_SIGNS) + len(SELECTORS) + len(SUFFIXES) + len(MARKERS)
-SUFFIX_MEANINGS = {
-    "en": "construct a relationship",
-    "an": "view through the root’s perspective",
-    "ek": "logical negation",
-    "om": "possibility",
-    "us": "intention",
-    "il": "ongoing aspect",
-    "at": "completed aspect",
-    "am": "inquiry towards the marked element",
-    "ed": "direct observation",
-    "ir": "inference",
-    "ov": "counteract or prevent",
-    "er": "semantic opposite",
-    "ul": "undo effects",
-    "um": "absence / without",
-}
+SUFFIX_CATEGORIES = {}
+SUFFIX_MEANINGS = {}
+category = None
+for line in (BASE.parent / "suffixes.md").read_text(encoding="utf-8").splitlines():
+    if line.startswith("## "):
+        category = None
+    elif line.startswith("### "):
+        category = line[4:].strip()
+    elif line.startswith("| !["):
+        _, _, form, meaning, *_ = line.split("|")
+        form = form.strip().strip("`")
+        if not category or form[1:] in SUFFIX_MEANINGS:
+            raise ValueError(f"Expected a unique suffix in a category: {form}")
+        SUFFIX_CATEGORIES.setdefault(category, []).append(form)
+        SUFFIX_MEANINGS[form[1:]] = meaning.strip()
+if {form for forms in SUFFIX_CATEGORIES.values() for form in forms} != set(SUFFIXES):
+    raise ValueError("Suffix tables and symbol design inventory disagree")
 SVG_NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG_NS)
 
@@ -351,11 +352,12 @@ def training_page():
     groups = [
         ('root', 'Roots', [(form, VOCABULARY[form]['meaning'], form if form in VOCABULARY_SIGNS else None) for form in ROOTS]),
         ('selector', 'Selectors', [(form, VOCABULARY[form]['meaning'], form) for form in SELECTORS]),
-        ('suffix', 'Suffixes', [(form, SUFFIX_MEANINGS[form[1:]], form[1:]) for form in SUFFIXES]),
+        *(('suffix', f'Suffixes: {category}', [(form, SUFFIX_MEANINGS[form[1:]], form[1:]) for form in forms])
+          for category, forms in SUFFIX_CATEGORIES.items()),
         ('marker', 'Spoken bracket markers', [(form, VOCABULARY[form]['meaning'] + f' ({written})', form) for written, form in MARKERS.items()]),
     ]
     for kind, title, entries in groups:
-        atlas.append(f'<h3>{title}</h3><dl class="atlas-grid">')
+        atlas.append(f'<h3>{escape(title)}</h3><dl class="atlas-grid">')
         for form, meaning, glyph_name in entries:
             sign = f'assets/glyphs/{glyph_name}.svg' if glyph_name else ''
             items.append(dict(form=form, meaning=meaning, kind=kind, sign=sign))
