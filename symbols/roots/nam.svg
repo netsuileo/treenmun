@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: nam</title>
-  <desc id="description">name, designation Upper-right star marks this sign as proposed.</desc>
-  <g id="word-nam" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 32 H38 L48 41 L38 50 H12 Z" vector-effect="non-scaling-stroke" />
-    <path d="M18 41 H25" vector-effect="non-scaling-stroke" />
-    <path d="M53 3 V13 M48 8 H58 M49.5 4.5 L56.5 11.5 M56.5 4.5 L49.5 11.5" stroke-width="1.25" vector-effect="non-scaling-stroke" />
+  <desc id="description">name, designation. A spoken label is shown as a short stroke inside a speech outline, pointing toward the dot it names. Upper-right star marks this sign as proposed.</desc>
+  <g id="word-nam">
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)">
+      <path d="M13 25 H47 V44 H35 L30 50 L25 44 H13 Z" />
+      <path d="M23 34.5 H37" />
+      <circle cx="30" cy="60" r="3.5" fill="currentColor" stroke="none" />
+    </g>
+    <g fill="none" stroke="currentColor" stroke-linecap="round">
+      <path d="M53 3 V13 M48 8 H58 M49.5 4.5 L56.5 11.5 M56.5 4.5 L49.5 11.5" stroke-width="1.25" />
+    </g>
   </g>
 </svg>

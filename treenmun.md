@@ -57,7 +57,7 @@ Spaces signal written word boundaries; pauses and intonation signal spoken ones.
 
 ## 4. Vocabulary
 
-**Core inventory: 62 roots + 6 selectors + 14 suffixes + 4 bracket markers = 86 entries, with 86 signs (7 proposed).** Punctuation, including the boundary marks voiced as `ey` and `ye`, is not counted. The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
+**Core inventory: 62 roots + 6 selectors + 14 suffixes + 4 bracket markers = 86 entries, with 86 signs (3 proposed).** Punctuation, including the [boundary marks](vocabulary.md#boundary-signs) voiced as `ey` and `ye`, is not counted. The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
 
 ## 5. Grammar
 
@@ -84,7 +84,7 @@ Treenmun supports logographic signs for roots and endings alongside phonetic not
 | Related meanings | Reuse graphical elements |
 | Overall design | Prioritize handwriting over ornament |
 
-Roots, selectors, and bracket markers occupy **60 × 80** cells. Keep each component’s proportions: bring detached strokes closer instead of stretching an arch or loop to fill the cell. Short signs need not reach the top and bottom. Strokes are 2 units wide with round caps; filled dots are sized relative to the glyph’s coordinate scale. A two-root compound occupies **120 × 80**, with each root unchanged.
+Roots, selectors, and bracket markers occupy **60 × 80** cells. Keep each component’s proportions: bring detached strokes closer instead of stretching an arch or loop to fill the cell. Short signs need not reach the top and bottom. The standard stroke is 3 units wide with round caps, and filled dots are typically 7 units across. A two-root compound occupies **120 × 80**, with each root unchanged.
 
 Suffixes occupy **60 × 60** cells, centered vertically beside roots in running text. Each has the same circular lower ring. The nearest edge of its upper mark sits four units from the ring, leaving the two shapes distinct.
 
@@ -118,16 +118,16 @@ Descriptions follow the visible forms in [`symbols/roots/`](symbols/roots/) and 
 | muul | Pointed peak with a detached centered dot below; exact vertical reflection of hat |
 | tram | The `len` movement curve above the support radical |
 | lang | Left-pointing speech wedge with two detached, mirrored diagonal strokes on its left side |
-| baal | A right-pointing chevron faces a dot above a baseline. |
+| mol | A right-pointing chevron faces a dot above a baseline. |
 | dap | A horizontal bar above a rounded arch with descending sides. |
 | dom | A top-right corner encloses a short bar above a ring. |
 | duuk | Three parallel bars crossed by a stroke that bends from the upper right to the lower left. |
 | gem | Three rays above a rounded arch with short descending sides. |
 | gos | An open diamond surrounds a centered dot. |
-| guun | A shallow wave between two facing rounded arcs. |
+| tiik | A shallow wave between two facing rounded arcs. |
 | hep | An open ring rests above the support crossbar and its two sloping feet. |
 | huum | Two shallow waves above a straight baseline. |
-| lom | A left-pointing chevron faces a dot above a baseline; horizontal reflection of baal. |
+| lom | A left-pointing chevron faces a dot above a baseline; horizontal reflection of mol. |
 | nek | An upright fork stands just above a detached baseline. |
 | nim | Three detached rays rise above a baseline. |
 | pel | A right-pointing chevron followed by a Y-shaped fork of equal width and height. |
@@ -137,7 +137,7 @@ Descriptions follow the visible forms in [`symbols/roots/`](symbols/roots/) and 
 | ves | Five detached rays fan out above an open ring. |
 | zim | A tall open vessel surrounds a smaller top-right corner. |
 
-The root designs are maintained in `symbols/designs/roots.json`, with their reusable components in `symbols/radicals/`. Compound spellings such as `treenmun`, `munrang`, `tokkren`, `passaam`, and `sotsaam` place unchanged root signs side by side in pronunciation order.
+Root designs are maintained in `symbols/designs/roots.json`, with reusable components in `symbols/designs/radicals.json`. The generator uses the fitted geometry in `symbols/designs/fitted.json` where available instead of scaling a draft layout. Compound spellings such as `treenmun`, `munrang`, `tokkren`, `passaam`, and `sotsaam` place unchanged root signs side by side in pronunciation order.
 
 ### Suffix and bracket signs
 

@@ -1,6 +1,6 @@
 # Treenmun website
 
-Open `index.html` in a browser, or publish this folder on a static host with its paths intact. The site works offline. The [reading sample](reading.html) has 12 chapters with text-size, romanization, and night-paper controls.
+Open `index.html` in a browser, or publish this folder on a static host with its paths intact. The site works offline. The [reading sample](reading.html) follows Mara’s day in 21 chapters with text-size, romanization, and night-paper controls.
 
 ## Rebuild
 

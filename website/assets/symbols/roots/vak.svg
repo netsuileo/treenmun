@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: vak</title>
   <desc id="description">Keeps the left-facing open mouth and three separate rightward sound rays; makes all straight segments axial or 45 degrees.</desc>
-  <g id="word-vak" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M64 24 L24 64 L64 104" vector-effect="non-scaling-stroke" />
-    <path d="M88 40 L104 24 M88 64 H112 M88 88 L104 104" vector-effect="non-scaling-stroke" />
+  <g id="word-vak" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path data-radical="speech-wedge" d="M32.25 11.25 3.5 40 32.25 68.75" />
+    <path d="M39.25 22.75 50.75 11.25M39.25 40H56.5M39.25 57.25 50.75 68.75" />
   </g>
 </svg>

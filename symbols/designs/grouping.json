@@ -32,5 +32,18 @@
       }
     ],
     "note": "Closing borrowed-material delimiter, reflected from ka."
+  },
+  "ey": {
+    "size": [20, 80],
+    "transform": "translate(0 0)",
+    "dots": [[10, 40]],
+    "dot_radius": 4,
+    "note": "Sentence dot, optionally spoken ey."
+  },
+  "ye": {
+    "size": [20, 80],
+    "transform": "translate(0 0)",
+    "paths": ["M10 20V60"],
+    "note": "Explicit word separator, spoken ye."
   }
 }

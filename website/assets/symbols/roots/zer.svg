@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: zer</title>
   <desc id="description">precipitation in any form, including rain, snow, hail and sleet. A low cloudlike wave releases three falling strokes.</desc>
-  <g id="word-zer" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(0 -12) translate(0 10) scale(0.46875)">
-      <path d="M24 64 C38 52 50 52 64 64 S90 76 104 64" vector-effect="non-scaling-stroke" />
+  <g id="word-zer" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 -12)">
+      <g>
+        <path d="M8 40C15.7 33.4 22.3 33.4 30 40C37.7 46.6 44.3 46.6 52 40" />
+      </g>
     </g>
-    <path d="M18 40 L14 50" vector-effect="non-scaling-stroke" />
-    <path d="M30 40 L30 54" vector-effect="non-scaling-stroke" />
-    <path d="M42 40 L46 50" vector-effect="non-scaling-stroke" />
+    <path d="M18 40 L14 50" />
+    <path d="M30 40 L30 54" />
+    <path d="M42 40 L46 50" />
   </g>
 </svg>

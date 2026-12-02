@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun selector: jom</title>
   <desc id="description" />
-  <g id="word-jom" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="scale(2.1333333333)">
-      <path d="M9 46 H51 M12 46 V54 M48 46 V54" vector-effect="non-scaling-stroke" />
-    </g>
-    <g transform="translate(0 18)">
-      <path d="M32 56 A32 32 0 0 1 96 56" vector-effect="non-scaling-stroke" />
-    </g>
+  <g id="word-jom" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 36 A18 18 0 0 1 48 36" />
+    <path data-radical="selector-base" d="M9 46 H51 M12 46 V54 M48 46 V54" />
   </g>
 </svg>

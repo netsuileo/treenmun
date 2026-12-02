@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: ter</title>
   <desc id="description">earth, land, ground. A short vertical marker rises above two nested land contours.</desc>
-  <g id="word-ter" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M16 68 A48 38 0 0 1 112 68 M32 84 A32 32 0 0 1 96 84" vector-effect="non-scaling-stroke" />
+  <g id="word-ter" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 10) scale(0.46875)">
+    <path d="M16 68 A48 38 0 0 1 112 68 M32 84 A32 32 0 0 1 96 84" />
     <g transform="translate(0 -16)">
-      <path d="M64 24 V40" vector-effect="non-scaling-stroke" />
+      <path d="M64 24 V40" />
     </g>
-    <path d="M16 102 H112" vector-effect="non-scaling-stroke" />
+    <path d="M16 102 H112" />
   </g>
 </svg>

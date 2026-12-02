@@ -1,10 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: vek</title>
   <desc id="description">retain an experience. Opposed speech wedges frame a shared space.</desc>
-  <g id="word-vek" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M64 24 L24 64 L64 104" vector-effect="non-scaling-stroke" />
-    <g transform="translate(128 0) scale(-1 1)">
-      <path d="M64 24 L24 64 L64 104" vector-effect="non-scaling-stroke" />
+  <g id="word-vek" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M41 18 19 40 41 62" />
+    </g>
+    <g transform="translate(60 0) scale(-1 1)">
+      <g>
+        <path d="M41 18 19 40 41 62" />
+      </g>
     </g>
   </g>
 </svg>

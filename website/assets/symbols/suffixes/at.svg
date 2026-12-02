@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun suffix: -at</title>
   <desc id="description">Retains two closely spaced horizontal strokes and a centered dot above them; regularizes the slight sag and unequal widths.</desc>
-  <g id="word-at" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
-    <g transform="translate(0 16)">
-      <path d="M32 24 H96" vector-effect="non-scaling-stroke" />
-    </g>
-    <g transform="translate(0 28)">
-      <path d="M32 24 H96" vector-effect="non-scaling-stroke" />
-    </g>
-    <circle cx="64" cy="24" r="8" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+  <g id="word-at" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+    <path data-radical="suffix-line" d="M12.4 20.4 H47.6" />
+    <path data-radical="suffix-line" d="M12.4 27 H47.6" />
+    <circle data-radical="suffix-dot" cx="30" cy="11.6" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

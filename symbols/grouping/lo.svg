@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="40" height="80" viewBox="0 0 40 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun delimiter: lo</title>
   <desc id="description">Closing native-expression delimiter, reflected from sha.</desc>
-  <g id="word-lo" transform="translate(0 20) scale(0.3125)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(128 0) scale(-1 1)">
-      <path d="M76 26 Q28 64 76 102" vector-effect="non-scaling-stroke" />
+  <g id="word-lo" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="scale(0.666667 1)">
+    <g transform="translate(60 0) scale(-1 1)">
+      <path d="M36.6 19.1Q10.2 40 36.6 60.9" />
     </g>
   </g>
 </svg>

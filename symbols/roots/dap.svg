@@ -1,13 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: dap</title>
   <desc id="description">A horizontal bar above a rounded arch with descending sides.</desc>
-  <g id="word-dap" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(0 -76)">
-      <path d="M16 102 H112" vector-effect="non-scaling-stroke" />
-    </g>
-    <g transform="translate(0 22)">
-      <path d="M24 64 A40 40 0 0 1 104 64" vector-effect="non-scaling-stroke" />
-    </g>
-    <path d="M24 86 V102 M104 86 V102" vector-effect="non-scaling-stroke" />
+  <g id="word-dap" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path data-radical="baseline" d="M3.5 20.0417H56.5" />
+    <path data-radical="arch" d="M7.9167 51.125C7.9167 38.9287 17.8037 29.0417 30 29.0417C42.1963 29.0417 52.0833 38.9287 52.0833 51.125" />
+    <path d="M7.9167 51.125V59.9583M52.0833 51.125V59.9583" />
   </g>
 </svg>

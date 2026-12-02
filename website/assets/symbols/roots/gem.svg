@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: gem</title>
   <desc id="description">Three rays above a rounded arch with short descending sides.</desc>
-  <g id="word-gem" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 30 L44 42 M64 26 V42 M96 30 L84 42" vector-effect="non-scaling-stroke" />
-    <g transform="translate(0 28)">
-      <path d="M24 64 A40 40 0 0 1 104 64" vector-effect="non-scaling-stroke" />
-    </g>
-    <path d="M24 92 V102 M104 92 V102" vector-effect="non-scaling-stroke" />
+  <g id="word-gem" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path data-radical="three-rays" d="M8.8 17.475 16.75 25.425M30 14.825V25.425M51.2 17.475 43.25 25.425" />
+    <path data-radical="arch" d="M3.5 58.55C3.5 43.9145 15.3645 32.05 30 32.05C44.6355 32.05 56.5 43.9145 56.5 58.55" />
+    <path d="M3.5 58.55V65.175M56.5 58.55V65.175" />
   </g>
 </svg>

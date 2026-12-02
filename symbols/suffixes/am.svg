@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun suffix: -am</title>
   <desc id="description">A symmetric fork above the common ring suggests alternative answers without borrowing a Latin question mark.</desc>
-  <g id="word-am" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
-    <path d="M44 24 L64 44 L84 24 M64 44 V60" vector-effect="non-scaling-stroke" />
+  <g id="word-am" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+    <path d="M19 7.2 L30 18.2 L41 7.2 M30 18.2 V27" />
   </g>
 </svg>

@@ -6,7 +6,7 @@
 
 Default order is **Subject – Process – Object (SVO)**: `[Anna] sotsaam sot.` — Anna hears a sound. Omit participants supplied by context without moving any remaining participant: `[Anna] sotsaamil.` leaves the object implicit; `Sotsaamil sot.` leaves the subject implicit. A process need not have an agent. Bare predicates leave tense and aspect to context. `Tok!` means “Yes!” or “Indeed!”
 
-`[Anna] dom [the station]. Guunil [the train].` — Anna is at the station. She is waiting for the train. `dom` is the first clause’s process, not a marker on the place; the second clause leaves Anna implicit.
+`[Anna] dom [the station]. Tiikil [the train].` — Anna is at the station. She is waiting for the train. `dom` is the first clause’s process, not a marker on the place; the second clause leaves Anna implicit.
 
 Treenmun has no native personal pronouns, grammatical gender, person agreement, articles, irregular conjugations or declensions, or grammatical possession. Use names when needed. Prefer descriptions of processes, functions, and relationships over unrestricted “X is Y” claims; avoid titles and honorific hierarchies.
 
@@ -14,9 +14,9 @@ Compounds are head-final: earlier roots specify the last. A native form can serv
 
 ## Word and sentence boundaries
 
-Spaces mark word boundaries in writing; pauses and intonation signal boundaries in speech. Say `ye` to separate words explicitly when the break would otherwise be unclear: `mun ye rang` makes clear that `mun rang` is two words, not the compound `munrang`. If a space alone is insufficient in writing, the rare explicit form is ` | `, as in `mun | rang`. The script uses the same vertical stroke.
+Spaces mark word boundaries in writing; pauses and intonation signal boundaries in speech. Say `ye` to separate words explicitly when the break would otherwise be unclear: `mun ye rang` makes clear that `mun rang` is two words, not the compound `munrang`. If a space alone is insufficient in writing, the rare explicit form is ` | `, as in `mun | rang`. The script uses the same [vertical stroke](symbols/grouping/ye.svg).
 
-The ordinary sentence dot `.` may be voiced as `ey` (short `e` followed by the glide `y`): `Mun rang.` can end with spoken `ey`. Keep romanized punctuation where needed (for example, `?` in `Sotsaamilam sot?`); `ey` voices the dot, not other sentence punctuation. `ey` and `ye` are punctuation, not roots, suffixes, or part-of-speech markers.
+The ordinary [sentence dot](symbols/grouping/ey.svg) `.` may be voiced as `ey` (short `e` followed by the glide `y`): `Mun rang.` can end with spoken `ey`. Keep romanized punctuation where needed (for example, `?` in `Sotsaamilam sot?`); `ey` voices the dot, not other sentence punctuation. `ey` and `ye` are punctuation, not roots, suffixes, or part-of-speech markers.
 
 ## Borrowing and grouping
 

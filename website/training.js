@@ -11,7 +11,7 @@
   }
 
   const text = value => typeof value === 'string' ? value.trim() : '';
-  const kinds = ['root', 'selector', 'suffix', 'marker'];
+  const kinds = ['root', 'compound', 'selector', 'suffix', 'marker'];
 
   function makeDeck(data) {
     const items = (data.items || []).map(row => ({

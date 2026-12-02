@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title">
   <title id="title">Treenmun radical: open-diamond</title>
-  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M27 59 L64 26 L101 59 M27 69 L64 102 L101 69" />
+  <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.65 37.25 30 19.1 50.35 37.25M9.65 42.75 30 60.9 50.35 42.75" />
   </g>
 </svg>

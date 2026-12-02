@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="80" viewBox="0 0 20 80" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun delimiter: ey</title>
+  <desc id="description">Sentence dot, optionally spoken ey.</desc>
+  <g id="word-ey" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)">
+    <circle cx="10" cy="40" r="4" fill="currentColor" stroke="none" />
+  </g>
+</svg>

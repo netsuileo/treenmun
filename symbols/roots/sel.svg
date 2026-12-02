@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: sel</title>
   <desc id="description">Keeps the rising curved reach ending in a closed upper-right loop; shares the small loop with zum.</desc>
-  <g id="word-sel" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(28 -32)">
-      <circle cx="64" cy="64" r="12" vector-effect="non-scaling-stroke" />
-    </g>
-    <path d="M24 104 C24 64 48 32 80 32" vector-effect="non-scaling-stroke" />
+  <g id="word-sel" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path data-radical="small-ring" d="M40.6 20.125C40.6 24.5157 44.1593 28.075 48.55 28.075C52.9407 28.075 56.5 24.5157 56.5 20.125C56.5 15.7343 52.9407 12.175 48.55 12.175C44.1593 12.175 40.6 15.7343 40.6 20.125Z" />
+    <path d="M3.5 67.825C3.5 41.325 19.4 20.125 40.6 20.125" />
   </g>
 </svg>

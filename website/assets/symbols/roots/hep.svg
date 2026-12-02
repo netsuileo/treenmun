@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: hep</title>
   <desc id="description">An open ring rests above the support crossbar and its two sloping feet.</desc>
-  <g id="word-hep" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(0 -26)">
-      <circle cx="64" cy="64" r="12" vector-effect="non-scaling-stroke" />
-    </g>
-    <g transform="translate(0 14)">
-      <path d="M32 64 H96 M48 64 L24 88 M80 64 L104 88" vector-effect="non-scaling-stroke" />
-    </g>
+  <g id="word-hep" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path data-radical="small-ring" d="M22.05 27.55C22.05 31.9407 25.6093 35.5 30 35.5C34.3907 35.5 37.95 31.9407 37.95 27.55C37.95 23.1593 34.3907 19.6 30 19.6C25.6093 19.6 22.05 23.1593 22.05 27.55Z" />
+    <path data-radical="support" d="M8.8 44.5H51.2M19.4 44.5 3.5 60.4M40.6 44.5 56.5 60.4" />
   </g>
 </svg>

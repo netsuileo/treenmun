@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: gang</title>
   <desc id="description">water. A vertically reversed rain sign: three strokes rise from a wave.</desc>
-  <g id="word-gang" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(0 92) scale(1 -1) translate(0 10) scale(0.46875)">
-      <path d="M24 64 C38 52 50 52 64 64 S90 76 104 64" vector-effect="non-scaling-stroke" />
+  <g id="word-gang" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 92) scale(1 -1)">
+      <path data-radical="shallow-wave" d="M8 40C15.7 33.4 22.3 33.4 30 40C37.7 46.6 44.3 46.6 52 40" />
     </g>
-    <path d="M18 40 L14 30" vector-effect="non-scaling-stroke" />
-    <path d="M30 40 L30 26" vector-effect="non-scaling-stroke" />
-    <path d="M42 40 L46 30" vector-effect="non-scaling-stroke" />
+    <path d="M18 40 L14 30" />
+    <path d="M30 40 L30 26" />
+    <path d="M42 40 L46 30" />
   </g>
 </svg>

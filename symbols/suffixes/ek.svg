@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun suffix: -ek</title>
   <desc id="description">Retains the single rising diagonal above the lower ring, regularized to exactly 45 degrees.</desc>
-  <g id="word-ek" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
-    <path d="M48 56 L80 24" vector-effect="non-scaling-stroke" />
+  <g id="word-ek" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+    <path data-radical="suffix-slash" d="M21.2 29.3 L38.8 11.7" />
   </g>
 </svg>

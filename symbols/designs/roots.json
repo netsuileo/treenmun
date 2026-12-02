@@ -439,7 +439,7 @@
     ],
     "note": "A tall open vessel surrounds a smaller top-right corner."
   },
-  "guun": {
+  "tiik": {
     "uses": [
       {
         "radical": "eye-upper",
@@ -468,7 +468,7 @@
     ],
     "note": "A right-pointing chevron faces three detached rays."
   },
-  "baal": {
+  "mol": {
     "uses": [
       {
         "radical": "joining-chevron",
@@ -502,7 +502,7 @@
         56
       ]
     ],
-    "note": "A left-pointing chevron faces a dot above a baseline; horizontal reflection of baal."
+    "note": "A left-pointing chevron faces a dot above a baseline; horizontal reflection of mol."
   },
   "sul": {
     "uses": [
@@ -554,11 +554,11 @@
 
   "sid": {"sound": "sid", "meaning": "potential growth", "uses": [{"radical": "small-ring"}, {"radical": "bowl", "transform": "translate(0 12)"}], "note": "A small enclosed seed above an open vessel."},
   "shech": {"sound": "shech", "meaning": "expressed or exchanged", "uses": [{"radical": "eye-upper"}, {"radical": "small-ring", "transform": "translate(0 12)"}], "note": "An attentive arc looks toward a retained point."},
-  "jaan": {"meaning": "meditation, contemplation", "paths": ["M14 31 Q30 15 46 31", "M14 47 Q30 63 46 47", "M25 39 H35"], "transform": "translate(0 0)", "proposed": true},
-  "kum": {"meaning": "dream", "paths": ["M10 45 Q30 65 50 45", "M16 33 C22 22 31 44 43 26"], "transform": "translate(0 0)", "proposed": true},
+  "jaan": {"meaning": "meditation, contemplation", "paths": ["M14 31 Q30 15 46 31", "M14 47 Q30 63 46 47", "M25 39 H35"], "transform": "translate(0 0)"},
+  "kum": {"meaning": "dream", "paths": ["M10 45 Q30 65 50 45", "M16 33 C22 22 31 44 43 26"], "transform": "translate(0 0)"},
   "luun": {"meaning": "moon", "paths": ["M36 19 C11 16 8 52 28 59 C41 64 49 56 50 48 C33 55 21 32 36 19 Z"], "transform": "translate(0 0)", "proposed": true},
-  "nam": {"meaning": "name, designation", "paths": ["M12 32 H38 L48 41 L38 50 H12 Z", "M18 41 H25"], "transform": "translate(0 0)", "proposed": true},
-  "noy": {"meaning": "new", "paths": ["M12 55 H42 V29", "M19 48 L36 31", "M26 26 H36 V36"], "transform": "translate(0 0)", "proposed": true},
+  "nam": {"meaning": "name, designation", "paths": ["M13 25 H47 V44 H35 L30 50 L25 44 H13 Z", "M23 34.5 H37"], "transform": "translate(0 0)", "proposed": true, "dots": [[30, 60]], "note": "A spoken label is shown as a short stroke inside a speech outline, pointing toward the dot it names."},
+  "noy": {"meaning": "new", "paths": ["M12 55 H42 V29", "M19 48 L36 31"], "transform": "translate(0 0)", "note": "An ascending diagonal inside an open corner."},
   "sat": {"meaning": "being, existent entity", "paths": ["M30 33 V53", "M18 53 H42"], "transform": "translate(0 0)", "proposed": true, "dots": [[30, 24]]},
-  "voy": {"meaning": "night", "paths": ["M12 50 Q12 24 30 24 Q48 24 48 50", "M15 57 H45"], "transform": "translate(0 0)", "proposed": true, "dots": [[23, 42], [37, 42]]}
+  "voy": {"sound": "voy", "meaning": "night", "uses": [{"radical": "arch", "transform": "translate(0 30)"}, {"radical": "short-stem", "transform": "translate(0 38)"}, {"radical": "baseline"}], "paths": [], "dots": [], "note": "The day sign with its short vertical stroke moved inside the arch."}
 }

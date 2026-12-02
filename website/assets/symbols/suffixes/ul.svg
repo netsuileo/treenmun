@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
   <title id="title">Treenmun suffix: -ul</title>
   <desc id="description">Retains the top-left corner opening downward and right; its horizontal top and 45-degree descending diagonal mirror the geometry of -ov vertically.</desc>
-  <g id="word-ul" transform="scale(0.46875 0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="64" cy="92" r="20" vector-effect="non-scaling-stroke" />
-    <g transform="translate(0 80) scale(1 -1)">
-      <path d="M80 24 L48 56 H88" vector-effect="non-scaling-stroke" />
-    </g>
+  <g id="word-ul" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+    <path data-radical="suffix-corner" d="M38.8 29.3 L21.2 11.7 H43.2" />
   </g>
 </svg>

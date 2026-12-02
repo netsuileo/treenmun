@@ -26,7 +26,7 @@ A small star in the upper-right corner marks a proposed sign.
 
 | Sign | Root | Core meaning | Etymology |
 |---|---|---|---|
-| ![guun](symbols/roots/guun.svg) | `guun` | wait for | invented from scratch |
+| ![tiik](symbols/roots/tiik.svg) | `tiik` | wait for, await | Sanskrit **प्रतीक्ष्** (*pratīkṣ*) — await; adapted as `tiik`. |
 | ![lun](symbols/roots/lun.svg) | `lun` | day | Komi **лун** (*lun*) |
 | ![noy](symbols/roots/noy.svg) | `noy` | new, not previously seen or encountered, recently created or brought into use | German **neu** |
 | ![pun](symbols/roots/pun.svg) | `pun` | again, anew, cycle, repeat | Sanskrit **punar** |
@@ -86,7 +86,6 @@ A small star in the upper-right corner marks a proposed sign.
 
 | Sign | Root | Core meaning | Etymology |
 |---|---|---|---|
-| ![baal](symbols/roots/baal.svg) | `baal` | give, hand over | invented from scratch |
 | ![yum](symbols/roots/yum.svg) | `yum` | attentive support | invented from scratch |
 | ![dap](symbols/roots/dap.svg) | `dap` | decline, refuse a proposal | invented from scratch |
 | ![drek](symbols/roots/drek.svg) | `drek` | harm, cause harm | invented from scratch |
@@ -94,6 +93,7 @@ A small star in the upper-right corner marks a proposed sign.
 | ![gos](symbols/roots/gos.svg) | `gos` | meet, encounter one another | invented from scratch |
 | ![hep](symbols/roots/hep.svg) | `hep` | help someone do something | English **help** — assist; `l` dropped to leave a single final consonant. |
 | ![lom](symbols/roots/lom.svg) | `lom` | receive, take delivery of | invented from scratch |
+| ![mol](symbols/roots/mol.svg) | `mol` | give, hand over | invented from scratch |
 | ![pel](symbols/roots/pel.svg) | `pel` | request an act or an item | invented from scratch |
 | ![sul](symbols/roots/sul.svg) | `sul` | stay with, accompany | invented from scratch |
 | ![suun](symbols/roots/suun.svg) | `suun` | relieve suffering, alleviate pain or distress | invented from scratch |
@@ -131,7 +131,14 @@ Independent CV markers are written as brackets (or their glyphs). Pronounce them
 | ![sha](symbols/grouping/sha.svg) | `(` | `sha` | open a Treenmun expression group | invented from scratch |
 | ![lo](symbols/grouping/lo.svg) | `)` | `lo` | close an expression group | invented from scratch |
 
-The spoken punctuation forms `ey` (sentence dot) and `ye` (explicit word break) are outside the core inventory. See [word and sentence boundaries](grammar.md#word-and-sentence-boundaries).
+## Boundary signs
+
+These punctuation signs are outside the core inventory. See [word and sentence boundaries](grammar.md#word-and-sentence-boundaries).
+
+| Sign | Written | Spoken | Function |
+|---|---|---|---|
+| ![ey](symbols/grouping/ey.svg) | `.` | `ey` (optional) | Sentence dot |
+| ![ye](symbols/grouping/ye.svg) | `\|` | `ye` | Explicit word break |
 
 ## Compounds
 
@@ -144,6 +151,9 @@ Compounds are head-final: earlier roots specify the final root. Their signs are 
 | — | `tokkren` | action-conditioning | invented from scratch; `tok` + `kren` |
 | — | `passaam` | perceive visually, see | `pas` (Pali-derived) + `saam` (invented from scratch) |
 | — | `sotsaam` | hear, without implying intentional listening | `sot` (Pali-derived) + `saam` (invented from scratch) |
+| — | `gangsot` | sound of water | `gang` (water) + `sot` (sound) |
+| — | `sidtram` | seed transport | `sid` (seed) + `tram` (transport) |
+| — | `sidter` | seedbed, ground for seeds | `sid` (seed) + `ter` (ground) |
 
 ## Etymology and heritage
 

@@ -27,7 +27,7 @@
     "explanation": "Sot is the subject, kren is the process, and mun is the object. Both native participants are bare roots; neither needs a noun marker."
   },
   {
-    "prompt": "In ‘[Anna] dom [the station]. Guunil [the train].’, how do we know Anna is the one waiting?",
+    "prompt": "In ‘[Anna] dom [the station]. Tiikil [the train].’, how do we know Anna is the one waiting?",
     "answer": "The preceding clause supplies the participant by context.",
     "distractors": ["The ending -il agrees with Anna.", "The root dom is a pronoun referring back to Anna.", "The brackets around the train mark Anna as its owner."],
     "explanation": "Dom means ‘be at a place’ and comes before the location. The second clause omits Anna, leaving process–object. The ending -il marks ongoing waiting, not person agreement."

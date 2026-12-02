@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: chuk</title>
   <desc id="description">bring together. Two inward movements converge around a central point.</desc>
-  <g id="word-chuk" transform="translate(0 0)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(10 -2) translate(0 10) scale(0.46875)">
-      <path d="M24 32 L64 72 L24 112" vector-effect="non-scaling-stroke" />
+  <g id="word-chuk" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(20 10) rotate(180 30 40)">
+      <g>
+        <path d="M19 18 41 40 19 62" />
+      </g>
     </g>
-    <g transform="translate(50 82) rotate(180) translate(0 10) scale(0.46875)">
-      <path d="M24 32 L64 72 L24 112" vector-effect="non-scaling-stroke" />
+    <g transform="translate(-20 -10)">
+      <g>
+        <path d="M19 18 41 40 19 62" />
+      </g>
     </g>
-    <circle cx="30" cy="40" r="5" fill="currentColor" stroke="none" vector-effect="non-scaling-stroke" />
+    <circle cx="30" cy="40" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

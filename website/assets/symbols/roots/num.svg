@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: num</title>
   <desc id="description">Keeps the closed lower eyelid with three downward lashes; mirrors the outer lashes and makes them 45 degrees.</desc>
-  <g id="word-num" transform="translate(0 10) scale(0.46875)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(0 -24) rotate(180 64 64)">
-      <path d="M24 64 A40 40 0 0 1 104 64" vector-effect="non-scaling-stroke" />
-    </g>
-    <path d="M36 68 L20 84 M92 68 L108 84 M64 80 V104" vector-effect="non-scaling-stroke" />
+  <g id="word-num" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path data-radical="arch" d="M54.0909 20.7273C54.0909 34.0323 43.305 44.8182 30 44.8182C16.695 44.8182 5.9091 34.0323 5.9091 20.7273" />
+    <path d="M13.1364 37.5909 3.5 47.2273M46.8636 37.5909 56.5 47.2273M30 44.8182V59.2727" />
   </g>
 </svg>

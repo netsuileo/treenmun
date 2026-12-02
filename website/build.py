@@ -17,6 +17,7 @@ SYMBOLS = BASE.parent / "symbols"
 LEGACY_SVG = BASE.parent / "svg"
 TITLE = "Treenmun, version 26.11.2026"
 ROOT_DESIGNS = json.loads((SYMBOLS / "designs" / "roots.json").read_text(encoding="utf-8"))
+PUNCTUATION = {"ey", "ye"}
 MARKERS = {"[": "ka", "]": "tu", "(": "sha", ")": "lo"}
 ROOTS_WITHOUT_SOUND = {name for name, design in ROOT_DESIGNS.items() if design.get("sound", name) is None}
 ROOT_SIGNS = set(ROOT_DESIGNS) - set(MARKERS.values())
@@ -24,6 +25,7 @@ SUFFIXES = json.loads((SYMBOLS / "designs" / "suffixes.json").read_text(encoding
 SELECTOR_DESIGNS = json.loads((SYMBOLS / "designs" / "selectors.json").read_text(encoding="utf-8"))
 VOCABULARY = {}
 ROOT_THEMES = {}
+COMPOUNDS = []
 VOCABULARY_SIGNS = set()
 SELECTORS = []
 for filename, sections in [("vocabulary.md", {"Roots", "Bracket markers", "Compounds"}),
@@ -47,6 +49,8 @@ for filename, sections in [("vocabulary.md", {"Roots", "Bracket markers", "Compo
                 if form not in ROOT_SIGNS:
                     raise ValueError(f"Root sign missing from design inventory: {form}")
                 VOCABULARY_SIGNS.add(form)
+        elif section == "Compounds":
+            COMPOUNDS.append(form)
         elif section == "Selectors":
             if line.split("|")[1].strip() != f"![{form}](symbols/selectors/{form}.svg)":
                 raise ValueError(f"Expected standalone selector sign for {form}")
@@ -197,7 +201,7 @@ def render_text(text):
     rendered = []
     separator = ('<svg class="glyph word-separator" viewBox="0 0 20 80" role="img" '
                  'aria-label="Word boundary, spoken ye" focusable="false"><title>Word boundary · ye</title>'
-                 '<use href="#tm-ye-separator"></use></svg>')
+                 '<use href="#tm-word-ye"></use></svg>')
     depth = 0
     for match in re.finditer(r"\[([^\[\]]*)\](am\b)?|\)am\b|[A-Za-z]+|[^\w\s]", text):
         token = match[0]
@@ -220,7 +224,7 @@ def render_text(text):
                 label = "Sentence dot; optionally spoken ey" if token == "." else "Sentence end"
                 end = (f'<svg class="glyph sentence-end" viewBox="0 0 20 80" role="img" aria-label="{label}" '
                        f'focusable="false"><title>{label}</title>'
-                       '<use href="#tm-ey-dot"></use></svg>')
+                       '<use href="#tm-word-ey"></use></svg>')
                 rendered[-1] = f'<span class="sentence-tail">{rendered[-1]}{end}</span>'
         elif token.isalpha():
             rendered.append(native(token))
@@ -245,7 +249,10 @@ def graded_chapters():
         prose = ''.join(f'<p>{render_text(p)}</p>' for p in lesson['paragraphs'])
         passages.append(prose)
         # Count the actual signs in the passage, not the heading, notes or English loans.
-        forms = dict.fromkeys(re.findall(r'<use href="#tm-word-([a-z]+)"', prose))
+        forms = dict.fromkeys(
+            form for form in re.findall(r'<use href="#tm-word-([a-z]+)"', prose)
+            if form not in PUNCTUATION
+        )
         new = [form for form in forms if form not in seen]
         seen.update(forms)
         roots = [form for form in new if form in spoken_roots]
@@ -356,6 +363,7 @@ def training_page():
     atlas = []
     groups = [
         ('root', 'Roots', [(form, VOCABULARY[form]['meaning'], form if form in VOCABULARY_SIGNS else None) for form in ROOTS]),
+        ('compound', 'Compounds', [(form, VOCABULARY[form]['meaning'], None) for form in COMPOUNDS]),
         ('selector', 'Selectors', [(form, VOCABULARY[form]['meaning'], form) for form in SELECTORS]),
         *(('suffix', f'Suffixes: {category}', [(form, SUFFIX_MEANINGS[form[1:]], form[1:]) for form in forms])
           for category, forms in SUFFIX_CATEGORIES.items()),
@@ -382,7 +390,7 @@ def asset_category(filename):
         return "suffixes"
     if stem in SELECTORS:
         return "selectors"
-    if stem in MARKERS.values():
+    if stem in MARKERS.values() or stem in PUNCTUATION:
         return "grouping"
     return "roots"
 
@@ -482,16 +490,17 @@ def index_page(sources, reading):
 <p>The default order is <strong>subject–process–object</strong>. Leave out a participant when context supplies it, but keep the others in place.</p>
 {example('[Anna] mokil [bread].', '[Anna] mokil [bread].', 'Anna is eating bread.')}
 <p class="small">Current core: {MORPHEME_COUNT} morphemes—{len(ROOTS)} native roots, {len(SELECTORS)} selectors, {len(SUFFIXES)} grammar endings, and {len(MARKERS)} bracket markers. There are {SIGN_COUNT} core signs. <code>Tok!</code> affirms: “Yes!” / “Indeed!” Roots, selectors, and bracket markers occupy 60 × 80 cells. Suffixes are 60 × 60 and sit at mid-height beside them. Two-root compounds span 120 × 80; a centered dot marks the end of a sentence.</p></section>
-<section id="reading" class="section"><header class="section-heading"><p class="eyebrow">02 / Reading</p><h2>Between rain and lamplight</h2><p class="lede">Borrowing corners enclose English words; rounded brackets group native expressions. Turn on romanization in the reader to see <code>[ ]</code> and <code>( )</code> alongside the glyphs.</p></header>
+<section id="reading" class="section"><header class="section-heading"><p class="eyebrow">02 / Reading</p><h2>The seed packet</h2><p class="lede">Borrowing corners enclose English words; rounded brackets group native expressions. Turn on romanization in the reader to see <code>[ ]</code> and <code>( )</code> alongside the glyphs.</p></header>
 <div class="reading-excerpt">{excerpt}</div>
-<p class="small">Twelve cumulative lessons cover all the core forms. Each chapter introduces roots and grammar before the passage and offers an English reading afterward. Hover over native words for their readings and morpheme meanings.</p>
+<p class="small">Boundary signs: <a href="assets/glyphs/ey.svg">the sentence dot (<code>ey</code>)</a> and <a href="assets/glyphs/ye.svg">the explicit word separator (<code>ye</code>)</a>. These are punctuation, outside the core inventory.</p>
+<p class="small">Travel with Mara from the baker’s kitchen to a garden across the river. Each lesson adds two to four roots and puts familiar ones back to work. Each chapter introduces roots and grammar before the passage and offers an English reading afterward. Hover over native words for their readings and morpheme meanings.</p>
 <div class="actions"><a class="button" href="reading.html">Open the full reading sample →</a><a class="button secondary" href="#grammar">Understand the structure</a></div></section>
 <section id="vocabulary" class="section"><header class="section-heading"><p class="eyebrow">03 / Vocabulary</p><h2>{len(ROOTS)} roots. Many possibilities.</h2><p class="lede">Roots name concepts, experiences, modalities, and processes and can serve flexible grammatical roles. Compounds are head-final: earlier roots describe the final root. {len(ROOT_SIGNS)} roots have signs. Select a linked root name to open its SVG. The <a href="#selectors">selectors</a> have a separate sign table in the grammar guide.</p></header>
 <div class="vocab-tools" role="search" aria-label="Filter vocabulary"><div class="field search"><label for="vocab-search">Find a root or meaning</label><input id="vocab-search" type="search" placeholder="Try “think”, “change”, or “mun”…" autocomplete="off" aria-controls="root-list"></div><button class="button secondary" id="reset-search" type="button">Reset</button></div>
 <p id="vocab-count" class="vocab-status" role="status" aria-live="polite">{len(ROOTS)} roots</p><noscript><p class="small">All roots are listed below. Filtering is an optional JavaScript enhancement.</p></noscript>
 <div id="root-list">{vocabulary()}</div><p id="no-results" class="notice" hidden>No matching roots. Try a different word or reset the filters.</p>
 
-<h3>Reading related signs</h3><p>{native("baal")} (give) and {native("lom")} (receive) mirror the chevron and dot above the same baseline. {native("gos")} (meet) and {native("sul")} (accompany) share an open diamond: look for the solid dot in the first and the open ring in the second. These shared shapes are called radicals; they are not pronounced separately.</p>
+<h3>Reading related signs</h3><p>{native("mol")} (give) and {native("lom")} (receive) mirror the chevron and dot above the same baseline. {native("gos")} (meet) and {native("sul")} (accompany) share an open diamond: look for the solid dot in the first and the open ring in the second. These shared shapes are called radicals; they are not pronounced separately.</p>
 <h3 style="margin-top:32px">Borrowing and grouping brackets</h3><div class="borrowing-cards">{brackets}</div>
 <p class="small" style="margin-top:18px"><code>shen</code> means cease; <code>suun</code> means relieve suffering. They are distinct roots. Native roots are monosyllabic; native words stress the first syllable and distinguish long from short vowels. See <a href="#grammar-pronunciation">word shape</a>.</p></section>
 {grammar}
