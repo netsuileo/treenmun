@@ -18,7 +18,7 @@ A small star in the upper-right corner marks a proposed sign.
 | ![kren](symbols/roots/kren.svg) | `kren` | condition, contribute to | invented from scratch |
 | ![muul](symbols/roots/muul.svg) | `muul` | source, origin of an influence | Pali **mūla** — source; `ū → uu`, final vowel dropped |
 | ![rang](symbols/roots/rang.svg) | `rang` | arise, emerge | invented from scratch |
-| ![sid](symbols/roots/sid.svg) | `sid` | potential growth | English **seed** — adapted as `sid`. |
+| ![siid](symbols/roots/siid.svg) | `siid` | potential growth | English **seed** — adapted as `siid`. |
 | ![shen](symbols/roots/shen.svg) | `shen` | cease, end | invented from scratch |
 | ![tsen](symbols/roots/tsen.svg) | `tsen` | change, transform | invented from scratch |
 
@@ -152,8 +152,8 @@ Compounds are head-final: earlier roots specify the final root. Their signs are 
 | — | `passaam` | perceive visually, see | `pas` (Pali-derived) + `saam` (invented from scratch) |
 | — | `sotsaam` | hear, without implying intentional listening | `sot` (Pali-derived) + `saam` (invented from scratch) |
 | — | `gangsot` | sound of water | `gang` (water) + `sot` (sound) |
-| — | `sidtram` | seed transport | `sid` (seed) + `tram` (transport) |
-| — | `sidter` | seedbed, ground for seeds | `sid` (seed) + `ter` (ground) |
+| — | `siidtram` | seed transport | `siid` (seed) + `tram` (transport) |
+| — | `siidter` | seedbed, ground for seeds | `siid` (seed) + `ter` (ground) |
 
 ## Etymology and heritage
 

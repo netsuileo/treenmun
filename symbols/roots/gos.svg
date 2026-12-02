@@ -2,7 +2,9 @@
   <title id="title">Treenmun root: gos</title>
   <desc id="description">An open diamond surrounds a centered dot.</desc>
   <g id="word-gos" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="open-diamond" d="M3.5 36.4189 30 12.7838 56.5 36.4189M3.5 43.5811 30 67.2162 56.5 43.5811" />
-    <circle data-radical="dot" cx="30" cy="40" r="3.5" fill="currentColor" stroke="none" />
+    <g transform="translate(-9.0663336 -12.088445) scale(1.3022111)" stroke-width="2.30377">
+      <path d="M9.65 37.25 30 19.1 50.35 37.25M9.65 42.75 30 60.9 50.35 42.75" />
+    </g>
+    <circle cx="30.0" cy="40.0" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

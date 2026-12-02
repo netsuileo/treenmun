@@ -3,7 +3,7 @@
   <desc id="description">water. A vertically reversed rain sign: three strokes rise from a wave.</desc>
   <g id="word-gang" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <g transform="translate(0 92) scale(1 -1)">
-      <path data-radical="shallow-wave" d="M8 40C15.7 33.4 22.3 33.4 30 40C37.7 46.6 44.3 46.6 52 40" />
+      <path d="M8 40C15.7 33.4 22.3 33.4 30 40C37.7 46.6 44.3 46.6 52 40" />
     </g>
     <path d="M18 40 L14 30" />
     <path d="M30 40 L30 26" />

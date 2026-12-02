@@ -2,8 +2,14 @@
   <title id="title">Treenmun root: huum</title>
   <desc id="description">Two shallow waves above a straight baseline.</desc>
   <g id="word-huum" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="shallow-wave" d="M7.9167 27.4948C15.6458 20.8698 22.2708 20.8698 30 27.4948C37.7292 34.1198 44.3542 34.1198 52.0833 27.4948" />
-    <path data-radical="shallow-wave" d="M7.9167 43.5052C15.6458 36.8802 22.2708 36.8802 30 43.5052C37.7292 50.1302 44.3542 50.1302 52.0833 43.5052" />
-    <path data-radical="baseline" d="M3.5 57.474H56.5" />
+    <g transform="translate(-0.11363636 -12.656715) scale(1.0037879)" stroke-width="2.98868">
+      <path d="M8 40C15.7 33.4 22.3 33.4 30 40C37.7 46.6 44.3 46.6 52 40" />
+    </g>
+    <g transform="translate(-0.11363636 3.3536848) scale(1.0037879)" stroke-width="2.98868">
+      <path d="M8 40C15.7 33.4 22.3 33.4 30 40C37.7 46.6 44.3 46.6 52 40" />
+    </g>
+    <g transform="translate(-0.11363636 17.322485) scale(1.0037879)" stroke-width="2.98868">
+      <path d="M3.6 40H56.4" />
+    </g>
   </g>
 </svg>

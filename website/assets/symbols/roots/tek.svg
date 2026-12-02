@@ -2,7 +2,9 @@
   <title id="title">Treenmun root: tek</title>
   <desc id="description">A right-pointing chevron faces three detached rays.</desc>
   <g id="word-tek" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="joining-chevron" d="M3.5 14.5707 28.9293 40 3.5 65.4293" />
+    <g transform="translate(-18.461668 -6.2350909) scale(1.1558773)" stroke-width="2.59543">
+      <path d="M19 18 41 40 19 62" />
+    </g>
     <path d="M33.0783 27.9545 45.7929 15.2399M37.7626 40H56.5M33.0783 52.0455 45.7929 64.7601" />
   </g>
 </svg>

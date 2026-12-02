@@ -1,564 +1,421 @@
 {
   "rang": {
-    "uses": [
-      {
-        "radical": "arch",
-        "transform": "translate(0 24)"
-      }
-    ],
-    "dots": [
-      [
-        64,
-        24
-      ]
-    ],
-    "note": "Keeps the upper arc with a detached centered dot above; the arc is shared with the setting and auditory-modality signs."
+    "note": "Keeps the upper arc with a detached centered dot above; the arc is shared with the setting and auditory-modality signs.",
+    "uses": [{"radical": "arch", "transform": "translate(-6.1363421 -1.6817655) scale(1.2045447)", "stroke_scale": 1.2045447}],
+    "dots": [[30.0, 22.25]]
   },
   "shen": {
-    "uses": [
-      {
-        "radical": "arch",
-        "transform": "translate(0 -24) rotate(180 64 64)"
-      }
-    ],
-    "dots": [
-      [
-        64,
-        104
-      ]
-    ],
-    "note": "A precise vertical reflection of rang, keeping the lower arc and the dot below."
+    "note": "A precise vertical reflection of rang, keeping the lower arc and the dot below.",
+    "uses": [{"radical": "arch", "transform": "translate(66.136342 81.681765) rotate(180) scale(1.2045447)", "stroke_scale": 1.2045447}],
+    "dots": [[30.0, 57.75]]
   },
   "tsen": {
+    "note": "Keeps two separate flowing strokes; both reuse the identical wave at fixed vertical spacing.",
     "uses": [
-      {
-        "radical": "wave",
-        "transform": "translate(0 -16)"
-      },
-      {
-        "radical": "wave",
-        "transform": "translate(0 16)"
-      }
-    ],
-    "note": "Keeps two separate flowing strokes; both reuse the identical wave at fixed vertical spacing."
+      {"radical": "wave", "transform": "translate(-6.1363636 -18.781818) scale(1.2045455)", "stroke_scale": 1.2045455},
+      {"radical": "wave", "transform": "translate(-6.1363636 2.4181818) scale(1.2045455)", "stroke_scale": 1.2045455}
+    ]
   },
   "tok": {
-    "uses": [
-      {
-        "radical": "wave"
-      }
-    ],
-    "paths": [
-      "M24 104 L104 24"
-    ],
-    "note": "Keeps a wave crossed by an ascending stroke; straightens the crossing to exactly 45 degrees."
+    "note": "Keeps a wave crossed by an ascending stroke; straightens the crossing to exactly 45 degrees.",
+    "uses": [{"radical": "wave", "transform": "translate(-6.1363636 -8.1818182) scale(1.2045455)", "stroke_scale": 1.2045455}],
+    "paths": ["M3.5 66.5 56.5 13.5"]
   },
   "zum": {
-    "uses": [
-      {
-        "radical": "small-ring",
-        "transform": "translate(-32 36)"
-      }
-    ],
-    "paths": [
-      "M44 28 C76 28 104 44 104 64 S76 100 44 100"
-    ],
-    "note": "Keeps the right-facing hook and its small loop at the lower left, not the earlier invented loop-and-tail glyph."
+    "note": "Keeps the right-facing hook and its small loop at the lower left, not the earlier invented loop-and-tail glyph.",
+    "uses": [{"radical": "small-ring", "transform": "translate(-23.344222 13.041045) scale(1.1471883)", "stroke_scale": 1.1471883}],
+    "paths": ["M18.6429 13.5C38.8333 13.5 56.5 23.5952 56.5 36.2143C56.5 48.8333 38.8333 58.9286 18.6429 58.9286"]
   },
   "len": {
-    "uses": [
-      {
-        "radical": "flow"
-      }
-    ],
-    "note": "Keeps the single S-shaped movement stroke; makes the two turns rotationally balanced."
+    "note": "Keeps the single S-shaped movement stroke; makes the two turns rotationally balanced.",
+    "uses": [{"radical": "flow", "transform": "translate(-6.1363636 -8.1818182) scale(1.2045455)", "stroke_scale": 1.2045455}]
   },
   "saam": {
-    "uses": [
-      {
-        "radical": "bowl"
-      }
-    ],
-    "paths": [
-      "M24 24 V48 M104 24 V48"
-    ],
-    "dots": [
-      [
-        64,
-        48
-      ]
-    ],
-    "note": "Keeps the tall receiving vessel with an internal dot; straight upper sides and a symmetric lower bowl."
+    "note": "Keeps the tall receiving vessel with an internal dot; straight upper sides and a symmetric lower bowl.",
+    "uses": [{"radical": "bowl", "transform": "translate(-6.1363636 -0.23181818) scale(1.2045455)", "stroke_scale": 1.2045455}],
+    "paths": ["M3.5 13.5V29.4M56.5 13.5V29.4"],
+    "dots": [[30.0, 29.4]]
   },
   "mun": {
-    "paths": [
-      "M40 104 H64 C88 104 104 88 104 64 C104 40 88 24 64 24 C40 24 24 40 24 64 C24 80 40 88 56 88 L72 72"
-    ],
-    "note": "Revised after the reading test: a single open coil with a short 45-degree inward finish, removing the tight inner turns."
+    "note": "Revised after the reading test: a single open coil with a short 45-degree inward finish, removing the tight inner turns.",
+    "paths": ["M14.1 66.5H30C45.9 66.5 56.5 55.9 56.5 40C56.5 24.1 45.9 13.5 30 13.5C14.1 13.5 3.5 24.1 3.5 40C3.5 50.6 14.1 55.9 24.7 55.9L35.3 45.3"]
   },
-  "treen": {"paths": ["M3.5 34.7C3.5 25.9187 15.3645 18.8 30 18.8C44.6355 18.8 56.5 25.9187 56.5 34.7", "M14.1 50.6C14.1 56.4542 21.2187 61.2 30 61.2C38.7813 61.2 45.9 56.4542 45.9 50.6", "M30 8.2V29.4M30 66.5V71.8"], "transform": "translate(0 0)", "note": "Wide upper eye arc, narrower lower arc, and separate centered vertical ticks above and below."},
-  "kren": {
+  "treen": {
+    "note": "Wide upper eye arc, narrower lower arc, and separate centered vertical ticks above and below.",
     "uses": [
-      {
-        "radical": "support"
-      }
+      {"radical": "eye-upper", "transform": "translate(-6.136338 -21.431763) scale(1.2045446)", "stroke_scale": 1.2045446},
+      {"radical": "eye-small-lower", "transform": "translate(-6.1363262 7.7182295) scale(1.2045442)", "stroke_scale": 1.2045442}
     ],
-    "dots": [
-      [
-        64,
-        16
-      ]
-    ],
-    "note": "Revised after the reading test: a narrower crossbar and shorter 45-degree supports, keeping the centered conditioning dot."
+    "paths": ["M30 8.2V29.4M30 66.5V71.8"]
+  },
+  "kren": {
+    "note": "Revised after the reading test: a narrower crossbar and shorter 45-degree supports, keeping the centered conditioning dot.",
+    "uses": [{"radical": "support", "transform": "translate(-6.1363636 -1.6818182) scale(1.2045455)", "stroke_scale": 1.2045455}],
+    "dots": [[30.0, 27.55]]
   },
   "mok": {
-    "uses": [
-      {
-        "radical": "bowl"
-      }
-    ],
-    "paths": [
-      "M48 56 H80"
-    ],
-    "note": "Keeps the bowl-shaped mouth and a short interior horizontal stroke; reuses the same lower vessel curve as saam and lum."
+    "note": "Keeps the bowl-shaped mouth and a short interior horizontal stroke; reuses the same lower vessel curve as saam and lum.",
+    "uses": [{"radical": "bowl", "transform": "translate(-6.1363636 -8.1818182) scale(1.2045455)", "stroke_scale": 1.2045455}],
+    "paths": ["M19.4 26.75H40.6"]
   },
   "lum": {
+    "note": "Keeps a compact flowing stroke above the same symmetric vessel curve used for mok and saam.",
     "uses": [
-      {
-        "radical": "bowl"
-      },
-      {
-        "radical": "pour"
-      }
-    ],
-    "note": "Keeps a compact flowing stroke above the same symmetric vessel curve used for mok and saam."
+      {"radical": "bowl", "transform": "translate(-6.1363636 2.4181818) scale(1.2045455)", "stroke_scale": 1.2045455},
+      {"radical": "pour", "transform": "translate(-6.1363636 -26.731818) scale(1.2045455)", "stroke_scale": 1.2045455}
+    ]
   },
   "num": {
-    "uses": [
-      {
-        "radical": "arch",
-        "transform": "translate(0 -24) rotate(180 64 64)"
-      }
-    ],
-    "paths": [
-      "M36 68 L20 84 M92 68 L108 84 M64 80 V104"
-    ],
-    "note": "Keeps the closed lower eyelid with three downward lashes; mirrors the outer lashes and makes them 45 degrees."
+    "note": "Keeps the closed lower eyelid with three downward lashes; mirrors the outer lashes and makes them 45 degrees.",
+    "uses": [{"radical": "arch", "transform": "translate(62.851209 76.574341) rotate(180) scale(1.0950403)", "stroke_scale": 1.0950403}],
+    "paths": ["M13.1364 37.5909 3.5 47.2273M46.8636 37.5909 56.5 47.2273M30 44.8182V59.2727"]
   },
   "pas": {
+    "note": "Keeps the open gaps at both ends of the eye and the centered dot; the two eyelids are exact reflections.",
     "uses": [
-      {
-        "radical": "eye-upper"
-      },
-      {
-        "radical": "eye-upper",
-        "transform": "rotate(180 64 64)"
-      }
+      {"radical": "eye-upper", "transform": "translate(-6.136338 -21.431763) scale(1.2045446)", "stroke_scale": 1.2045446},
+      {"radical": "eye-upper", "transform": "translate(66.136338 101.43176) rotate(180) scale(1.2045446)", "stroke_scale": 1.2045446}
     ],
-    "dots": [
-      [
-        64,
-        64
-      ]
-    ],
-    "note": "Keeps the open gaps at both ends of the eye and the centered dot; the two eyelids are exact reflections."
+    "dots": [[30.0, 40.0]]
   },
   "sot": {
-    "uses": [
-      {
-        "radical": "arch",
-        "transform": "rotate(90 64 64)"
-      }
-    ],
-    "dots": [
-      [
-        80,
-        64
-      ]
-    ],
-    "note": "Revised after the reading test: the enlarged dot sits inside the right-facing arc, shifted slightly left from the first revision."
+    "note": "Revised after the reading test: the enlarged dot sits inside the right-facing arc, shifted slightly left from the first revision.",
+    "uses": [{"radical": "arch", "transform": "translate(96.363605 -9.7727146) rotate(90) scale(1.6590905)", "stroke_scale": 1.6590905}],
+    "dots": [[26.35, 40.0]]
   },
   "vak": {
-    "uses": [
-      {
-        "radical": "speech-wedge"
-      }
-    ],
-    "paths": [
-      "M88 40 L104 24 M88 64 H112 M88 88 L104 104"
-    ],
-    "note": "Keeps the left-facing open mouth and three separate rightward sound rays; makes all straight segments axial or 45 degrees."
+    "note": "Keeps the left-facing open mouth and three separate rightward sound rays; makes all straight segments axial or 45 degrees.",
+    "uses": [{"radical": "speech-wedge", "transform": "translate(-21.329545 -12.272727) scale(1.3068182)", "stroke_scale": 1.3068182}],
+    "paths": ["M39.25 22.75 50.75 11.25M39.25 40H56.5M39.25 57.25 50.75 68.75"]
   },
   "kon": {
+    "note": "Keeps the two offset opposing chevrons without joining their tips; makes the pair rotationally symmetric with 45-degree strokes.",
     "uses": [
-      {
-        "radical": "joining-chevron"
-      },
-      {
-        "radical": "joining-chevron",
-        "transform": "rotate(180 64 64)"
-      }
-    ],
-    "note": "Keeps the two offset opposing chevrons without joining their tips; makes the pair rotationally symmetric with 45-degree strokes."
+      {"radical": "joining-chevron", "transform": "translate(-19.386364 -2.8818182) scale(1.2045455)", "stroke_scale": 1.2045455},
+      {"radical": "joining-chevron", "transform": "translate(79.386364 82.881818) rotate(180) scale(1.2045455)", "stroke_scale": 1.2045455}
+    ]
   },
   "sel": {
-    "uses": [
-      {
-        "radical": "small-ring",
-        "transform": "translate(28 -32)"
-      }
-    ],
-    "paths": [
-      "M24 104 C24 64 48 32 80 32"
-    ],
-    "note": "Keeps the rising curved reach ending in a closed upper-right loop; shares the small loop with zum."
+    "note": "Keeps the rising curved reach ending in a closed upper-right loop; shares the small loop with zum.",
+    "uses": [{"radical": "small-ring", "transform": "translate(12.413622 -28.056838) scale(1.2045459)", "stroke_scale": 1.2045459}],
+    "paths": ["M3.5 67.825C3.5 41.325 19.4 20.125 40.6 20.125"]
   },
   "drek": {
-    "paths": [
-      "M88 16 L56 48 H88 L40 96 H72 L56 112"
-    ],
-    "note": "Keeps the tall jagged stroke and its two sharp reversals; snaps all segments to horizontal or 45 degrees."
+    "note": "Keeps the tall jagged stroke and its two sharp reversals; snaps all segments to horizontal or 45 degrees.",
+    "paths": ["M48.25 3.5 23.9167 27.8333H48.25L11.75 64.3333H36.0833L23.9167 76.5"]
   },
   "suun": {
-    "uses": [
-      {
-        "radical": "bowl"
-      }
-    ],
-    "paths": [
-      "M24 48 L8 32 M104 48 L120 32"
-    ],
-    "note": "Open bowl with two short 45-degree release strokes extending outward and upward from its upper ends; no dot."
+    "note": "Open bowl with two short 45-degree release strokes extending outward and upward from its upper ends; no dot.",
+    "uses": [{"radical": "bowl", "transform": "translate(4.1883 9.3701112) scale(0.86039)", "stroke_scale": 0.86039}],
+    "paths": ["M11.0714 30.5357 3.5 22.9643M48.9286 30.5357 56.5 22.9643"]
   },
   "hat": {
-    "paths": [
-      "M24 48 L64 88 L104 48"
-    ],
-    "dots": [
-      [
-        64,
-        24
-      ]
-    ],
-    "note": "Takes the former suun glyph unchanged: an open V with a centered dot above, suggesting reception of an influence."
+    "note": "Takes the former suun glyph unchanged: an open V with a centered dot above, suggesting reception of an influence.",
+    "paths": ["M3.5 33.25 30 59.75 56.5 33.25"],
+    "dots": [[30.0, 22.25]]
   },
   "muul": {
-    "paths": [
-      "M24 80 L64 40 L104 80"
-    ],
-    "dots": [
-      [
-        64,
-        104
-      ]
-    ],
-    "note": "Vertical reflection of the entire hat glyph: a pointed peak with a centered dot below, suggesting a source of influence."
+    "note": "Vertical reflection of the entire hat glyph: a pointed peak with a centered dot below, suggesting a source of influence.",
+    "paths": ["M3.5 46.75 30 20.25 56.5 46.75"],
+    "dots": [[30.0, 57.75]]
   },
   "tram": {
+    "note": "The len movement curve above the support radical: supported movement.",
     "uses": [
-      {
-        "radical": "flow",
-        "transform": "translate(28.8 12.8) scale(0.55)"
-      },
-      {
-        "radical": "support",
-        "transform": "translate(0 14)"
-      }
-    ],
-    "note": "The len movement curve above the support radical: supported movement."
+      {"radical": "flow", "transform": "translate(10.125 2.9) scale(0.6625)", "stroke_scale": 0.6625},
+      {"radical": "support", "transform": "translate(-6.1363636 9.0431818) scale(1.2045455)", "stroke_scale": 1.2045455}
+    ]
   },
   "lang": {
-    "uses": [
-      {
-        "radical": "speech-wedge",
-        "transform": "translate(24.4 6.4) scale(0.9)"
-      }
-    ],
-    "paths": [
-      "M50 26 L62 38 M50 102 L62 90"
-    ],
-    "note": "Left-pointing speech wedge with two detached 45-degree strokes on its left side, mirrored above and below."
+    "note": "Left-pointing speech wedge with two detached 45-degree strokes on its left side, mirrored above and below.",
+    "uses": [{"radical": "speech-wedge", "transform": "translate(-17.153067 -22.870773) scale(1.5717693)", "stroke_scale": 1.5717693}],
+    "paths": ["M16.5526 3.5 28.0789 15.0263M16.5526 76.5 28.0789 64.9737"]
   },
-
   "nim": {
+    "note": "Three detached rays rise above a baseline.",
     "uses": [
-      {
-        "radical": "three-rays"
-      },
-      {
-        "radical": "baseline"
-      }
-    ],
-    "note": "Three detached rays rise above a baseline."
+      {"radical": "three-rays", "transform": "translate(-0.11370773 -4.6515898) scale(1.0037903)", "stroke_scale": 1.0037903},
+      {"radical": "baseline", "transform": "translate(-0.11363636 8.7651848) scale(1.0037879)", "stroke_scale": 1.0037879}
+    ]
   },
   "duuk": {
-    "paths": [
-      "M24 44 H104 M24 64 H104 M24 84 H104",
-      "M78 26 C78 56 66 76 38 102"
-    ],
-    "note": "Three parallel bars crossed by a stroke that bends from the upper right to the lower left."
+    "note": "Three parallel bars crossed by a stroke that bends from the upper right to the lower left.",
+    "paths": ["M3.5 26.75H56.5M3.5 40H56.5M3.5 53.25H56.5", "M39.275 14.825C39.275 34.7 31.325 47.95 12.775 65.175"]
   },
   "hep": {
+    "note": "An open ring rests above the support crossbar and its two sloping feet.",
     "uses": [
-      {
-        "radical": "small-ring",
-        "transform": "translate(0 -26)"
-      },
-      {
-        "radical": "support",
-        "transform": "translate(0 14)"
-      }
-    ],
-    "note": "An open ring rests above the support crossbar and its two sloping feet."
+      {"radical": "small-ring", "transform": "translate(-6.1363782 -20.631838) scale(1.2045459)", "stroke_scale": 1.2045459},
+      {"radical": "support", "transform": "translate(-6.1363636 4.2681818) scale(1.2045455)", "stroke_scale": 1.2045455}
+    ]
   },
   "pel": {
-    "uses": [
-      {
-        "radical": "joining-chevron",
-        "transform": "translate(10 26) scale(1.15 .95) translate(-24 -32)"
-      },
-      {
-        "radical": "stem-fork",
-        "transform": "translate(72 26) scale(.8846153846 1.3571428571) translate(-38 -26)"
-      }
-    ],
-    "note": "A right-pointing chevron followed by a Y-shaped fork of equal width and height."
+    "note": "A right-pointing chevron followed by a Y-shaped fork of equal width and height.",
+    "paths": ["M3.5 21 26.5 40 3.5 59", "M33.5 21 45 34.5714 56.5 21M45 34.5714V59"]
   },
   "gem": {
+    "note": "Three rays above a rounded arch with short descending sides.",
     "uses": [
-      {
-        "radical": "three-rays"
-      },
-      {
-        "radical": "arch",
-        "transform": "translate(0 28)"
-      }
+      {"radical": "three-rays", "transform": "translate(-6.1363636 -28.056818) scale(1.2045455)", "stroke_scale": 1.2045455},
+      {"radical": "arch", "transform": "translate(-6.1363421 -2.8817655) scale(1.2045447)", "stroke_scale": 1.2045447}
     ],
-    "paths": [
-      "M24 92 V102 M104 92 V102"
-    ],
-    "note": "Three rays above a rounded arch with short descending sides."
+    "paths": ["M3.5 58.55V65.175M56.5 58.55V65.175"]
   },
   "dap": {
+    "note": "A horizontal bar above a rounded arch with descending sides.",
     "uses": [
-      {
-        "radical": "baseline",
-        "transform": "translate(0 -76)"
-      },
-      {
-        "radical": "arch",
-        "transform": "translate(0 22)"
-      }
+      {"radical": "baseline", "transform": "translate(-0.11363636 -20.109815) scale(1.0037879)", "stroke_scale": 1.0037879},
+      {"radical": "arch", "transform": "translate(-0.11358958 -0.068101303) scale(1.0037863)", "stroke_scale": 1.0037863}
     ],
-    "paths": [
-      "M24 86 V102 M104 86 V102"
-    ],
-    "note": "A horizontal bar above a rounded arch with descending sides."
+    "paths": ["M7.9167 51.125V59.9583M52.0833 51.125V59.9583"]
   },
   "rin": {
+    "note": "A tall open vessel encloses a pointed peak and a detached dot.",
     "uses": [
-      {
-        "radical": "bowl",
-        "transform": "translate(0 -2)"
-      },
-      {
-        "radical": "paired-stems"
-      }
+      {"radical": "bowl", "transform": "translate(-6.1363636 -1.5568182) scale(1.2045455)", "stroke_scale": 1.2045455},
+      {"radical": "paired-stems", "transform": "translate(-12.4 -2.4) scale(0.6625)", "stroke_scale": 0.6625}
     ],
-    "paths": [
-      "M42 69 L64 32 L86 69"
-    ],
-    "dots": [
-      [
-        64,
-        76
-      ]
-    ],
-    "note": "A tall open vessel encloses a pointed peak and a detached dot."
+    "paths": ["M15.425 43.3125 30 18.8 44.575 43.3125"],
+    "dots": [[30.0, 47.95]]
   },
   "dom": {
+    "note": "A top-right corner encloses a short bar above a ring.",
     "uses": [
-      {
-        "radical": "borrowing-corner",
-        "transform": "translate(124.8 3.2) scale(-.95 .95)"
-      },
-      {
-        "radical": "small-ring",
-        "transform": "translate(0 10)"
-      }
+      {"radical": "borrowing-corner", "transform": "translate(66.136364 -8.1818182) scale(-1 1) scale(1.2045455)", "stroke_scale": 1.2045455},
+      {"radical": "small-ring", "transform": "translate(-8.0381935 -3.743907) scale(1.2679398)", "stroke_scale": 1.2679398}
     ],
-    "paths": [
-      "M50 44 H78"
-    ],
-    "note": "A top-right corner encloses a short bar above a ring."
+    "paths": ["M20.2368 26.0526H39.7632"]
   },
   "huum": {
+    "note": "Two shallow waves above a straight baseline.",
     "uses": [
-      {
-        "radical": "shallow-wave",
-        "transform": "translate(0 -29)"
-      },
-      {
-        "radical": "shallow-wave",
-        "transform": "translate(0 0)"
-      },
-      {
-        "radical": "baseline"
-      }
-    ],
-    "note": "Two shallow waves above a straight baseline."
+      {"radical": "shallow-wave", "transform": "translate(-0.11363636 -12.656715) scale(1.0037879)", "stroke_scale": 1.0037879},
+      {"radical": "shallow-wave", "transform": "translate(-0.11363636 3.3536848) scale(1.0037879)", "stroke_scale": 1.0037879},
+      {"radical": "baseline", "transform": "translate(-0.11363636 17.322485) scale(1.0037879)", "stroke_scale": 1.0037879}
+    ]
   },
   "ves": {
+    "note": "Five detached rays fan out above an open ring.",
     "uses": [
-      {
-        "radical": "three-rays"
-      },
-      {
-        "radical": "small-ring",
-        "transform": "translate(-32 -12) scale(1.5)"
-      }
+      {"radical": "three-rays", "transform": "translate(-1.4229289 -19.179855) scale(1.047431)", "stroke_scale": 1.047431},
+      {"radical": "small-ring", "transform": "translate(-17.13442 -11.324153) scale(1.5711473)", "stroke_scale": 1.5711473}
     ],
-    "paths": [
-      "M18 54 L32 61 M110 54 L96 61"
-    ],
-    "note": "Five detached rays fan out above an open ring."
+    "paths": ["M3.5 34.2391 11.5652 38.2717M56.5 34.2391 48.4348 38.2717"]
   },
   "zim": {
+    "note": "A tall open vessel surrounds a smaller top-right corner.",
     "uses": [
-      {
-        "radical": "bowl",
-        "transform": "translate(0 -2)"
-      },
-      {
-        "radical": "borrowing-corner",
-        "transform": "translate(90 28) scale(-.48 .48)"
-      },
-      {
-        "radical": "paired-stems"
-      }
-    ],
-    "note": "A tall open vessel surrounds a smaller top-right corner."
+      {"radical": "bowl", "transform": "translate(-6.1363636 -1.5568182) scale(1.2045455)", "stroke_scale": 1.2045455},
+      {"radical": "borrowing-corner", "transform": "translate(44.218455 13.374727) scale(-1 1) scale(0.57818182)", "stroke_scale": 0.57818182},
+      {"radical": "paired-stems", "transform": "translate(-12.4 -2.4) scale(0.6625)", "stroke_scale": 0.6625}
+    ]
   },
   "tiik": {
+    "note": "A shallow wave between two facing rounded arcs.",
     "uses": [
-      {
-        "radical": "eye-upper",
-        "transform": "translate(0 -6)"
-      },
-      {
-        "radical": "eye-upper",
-        "transform": "translate(128 134) rotate(180)"
-      },
-      {
-        "radical": "shallow-wave",
-        "transform": "translate(16 16) scale(.75)"
-      }
-    ],
-    "note": "A shallow wave between two facing rounded arcs."
+      {"radical": "eye-upper", "transform": "translate(-6.136338 -25.406763) scale(1.2045446)", "stroke_scale": 1.2045446},
+      {"radical": "eye-upper", "transform": "translate(66.136338 105.40676) rotate(180) scale(1.2045446)", "stroke_scale": 1.2045446},
+      {"radical": "shallow-wave", "transform": "translate(2.8977668 3.8636891) scale(0.90340777)", "stroke_scale": 0.90340777}
+    ]
   },
   "tek": {
-    "uses": [
-      {
-        "radical": "joining-chevron",
-        "transform": "translate(2 -4.4) scale(.95)"
-      }
-    ],
-    "paths": [
-      "M69 46 L88 27 M76 64 H104 M69 82 L88 101"
-    ],
-    "note": "A right-pointing chevron faces three detached rays."
+    "note": "A right-pointing chevron faces three detached rays.",
+    "uses": [{"radical": "joining-chevron", "transform": "translate(-18.461668 -6.2350909) scale(1.1558773)", "stroke_scale": 1.1558773}],
+    "paths": ["M33.0783 27.9545 45.7929 15.2399M37.7626 40H56.5M33.0783 52.0455 45.7929 64.7601"]
   },
   "mol": {
+    "note": "A right-pointing chevron faces a dot above a baseline.",
     "uses": [
-      {
-        "radical": "joining-chevron",
-        "transform": "translate(18 2) scale(.75)"
-      },
-      {
-        "radical": "baseline"
-      }
+      {"radical": "joining-chevron", "transform": "translate(0.23772273 5.4696636) scale(0.75284091)", "stroke_scale": 0.75284091},
+      {"radical": "baseline", "transform": "translate(-0.11363636 20.827685) scale(1.0037879)", "stroke_scale": 1.0037879}
     ],
-    "dots": [
-      [
-        90,
-        56
-      ]
-    ],
-    "note": "A right-pointing chevron faces a dot above a baseline."
+    "dots": [[44.3542, 35.5833]]
   },
   "lom": {
+    "note": "A left-pointing chevron faces a dot above a baseline; horizontal reflection of mol.",
     "uses": [
-      {
-        "radical": "joining-chevron",
-        "transform": "translate(110 2) scale(-.75 .75)"
-      },
-      {
-        "radical": "baseline"
-      }
+      {"radical": "joining-chevron", "transform": "translate(59.762277 5.4696636) scale(-1 1) scale(0.75284091)", "stroke_scale": 0.75284091},
+      {"radical": "baseline", "transform": "translate(-0.11363636 20.827685) scale(1.0037879)", "stroke_scale": 1.0037879}
     ],
-    "dots": [
-      [
-        38,
-        56
-      ]
-    ],
-    "note": "A left-pointing chevron faces a dot above a baseline; horizontal reflection of mol."
+    "dots": [[15.6458, 35.5833]]
   },
   "sul": {
+    "note": "An open diamond surrounds a central ring.",
     "uses": [
-      {
-        "radical": "open-diamond"
-      },
-      {
-        "radical": "small-ring"
-      }
-    ],
-    "note": "An open diamond surrounds a central ring."
+      {"radical": "open-diamond", "transform": "translate(-9.0663336 -12.088445) scale(1.3022111)", "stroke_scale": 1.3022111},
+      {"radical": "small-ring", "transform": "translate(-9.0663721 -12.088496) scale(1.3022124)", "stroke_scale": 1.3022124}
+    ]
   },
   "nek": {
+    "note": "An upright fork stands just above a detached baseline.",
     "uses": [
-      {
-        "radical": "stem-fork"
-      },
-      {
-        "radical": "baseline"
-      }
-    ],
-    "note": "An upright fork stands just above a detached baseline."
+      {"radical": "stem-fork", "transform": "translate(-0.11362327 -4.6515065) scale(1.0037874)", "stroke_scale": 1.0037874},
+      {"radical": "baseline", "transform": "translate(-0.11363636 19.806785) scale(1.0037879)", "stroke_scale": 1.0037879}
+    ]
   },
   "gos": {
-    "uses": [
-      {
-        "radical": "open-diamond"
-      }
-    ],
-    "dots": [
-      [
-        64,
-        64
-      ]
-    ],
-    "note": "An open diamond surrounds a centered dot."
+    "note": "An open diamond surrounds a centered dot.",
+    "uses": [{"radical": "open-diamond", "transform": "translate(-9.0663336 -12.088445) scale(1.3022111)", "stroke_scale": 1.3022111}],
+    "dots": [[30.0, 40.0]]
   },
-  "yum": {"sound": "yum", "meaning": "attentive support", "uses": [{"radical": "grouping-parenthesis", "transform": "translate(-8 0) translate(0 10) scale(0.46875)"}, {"radical": "grouping-parenthesis", "transform": "translate(68 0) scale(-1 1) translate(0 10) scale(0.46875)"}, {"radical": "small-ring", "transform": "translate(0 10) scale(0.46875)"}], "dots": [], "note": "A point is held between two enclosing curves.", "transform": "translate(0 0)"},
-  "pun": {"sound": "pun", "meaning": "again, anew, cycle, repeat", "uses": [], "paths": ["M36 20 C20 12 8 29 14 43 C20 59 42 61 50 46 C56 35 50 23 40 20", "M40 20 L48 17 M40 20 L44 28"], "dots": [], "note": "A nearly closed loop with a directional arrowhead suggests a path returning around to its beginning.", "transform": "translate(0 0)"},
-  "chuk": {"sound": "chuk", "meaning": "bring together", "uses": [{"radical": "joining-chevron", "transform": "translate(10 -2) translate(0 10) scale(0.46875)"}, {"radical": "joining-chevron", "transform": "translate(50 82) rotate(180) translate(0 10) scale(0.46875)"}], "dots": [[30, 40]], "note": "Two inward movements converge around a central point.", "transform": "translate(0 0)"},
-  "vad": {"sound": "vad", "meaning": "unfold, develop", "uses": [{"radical": "bowl"}, {"radical": "three-rays", "transform": "translate(0 -22)"}], "note": "A vessel opens beneath three rising lines, with a clear gap between the lines and the arch."},
-  "zer": {"sound": "zer", "meaning": "precipitation in any form, including rain, snow, hail and sleet", "uses": [{"radical": "shallow-wave", "transform": "translate(0 -12) translate(0 10) scale(0.46875)"}], "paths": ["M18 40 L14 50", "M30 40 L30 54", "M42 40 L46 50"], "note": "A low cloudlike wave releases three falling strokes.", "transform": "translate(0 0)"},
-  "gang": {"sound": "gang", "meaning": "water", "uses": [{"radical": "shallow-wave", "transform": "translate(0 92) scale(1 -1) translate(0 10) scale(0.46875)"}], "paths": ["M18 40 L14 30", "M30 40 L30 26", "M42 40 L46 30"], "dots": [], "note": "A vertically reversed rain sign: three strokes rise from a wave.", "transform": "translate(0 0)"},
-  "lun": {"sound": "lun", "meaning": "day", "uses": [{"radical": "arch", "transform": "translate(0 30)"}, {"radical": "short-stem", "transform": "translate(0 -8)"}, {"radical": "baseline"}], "paths": [], "dots": [], "note": "A short rising stroke above an open arch and a straight horizon marks the arrival of day."},
-  "ter": {"sound": "ter", "meaning": "earth, land, ground", "uses": [{"radical": "double-arch"}, {"radical": "short-stem", "transform": "translate(0 -16)"}], "paths": ["M16 102 H112"], "dots": [], "note": "A short vertical marker rises above two nested land contours."},
-  "sool": {"sound": "sool", "meaning": "sun", "uses": [], "paths": ["M64 46 A18 18 0 0 1 64 82 A18 18 0 0 1 64 46 Z", "M64 18 V30", "M64 98 V110", "M18 64 H30", "M98 64 H110", "M31 31 L40 40", "M88 88 L97 97", "M97 31 L88 40", "M40 88 L31 97"], "dots": [], "note": "A clear circular sun radiates eight short rays in the cardinal and diagonal directions."},
-  "steel": {"sound": "steel", "meaning": "star", "uses": [], "paths": ["M64 20 V108", "M20 64 H108", "M32 32 L96 96", "M96 32 L32 96"], "dots": [[64, 64]], "note": "Four balanced crossing rays meet at a centered point to form a star."},
-  "vek": {"sound": "vek", "meaning": "retain an experience", "uses": [{"radical": "speech-wedge"}, {"radical": "speech-wedge", "transform": "translate(128 0) scale(-1 1)"}], "note": "Opposed speech wedges frame a shared space."},
-
-  "sid": {"sound": "sid", "meaning": "potential growth", "uses": [{"radical": "small-ring"}, {"radical": "bowl", "transform": "translate(0 12)"}], "note": "A small enclosed seed above an open vessel."},
-  "shech": {"sound": "shech", "meaning": "expressed or exchanged", "uses": [{"radical": "eye-upper"}, {"radical": "small-ring", "transform": "translate(0 12)"}], "note": "An attentive arc looks toward a retained point."},
-  "jaan": {"meaning": "meditation, contemplation", "paths": ["M14 31 Q30 15 46 31", "M14 47 Q30 63 46 47", "M25 39 H35"], "transform": "translate(0 0)"},
-  "kum": {"meaning": "dream", "paths": ["M10 45 Q30 65 50 45", "M16 33 C22 22 31 44 43 26"], "transform": "translate(0 0)"},
-  "luun": {"meaning": "moon", "paths": ["M36 19 C11 16 8 52 28 59 C41 64 49 56 50 48 C33 55 21 32 36 19 Z"], "transform": "translate(0 0)", "proposed": true},
-  "nam": {"meaning": "name, designation", "paths": ["M13 25 H47 V44 H35 L30 50 L25 44 H13 Z", "M23 34.5 H37"], "transform": "translate(0 0)", "proposed": true, "dots": [[30, 60]], "note": "A spoken label is shown as a short stroke inside a speech outline, pointing toward the dot it names."},
-  "noy": {"meaning": "new", "paths": ["M12 55 H42 V29", "M19 48 L36 31"], "transform": "translate(0 0)", "note": "An ascending diagonal inside an open corner."},
-  "sat": {"meaning": "being, existent entity", "paths": ["M30 33 V53", "M18 53 H42"], "transform": "translate(0 0)", "proposed": true, "dots": [[30, 24]]},
-  "voy": {"sound": "voy", "meaning": "night", "uses": [{"radical": "arch", "transform": "translate(0 30)"}, {"radical": "short-stem", "transform": "translate(0 38)"}, {"radical": "baseline"}], "paths": [], "dots": [], "note": "The day sign with its short vertical stroke moved inside the arch."}
+  "yum": {
+    "sound": "yum",
+    "meaning": "attentive support",
+    "note": "A point is held between two enclosing curves.",
+    "uses": [
+      {"radical": "grouping-parenthesis", "transform": "translate(-8 0)"},
+      {"radical": "grouping-parenthesis", "transform": "translate(8 0) scale(-1 1)"},
+      {"radical": "small-ring"}
+    ]
+  },
+  "pun": {
+    "sound": "pun",
+    "meaning": "again, anew, cycle, repeat",
+    "note": "A nearly closed loop with a directional arrowhead suggests a path returning around to its beginning.",
+    "paths": ["M36 20 C20 12 8 29 14 43 C20 59 42 61 50 46 C56 35 50 23 40 20", "M40 20 L48 17 M40 20 L44 28"]
+  },
+  "chuk": {
+    "sound": "chuk",
+    "meaning": "bring together",
+    "note": "Two inward movements converge around a central point.",
+    "uses": [
+      {"radical": "joining-chevron", "transform": "translate(20 10) rotate(180 30 40)"},
+      {"radical": "joining-chevron", "transform": "translate(-20 -10)"}
+    ],
+    "dots": [[30.0, 40.0]]
+  },
+  "vad": {
+    "sound": "vad",
+    "meaning": "unfold, develop",
+    "note": "A vessel opens beneath three rising lines, with a clear gap between the lines and the arch.",
+    "uses": [
+      {"radical": "bowl"},
+      {"radical": "three-rays", "transform": "translate(0 -22)"}
+    ]
+  },
+  "zer": {
+    "sound": "zer",
+    "meaning": "precipitation in any form, including rain, snow, hail and sleet",
+    "note": "A low cloudlike wave releases three falling strokes.",
+    "uses": [{"radical": "shallow-wave", "transform": "translate(0 -12)"}],
+    "paths": ["M18 40 L14 50", "M30 40 L30 54", "M42 40 L46 50"]
+  },
+  "gang": {
+    "sound": "gang",
+    "meaning": "water",
+    "note": "A vertically reversed rain sign: three strokes rise from a wave.",
+    "uses": [{"radical": "shallow-wave", "transform": "translate(0 92) scale(1 -1)"}],
+    "paths": ["M18 40 L14 30", "M30 40 L30 26", "M42 40 L46 30"]
+  },
+  "lun": {
+    "sound": "lun",
+    "meaning": "day",
+    "uses": [
+      {"radical": "horizon-arch", "transform": "translate(0 30)"},
+      {"radical": "short-stem", "transform": "translate(0 -8)"},
+      {"radical": "baseline", "transform": "translate(64 102) scale(1.818181818) translate(-30 -40)", "stroke_scale": 1.818181818}
+    ],
+    "note": "A short rising stroke above an open arch and a straight horizon marks the arrival of day.",
+    "transform": "translate(0 10) scale(0.46875)",
+    "unit_scale": 0.46875
+  },
+  "ter": {
+    "sound": "ter",
+    "meaning": "earth, land, ground",
+    "uses": [
+      {"radical": "double-arch"},
+      {"radical": "short-stem", "transform": "translate(0 -16)"},
+      {"radical": "baseline", "transform": "translate(64 102) scale(1.818181818) translate(-30 -40)", "stroke_scale": 1.818181818}
+    ],
+    "note": "A short vertical marker rises above two nested land contours.",
+    "transform": "translate(0 10) scale(0.46875)",
+    "unit_scale": 0.46875
+  },
+  "sool": {
+    "sound": "sool",
+    "meaning": "sun",
+    "paths": ["M64 46 A18 18 0 0 1 64 82 A18 18 0 0 1 64 46 Z", "M64 18 V30", "M64 98 V110", "M18 64 H30", "M98 64 H110", "M31 31 L40 40", "M88 88 L97 97", "M97 31 L88 40", "M40 88 L31 97"],
+    "note": "A clear circular sun radiates eight short rays in the cardinal and diagonal directions.",
+    "transform": "translate(0 10) scale(0.46875)",
+    "unit_scale": 0.46875
+  },
+  "steel": {
+    "sound": "steel",
+    "meaning": "star",
+    "paths": ["M64 20 V108", "M20 64 H108", "M32 32 L96 96", "M96 32 L32 96"],
+    "dots": [[64, 64]],
+    "note": "Four balanced crossing rays meet at a centered point to form a star.",
+    "transform": "translate(0 10) scale(0.46875)",
+    "unit_scale": 0.46875
+  },
+  "vek": {
+    "sound": "vek",
+    "meaning": "retain an experience",
+    "note": "Opposed speech wedges frame a shared space.",
+    "uses": [
+      {"radical": "speech-wedge"},
+      {"radical": "speech-wedge", "transform": "translate(60 0) scale(-1 1)"}
+    ]
+  },
+  "siid": {
+    "sound": "siid",
+    "meaning": "potential growth",
+    "note": "A small enclosed seed above an open vessel.",
+    "uses": [
+      {"radical": "small-ring"},
+      {"radical": "bowl", "transform": "translate(0 12)"}
+    ]
+  },
+  "shech": {
+    "sound": "shech",
+    "meaning": "expressed or exchanged",
+    "note": "An attentive arc looks toward a retained point.",
+    "uses": [
+      {"radical": "eye-upper"},
+      {"radical": "small-ring", "transform": "translate(0 12)"}
+    ]
+  },
+  "jaan": {
+    "meaning": "meditation, contemplation",
+    "paths": ["M14 31 Q30 15 46 31", "M14 47 Q30 63 46 47", "M25 39 H35"]
+  },
+  "kum": {
+    "meaning": "dream",
+    "paths": ["M10 45 Q30 65 50 45", "M16 33 C22 22 31 44 43 26"]
+  },
+  "luun": {
+    "meaning": "moon",
+    "paths": ["M36 19 C11 16 8 52 28 59 C41 64 49 56 50 48 C33 55 21 32 36 19 Z"],
+    "proposed": true
+  },
+  "nam": {
+    "meaning": "name, designation",
+    "paths": ["M13 25 H47 V44 H35 L30 50 L25 44 H13 Z", "M23 34.5 H37"],
+    "proposed": true,
+    "dots": [[30, 60]],
+    "note": "A spoken label is shown as a short stroke inside a speech outline, pointing toward the dot it names."
+  },
+  "noy": {
+    "meaning": "new",
+    "paths": ["M12 55 H42 V29", "M19 48 L36 31"],
+    "note": "An ascending diagonal inside an open corner."
+  },
+  "sat": {
+    "meaning": "being, existent entity",
+    "paths": ["M30 33 V53", "M18 53 H42"],
+    "proposed": true,
+    "dots": [[30, 24]]
+  },
+  "voy": {
+    "sound": "voy",
+    "meaning": "night",
+    "uses": [
+      {"radical": "horizon-arch", "transform": "translate(0 30)"},
+      {"radical": "short-stem", "transform": "translate(0 38)"},
+      {"radical": "baseline", "transform": "translate(64 102) scale(1.818181818) translate(-30 -40)", "stroke_scale": 1.818181818}
+    ],
+    "note": "The day sign with its short vertical stroke moved inside the arch.",
+    "transform": "translate(0 10) scale(0.46875)",
+    "unit_scale": 0.46875
+  }
 }

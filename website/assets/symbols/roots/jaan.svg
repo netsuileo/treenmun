@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: jaan</title>
   <desc id="description">meditation, contemplation</desc>
-  <g id="word-jaan" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)">
+  <g id="word-jaan" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <path d="M14 31 Q30 15 46 31" />
     <path d="M14 47 Q30 63 46 47" />
     <path d="M25 39 H35" />

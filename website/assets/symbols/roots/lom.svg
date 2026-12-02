@@ -2,8 +2,12 @@
   <title id="title">Treenmun root: lom</title>
   <desc id="description">A left-pointing chevron faces a dot above a baseline; horizontal reflection of mol.</desc>
   <g id="word-lom" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="joining-chevron" d="M45.4583 19.0208 28.8958 35.5833 45.4583 52.1458" />
-    <path data-radical="baseline" d="M3.5 60.9792H56.5" />
-    <circle data-radical="dot" cx="15.6458" cy="35.5833" r="3.5" fill="currentColor" stroke="none" />
+    <g transform="translate(59.762277 5.4696636) scale(-1 1) scale(0.75284091)" stroke-width="3.98491">
+      <path d="M19 18 41 40 19 62" />
+    </g>
+    <g transform="translate(-0.11363636 20.827685) scale(1.0037879)" stroke-width="2.98868">
+      <path d="M3.6 40H56.4" />
+    </g>
+    <circle cx="15.6458" cy="35.5833" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

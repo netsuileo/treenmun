@@ -3,9 +3,7 @@
   <desc id="description">precipitation in any form, including rain, snow, hail and sleet. A low cloudlike wave releases three falling strokes.</desc>
   <g id="word-zer" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <g transform="translate(0 -12)">
-      <g>
-        <path d="M8 40C15.7 33.4 22.3 33.4 30 40C37.7 46.6 44.3 46.6 52 40" />
-      </g>
+      <path d="M8 40C15.7 33.4 22.3 33.4 30 40C37.7 46.6 44.3 46.6 52 40" />
     </g>
     <path d="M18 40 L14 50" />
     <path d="M30 40 L30 54" />

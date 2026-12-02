@@ -2,8 +2,10 @@
   <title id="title">Treenmun suffix: -er</title>
   <desc id="description">Retains the Z-shaped upper mark with equal horizontal bars and an exact 45-degree diagonal, centered over the ring.</desc>
   <g id="word-er" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-    <path data-radical="suffix-slash" d="M21.2 27 L38.8 9.4" />
+    <circle cx="30" cy="45" r="11" />
+    <g transform="translate(0 -2.3)">
+      <path d="M21.2 29.3 L38.8 11.7" />
+    </g>
     <path d="M21.2 9.4 H38.8 M21.2 27 H38.8" />
   </g>
 </svg>

@@ -2,7 +2,9 @@
   <title id="title">Treenmun root: num</title>
   <desc id="description">Keeps the closed lower eyelid with three downward lashes; mirrors the outer lashes and makes them 45 degrees.</desc>
   <g id="word-num" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="arch" d="M54.0909 20.7273C54.0909 34.0323 43.305 44.8182 30 44.8182C16.695 44.8182 5.9091 34.0323 5.9091 20.7273" />
+    <g transform="translate(62.851209 76.574341) rotate(180) scale(1.0950403)" stroke-width="2.73963">
+      <path d="M8 51C8 38.8497 17.8497 29 30 29C42.1503 29 52 38.8497 52 51" />
+    </g>
     <path d="M13.1364 37.5909 3.5 47.2273M46.8636 37.5909 56.5 47.2273M30 44.8182V59.2727" />
   </g>
 </svg>

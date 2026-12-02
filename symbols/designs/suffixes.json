@@ -1,212 +1,103 @@
 {
   "-en": {
+    "note": "Retains the single horizontal stroke above the shared lower ring; removes only the hand-drawn drift.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-line"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Retains the single horizontal stroke above the shared lower ring; removes only the hand-drawn drift."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-line"}
+    ]
   },
   "-an": {
+    "note": "Perspectival sign: the common lower suffix ring with one detached centered dot above, without a horizontal stroke.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-dot"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Perspectival sign: the common lower suffix ring with one detached centered dot above, without a horizontal stroke."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-dot"}
+    ]
   },
   "-il": {
+    "note": "Retains the horizontal stroke with one centered dot above it and the separate lower ring.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-line",
-        "transform": "translate(0 20)"
-      },
-      {
-        "radical": "suffix-dot"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Retains the horizontal stroke with one centered dot above it and the separate lower ring."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-line"},
+      {"radical": "suffix-dot", "transform": "translate(0 -9)"}
+    ]
   },
   "-at": {
+    "note": "Retains two closely spaced horizontal strokes and a centered dot above them; regularizes the slight sag and unequal widths.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-line",
-        "transform": "translate(0 16)"
-      },
-      {
-        "radical": "suffix-line",
-        "transform": "translate(0 28)"
-      },
-      {
-        "radical": "suffix-dot"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Retains two closely spaced horizontal strokes and a centered dot above them; regularizes the slight sag and unequal widths."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-line", "transform": "translate(0 -6.6)"},
+      {"radical": "suffix-line"},
+      {"radical": "suffix-dot", "transform": "translate(0 -13.4)"}
+    ]
   },
   "-ek": {
+    "note": "Retains the single rising diagonal above the lower ring, regularized to exactly 45 degrees.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-slash"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Retains the single rising diagonal above the lower ring, regularized to exactly 45 degrees."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-slash"}
+    ]
   },
   "-om": {
+    "note": "Retains the continuous S-wave, with a left crest, right trough, and upturned ends; preserves curves rather than substituting a zigzag.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-wave"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Retains the continuous S-wave, with a left crest, right trough, and upturned ends; preserves curves rather than substituting a zigzag."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-wave"}
+    ]
   },
   "-us": {
-    "uses": [
-      {
-        "radical": "suffix-ring"
-      }
-    ],
-    "paths": [
-      "M44 44 L64 24 L84 44"
-    ],
-    "dots": [],
-    "note": "Revised after the reading test: two straight 45-degree strokes form the intention peak above the common ring."
+    "note": "Revised after the reading test: two straight 45-degree strokes form the intention peak above the common ring.",
+    "uses": [{"radical": "suffix-ring"}],
+    "paths": ["M19 30.75 L30 19.75 L41 30.75"]
   },
   "-am": {
-    "uses": [
-      {
-        "radical": "suffix-ring"
-      }
-    ],
-    "paths": [
-      "M44 24 L64 44 L84 24 M64 44 V60"
-    ],
-    "dots": [],
-    "note": "A symmetric fork above the common ring suggests alternative answers without borrowing a Latin question mark."
+    "note": "A symmetric fork above the common ring suggests alternative answers without borrowing a Latin question mark.",
+    "uses": [{"radical": "suffix-ring"}],
+    "paths": ["M19 7.2 L30 18.2 L41 7.2 M30 18.2 V27"]
   },
   "-ed": {
+    "note": "Keeps two identical rings and the dot inside the upper ring, with upper center at (64,44); fits the common-height suffix frame.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-ring",
-        "transform": "translate(0 -48)"
-      },
-      {
-        "radical": "suffix-dot",
-        "transform": "translate(0 20)"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Keeps two identical rings and the dot inside the upper ring, with upper center at (64,44); fits the common-height suffix frame."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-ring", "transform": "translate(0 -29)"},
+      {"radical": "suffix-dot", "transform": "translate(0 -9)"}
+    ]
   },
   "-ir": {
+    "note": "Retains three separate dots in a horizontal row above the ring; gives them equal size and symmetric spacing.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      }
-    ],
-    "paths": [],
-    "dots": [
-      [
-        40,
-        24
-      ],
-      [
-        64,
-        24
-      ],
-      [
-        88,
-        24
-      ]
-    ],
-    "note": "Retains three separate dots in a horizontal row above the ring; gives them equal size and symmetric spacing."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-dot", "transform": "translate(-13.2 0)"},
+      {"radical": "suffix-dot"},
+      {"radical": "suffix-dot", "transform": "translate(13.2 0)"}
+    ]
   },
   "-ov": {
+    "note": "Retains the bottom-left corner opening upward and right: a rising diagonal meets a rightward horizontal base; the diagonal is exactly 45 degrees.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-corner"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Retains the bottom-left corner opening upward and right: a rising diagonal meets a rightward horizontal base; the diagonal is exactly 45 degrees."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-corner"}
+    ]
   },
   "-er": {
+    "note": "Retains the Z-shaped upper mark with equal horizontal bars and an exact 45-degree diagonal, centered over the ring.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-slash"
-      }
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-slash", "transform": "translate(0 -2.3)"}
     ],
-    "paths": [
-      "M48 24 H80 M48 56 H80"
-    ],
-    "dots": [],
-    "note": "Retains the Z-shaped upper mark with equal horizontal bars and an exact 45-degree diagonal, centered over the ring."
+    "paths": ["M21.2 9.4 H38.8 M21.2 27 H38.8"]
   },
   "-ul": {
+    "note": "Retains the top-left corner opening downward and right; its horizontal top and 45-degree descending diagonal mirror the geometry of -ov vertically.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-corner",
-        "transform": "translate(0 80) scale(1 -1)"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Retains the top-left corner opening downward and right; its horizontal top and 45-degree descending diagonal mirror the geometry of -ov vertically."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-corner", "transform": "translate(0 38.7) scale(1 -1)"}
+    ]
   },
   "-um": {
+    "note": "Retains the rounded, open-bottom arch above the ring; regularizes it to a symmetric semicircle, distinct from the pointed arch of -us.",
     "uses": [
-      {
-        "radical": "suffix-ring"
-      },
-      {
-        "radical": "suffix-cap"
-      }
-    ],
-    "paths": [],
-    "dots": [],
-    "note": "Retains the rounded, open-bottom arch above the ring; regularizes it to a symmetric semicircle, distinct from the pointed arch of -us."
+      {"radical": "suffix-ring"},
+      {"radical": "suffix-cap"}
+    ]
   }
 }

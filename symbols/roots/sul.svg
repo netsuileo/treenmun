@@ -2,7 +2,11 @@
   <title id="title">Treenmun root: sul</title>
   <desc id="description">An open diamond surrounds a central ring.</desc>
   <g id="word-sul" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="open-diamond" d="M3.5 36.4189 30 12.7838 56.5 36.4189M3.5 43.5811 30 67.2162 56.5 43.5811" />
-    <path data-radical="small-ring" d="M21.4054 40C21.4054 44.7467 25.2533 48.5946 30 48.5946C34.7467 48.5946 38.5946 44.7467 38.5946 40C38.5946 35.2533 34.7467 31.4054 30 31.4054C25.2533 31.4054 21.4054 35.2533 21.4054 40Z" />
+    <g transform="translate(-9.0663336 -12.088445) scale(1.3022111)" stroke-width="2.30377">
+      <path d="M9.65 37.25 30 19.1 50.35 37.25M9.65 42.75 30 60.9 50.35 42.75" />
+    </g>
+    <g transform="translate(-9.0663721 -12.088496) scale(1.3022124)" stroke-width="2.30377">
+      <path d="M23.4 40C23.4 43.6451 26.3549 46.6 30 46.6C33.6451 46.6 36.6 43.6451 36.6 40C36.6 36.3549 33.6451 33.4 30 33.4C26.3549 33.4 23.4 36.3549 23.4 40Z" />
+    </g>
   </g>
 </svg>

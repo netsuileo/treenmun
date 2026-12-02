@@ -2,13 +2,9 @@
   <title id="title">Treenmun root: vad</title>
   <desc id="description">unfold, develop. A vessel opens beneath three rising lines, with a clear gap between the lines and the arch.</desc>
   <g id="word-vad" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <g>
-      <path d="M8 24.6C8 42.2 16.8 55.4 30 55.4C43.2 55.4 52 42.2 52 24.6" />
-    </g>
+    <path d="M8 24.6C8 42.2 16.8 55.4 30 55.4C43.2 55.4 52 42.2 52 24.6" />
     <g transform="translate(0 -22)">
-      <g>
-        <path d="M12.4 37.8 19 44.4M30 35.6V44.4M47.6 37.8 41 44.4" />
-      </g>
+      <path d="M12.4 37.8 19 44.4M30 35.6V44.4M47.6 37.8 41 44.4" />
     </g>
   </g>
 </svg>

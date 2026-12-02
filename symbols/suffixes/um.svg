@@ -2,7 +2,7 @@
   <title id="title">Treenmun suffix: -um</title>
   <desc id="description">Retains the rounded, open-bottom arch above the ring; regularizes it to a symmetric semicircle, distinct from the pointed arch of -us.</desc>
   <g id="word-um" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-    <path data-radical="suffix-cap" d="M12.4 41.25 A17.6 17.6 0 0 1 47.6 41.25" />
+    <circle cx="30" cy="45" r="11" />
+    <path d="M12.4 41.25 A17.6 17.6 0 0 1 47.6 41.25" />
   </g>
 </svg>

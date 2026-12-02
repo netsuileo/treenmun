@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: noy</title>
   <desc id="description">new. An ascending diagonal inside an open corner.</desc>
-  <g id="word-noy" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)">
+  <g id="word-noy" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 55 H42 V29" />
     <path d="M19 48 L36 31" />
   </g>

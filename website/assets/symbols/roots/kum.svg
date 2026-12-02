@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="60" height="80" viewBox="0 0 60 80" role="img" aria-labelledby="title description">
   <title id="title">Treenmun root: kum</title>
   <desc id="description">dream</desc>
-  <g id="word-kum" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)">
+  <g id="word-kum" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <path d="M10 45 Q30 65 50 45" />
     <path d="M16 33 C22 22 31 44 43 26" />
   </g>

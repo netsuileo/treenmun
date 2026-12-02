@@ -2,6 +2,8 @@
   <title id="title">Treenmun delimiter: ka</title>
   <desc id="description">Opening borrowed-material delimiter.</desc>
   <g id="word-ka" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="scale(0.666667 1)">
-    <path data-radical="borrowing-corner" d="M56.5 13.5H3.5V66.5" />
+    <g transform="translate(-6.1363636 -8.1818182) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M52 18H8V62" />
+    </g>
   </g>
 </svg>

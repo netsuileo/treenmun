@@ -2,6 +2,8 @@
   <title id="title">Treenmun delimiter: tu</title>
   <desc id="description">Closing borrowed-material delimiter, reflected from ka.</desc>
   <g id="word-tu" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="scale(0.666667 1)">
-    <path data-radical="borrowing-corner" d="M3.5 66.5H56.5V13.5" />
+    <g transform="translate(66.136364 88.181818) rotate(180) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M52 18H8V62" />
+    </g>
   </g>
 </svg>

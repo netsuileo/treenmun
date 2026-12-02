@@ -3,6 +3,6 @@
   <desc id="description">Vertical reflection of the entire hat glyph: a pointed peak with a centered dot below, suggesting a source of influence.</desc>
   <g id="word-muul" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <path d="M3.5 46.75 30 20.25 56.5 46.75" />
-    <circle data-radical="dot" cx="30" cy="57.75" r="3.5" fill="currentColor" stroke="none" />
+    <circle cx="30.0" cy="57.75" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

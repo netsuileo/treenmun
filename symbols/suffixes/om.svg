@@ -2,7 +2,7 @@
   <title id="title">Treenmun suffix: -om</title>
   <desc id="description">Retains the continuous S-wave, with a left crest, right trough, and upturned ends; preserves curves rather than substituting a zigzag.</desc>
   <g id="word-om" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-    <path data-radical="suffix-wave" d="M10.2 20.35 C16.8 8.6167 23.4 8.6167 30 20.35 S43.2 32.0833 49.8 20.35" />
+    <circle cx="30" cy="45" r="11" />
+    <path d="M10.2 20.35 C16.8 8.6167 23.4 8.6167 30 20.35 S43.2 32.0833 49.8 20.35" />
   </g>
 </svg>

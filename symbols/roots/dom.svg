@@ -2,8 +2,12 @@
   <title id="title">Treenmun root: dom</title>
   <desc id="description">A top-right corner encloses a short bar above a ring.</desc>
   <g id="word-dom" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="borrowing-corner" d="M3.5 13.5H56.5V66.5" />
-    <path data-radical="small-ring" d="M21.6316 46.9737C21.6316 51.5954 25.3782 55.3421 30 55.3421C34.6218 55.3421 38.3684 51.5954 38.3684 46.9737C38.3684 42.3519 34.6218 38.6053 30 38.6053C25.3782 38.6053 21.6316 42.3519 21.6316 46.9737Z" />
+    <g transform="translate(66.136364 -8.1818182) scale(-1 1) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M52 18H8V62" />
+    </g>
+    <g transform="translate(-8.0381935 -3.743907) scale(1.2679398)" stroke-width="2.36604">
+      <path d="M23.4 40C23.4 43.6451 26.3549 46.6 30 46.6C33.6451 46.6 36.6 43.6451 36.6 40C36.6 36.3549 33.6451 33.4 30 33.4C26.3549 33.4 23.4 36.3549 23.4 40Z" />
+    </g>
     <path d="M20.2368 26.0526H39.7632" />
   </g>
 </svg>

@@ -2,7 +2,9 @@
   <title id="title">Treenmun root: suun</title>
   <desc id="description">Open bowl with two short 45-degree release strokes extending outward and upward from its upper ends; no dot.</desc>
   <g id="word-suun" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="bowl" d="M11.0714 30.5357C11.0714 45.6786 18.6429 57.0357 30 57.0357C41.3571 57.0357 48.9286 45.6786 48.9286 30.5357" />
+    <g transform="translate(4.1883 9.3701112) scale(0.86039)" stroke-width="3.48679">
+      <path d="M8 24.6C8 42.2 16.8 55.4 30 55.4C43.2 55.4 52 42.2 52 24.6" />
+    </g>
     <path d="M11.0714 30.5357 3.5 22.9643M48.9286 30.5357 56.5 22.9643" />
   </g>
 </svg>

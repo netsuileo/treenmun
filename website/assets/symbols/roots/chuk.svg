@@ -3,15 +3,11 @@
   <desc id="description">bring together. Two inward movements converge around a central point.</desc>
   <g id="word-chuk" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <g transform="translate(20 10) rotate(180 30 40)">
-      <g>
-        <path d="M19 18 41 40 19 62" />
-      </g>
+      <path d="M19 18 41 40 19 62" />
     </g>
     <g transform="translate(-20 -10)">
-      <g>
-        <path d="M19 18 41 40 19 62" />
-      </g>
+      <path d="M19 18 41 40 19 62" />
     </g>
-    <circle cx="30" cy="40" r="3.5" fill="currentColor" stroke="none" />
+    <circle cx="30.0" cy="40.0" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

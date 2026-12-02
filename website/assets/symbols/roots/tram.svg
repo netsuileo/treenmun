@@ -2,7 +2,11 @@
   <title id="title">Treenmun root: tram</title>
   <desc id="description">The len movement curve above the support radical: supported movement.</desc>
   <g id="word-tram" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="flow" d="M44.575 14.825C15.425 14.825 15.425 26.485 30 29.4C44.575 32.315 44.575 43.975 15.425 43.975" />
-    <path data-radical="support" d="M8.8 49.275H51.2M19.4 49.275 3.5 65.175M40.6 49.275 56.5 65.175" />
+    <g transform="translate(10.125 2.9) scale(0.6625)" stroke-width="4.5283">
+      <path d="M52 18C8 18 8 35.6 30 40C52 44.4 52 62 8 62" />
+    </g>
+    <g transform="translate(-6.1363636 9.0431818) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M12.4 33.4H47.6M21.2 33.4 8 46.6M38.8 33.4 52 46.6" />
+    </g>
   </g>
 </svg>

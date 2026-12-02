@@ -2,7 +2,7 @@
   <title id="title">Treenmun suffix: -ov</title>
   <desc id="description">Retains the bottom-left corner opening upward and right: a rising diagonal meets a rightward horizontal base; the diagonal is exactly 45 degrees.</desc>
   <g id="word-ov" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-    <path data-radical="suffix-corner" d="M38.8 9.4 L21.2 27 H43.2" />
+    <circle cx="30" cy="45" r="11" />
+    <path d="M38.8 9.4 L21.2 27 H43.2" />
   </g>
 </svg>

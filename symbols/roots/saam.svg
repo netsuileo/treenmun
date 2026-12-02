@@ -2,8 +2,10 @@
   <title id="title">Treenmun root: saam</title>
   <desc id="description">Keeps the tall receiving vessel with an internal dot; straight upper sides and a symmetric lower bowl.</desc>
   <g id="word-saam" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="bowl" d="M3.5 29.4C3.5 50.6 14.1 66.5 30 66.5C45.9 66.5 56.5 50.6 56.5 29.4" />
+    <g transform="translate(-6.1363636 -0.23181818) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M8 24.6C8 42.2 16.8 55.4 30 55.4C43.2 55.4 52 42.2 52 24.6" />
+    </g>
     <path d="M3.5 13.5V29.4M56.5 13.5V29.4" />
-    <circle data-radical="dot" cx="30" cy="29.4" r="3.5" fill="currentColor" stroke="none" />
+    <circle cx="30.0" cy="29.4" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

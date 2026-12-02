@@ -2,8 +2,12 @@
   <title id="title">Treenmun root: treen</title>
   <desc id="description">Wide upper eye arc, narrower lower arc, and separate centered vertical ticks above and below.</desc>
   <g id="word-treen" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="eye-upper" d="M3.5 34.7C3.5 25.9187 15.3645 18.8 30 18.8C44.6355 18.8 56.5 25.9187 56.5 34.7" />
-    <path data-radical="eye-small-lower" d="M14.1 50.6C14.1 56.4542 21.2187 61.2 30 61.2C38.7813 61.2 45.9 56.4542 45.9 50.6" />
+    <g transform="translate(-6.136338 -21.431763) scale(1.2045446)" stroke-width="2.49057">
+      <path d="M8 46.6C8 39.3098 17.8497 33.4 30 33.4C42.1503 33.4 52 39.3098 52 46.6" />
+    </g>
+    <g transform="translate(-6.1363262 7.7182295) scale(1.2045442)" stroke-width="2.49057">
+      <path d="M16.8 35.6C16.8 40.4601 22.7098 44.4 30 44.4C37.2902 44.4 43.2 40.4601 43.2 35.6" />
+    </g>
     <path d="M30 8.2V29.4M30 66.5V71.8" />
   </g>
 </svg>

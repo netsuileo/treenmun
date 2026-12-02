@@ -2,9 +2,9 @@
   <title id="title">Treenmun selector: sab</title>
   <desc id="description" />
   <g id="word-sab" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <circle data-radical="dot" cx="12" cy="35" r="3.5" fill="currentColor" stroke="none" />
-    <circle data-radical="dot" cx="30" cy="35" r="3.5" fill="currentColor" stroke="none" />
-    <circle data-radical="dot" cx="48" cy="35" r="3.5" fill="currentColor" stroke="none" />
-    <path data-radical="selector-base" d="M9 46 H51 M12 46 V54 M48 46 V54" />
+    <path d="M9 46 H51 M12 46 V54 M48 46 V54" />
+    <circle cx="12.0" cy="35.0" r="3.5" fill="currentColor" stroke="none" />
+    <circle cx="30.0" cy="35.0" r="3.5" fill="currentColor" stroke="none" />
+    <circle cx="48.0" cy="35.0" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

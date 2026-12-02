@@ -1,48 +1,32 @@
 {
   "sha": {
-    "uses": [
-      {
-        "radical": "grouping-parenthesis"
-      }
-    ],
-    "note": "Opening native-expression delimiter."
+    "note": "Opening native-expression delimiter.",
+    "transform": "scale(0.666667 1)",
+    "uses": [{"radical": "grouping-parenthesis"}]
   },
   "lo": {
-    "uses": [
-      {
-        "radical": "grouping-parenthesis",
-        "transform": "translate(128 0) scale(-1 1)"
-      }
-    ],
-    "note": "Closing native-expression delimiter, reflected from sha."
+    "note": "Closing native-expression delimiter, reflected from sha.",
+    "transform": "scale(0.666667 1)",
+    "uses": [{"radical": "grouping-parenthesis", "transform": "translate(60 0) scale(-1 1)"}]
   },
   "ka": {
-    "uses": [
-      {
-        "radical": "borrowing-corner"
-      }
-    ],
-    "note": "Opening borrowed-material delimiter."
+    "note": "Opening borrowed-material delimiter.",
+    "transform": "scale(0.666667 1)",
+    "uses": [{"radical": "borrowing-corner", "transform": "translate(-6.1363636 -8.1818182) scale(1.2045455)", "stroke_scale": 1.2045455}]
   },
   "tu": {
-    "uses": [
-      {
-        "radical": "borrowing-corner",
-        "transform": "rotate(180 64 64)"
-      }
-    ],
-    "note": "Closing borrowed-material delimiter, reflected from ka."
+    "note": "Closing borrowed-material delimiter, reflected from ka.",
+    "transform": "scale(0.666667 1)",
+    "uses": [{"radical": "borrowing-corner", "transform": "translate(66.136364 88.181818) rotate(180) scale(1.2045455)", "stroke_scale": 1.2045455}]
   },
   "ey": {
     "size": [20, 80],
-    "transform": "translate(0 0)",
     "dots": [[10, 40]],
     "dot_radius": 4,
     "note": "Sentence dot, optionally spoken ey."
   },
   "ye": {
     "size": [20, 80],
-    "transform": "translate(0 0)",
     "paths": ["M10 20V60"],
     "note": "Explicit word separator, spoken ye."
   }

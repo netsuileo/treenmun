@@ -2,7 +2,7 @@
   <title id="title">Treenmun root: nam</title>
   <desc id="description">name, designation. A spoken label is shown as a short stroke inside a speech outline, pointing toward the dot it names. Upper-right star marks this sign as proposed.</desc>
   <g id="word-nam">
-    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)">
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
       <path d="M13 25 H47 V44 H35 L30 50 L25 44 H13 Z" />
       <path d="M23 34.5 H37" />
       <circle cx="30" cy="60" r="3.5" fill="currentColor" stroke="none" />

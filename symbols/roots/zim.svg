@@ -2,8 +2,14 @@
   <title id="title">Treenmun root: zim</title>
   <desc id="description">A tall open vessel surrounds a smaller top-right corner.</desc>
   <g id="word-zim" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="bowl" d="M3.5 28.075C3.5 49.275 14.1 65.175 30 65.175C45.9 65.175 56.5 49.275 56.5 28.075" />
-    <path data-radical="borrowing-corner" d="M14.153 23.782H39.593V49.222" />
-    <path d="M3.5 14.825V28.075M56.5 14.825V28.075" />
+    <g transform="translate(-6.1363636 -1.5568182) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M8 24.6C8 42.2 16.8 55.4 30 55.4C43.2 55.4 52 42.2 52 24.6" />
+    </g>
+    <g transform="translate(44.218455 13.374727) scale(-1 1) scale(0.57818182)" stroke-width="5.18868">
+      <path d="M52 18H8V62" />
+    </g>
+    <g transform="translate(-12.4 -2.4) scale(0.6625)" stroke-width="4.5283">
+      <path d="M24 26 V46 M104 26 V46" />
+    </g>
   </g>
 </svg>

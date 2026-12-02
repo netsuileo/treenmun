@@ -2,7 +2,7 @@
   <title id="title">Treenmun suffix: -en</title>
   <desc id="description">Retains the single horizontal stroke above the shared lower ring; removes only the hand-drawn drift.</desc>
   <g id="word-en" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
-    <path data-radical="suffix-line" d="M12.4 27 H47.6" />
+    <circle cx="30" cy="45" r="11" />
+    <path d="M12.4 27 H47.6" />
   </g>
 </svg>

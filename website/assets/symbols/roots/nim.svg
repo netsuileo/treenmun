@@ -2,7 +2,11 @@
   <title id="title">Treenmun root: nim</title>
   <desc id="description">Three detached rays rise above a baseline.</desc>
   <g id="word-nim" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="three-rays" d="M12.3333 33.2917 18.9583 39.9167M30 31.0833V39.9167M47.6667 33.2917 41.0417 39.9167" />
-    <path data-radical="baseline" d="M3.5 48.9167H56.5" />
+    <g transform="translate(-0.11370773 -4.6515898) scale(1.0037903)" stroke-width="2.98867">
+      <path d="M12.4 37.8 19 44.4M30 35.6V44.4M47.6 37.8 41 44.4" />
+    </g>
+    <g transform="translate(-0.11363636 8.7651848) scale(1.0037879)" stroke-width="2.98868">
+      <path d="M3.6 40H56.4" />
+    </g>
   </g>
 </svg>

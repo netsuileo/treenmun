@@ -2,7 +2,9 @@
   <title id="title">Treenmun root: zum</title>
   <desc id="description">Keeps the right-facing hook and its small loop at the lower left, not the earlier invented loop-and-tail glyph.</desc>
   <g id="word-zum" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="small-ring" d="M3.5 58.9286C3.5 63.1102 6.8898 66.5 11.0714 66.5C15.253 66.5 18.6429 63.1102 18.6429 58.9286C18.6429 54.747 15.253 51.3571 11.0714 51.3571C6.8898 51.3571 3.5 54.747 3.5 58.9286Z" />
+    <g transform="translate(-23.344222 13.041045) scale(1.1471883)" stroke-width="2.61509">
+      <path d="M23.4 40C23.4 43.6451 26.3549 46.6 30 46.6C33.6451 46.6 36.6 43.6451 36.6 40C36.6 36.3549 33.6451 33.4 30 33.4C26.3549 33.4 23.4 36.3549 23.4 40Z" />
+    </g>
     <path d="M18.6429 13.5C38.8333 13.5 56.5 23.5952 56.5 36.2143C56.5 48.8333 38.8333 58.9286 18.6429 58.9286" />
   </g>
 </svg>

@@ -2,9 +2,13 @@
   <title id="title">Treenmun root: rin</title>
   <desc id="description">A tall open vessel encloses a pointed peak and a detached dot.</desc>
   <g id="word-rin" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="bowl" d="M3.5 28.075C3.5 49.275 14.1 65.175 30 65.175C45.9 65.175 56.5 49.275 56.5 28.075" />
-    <path d="M3.5 14.825V28.075M56.5 14.825V28.075" />
+    <g transform="translate(-6.1363636 -1.5568182) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M8 24.6C8 42.2 16.8 55.4 30 55.4C43.2 55.4 52 42.2 52 24.6" />
+    </g>
+    <g transform="translate(-12.4 -2.4) scale(0.6625)" stroke-width="4.5283">
+      <path d="M24 26 V46 M104 26 V46" />
+    </g>
     <path d="M15.425 43.3125 30 18.8 44.575 43.3125" />
-    <circle data-radical="dot" cx="30" cy="47.95" r="3.5" fill="currentColor" stroke="none" />
+    <circle cx="30.0" cy="47.95" r="3.5" fill="currentColor" stroke="none" />
   </g>
 </svg>

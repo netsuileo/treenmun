@@ -2,7 +2,9 @@
   <title id="title">Treenmun root: tok</title>
   <desc id="description">Keeps a wave crossed by an ascending stroke; straightens the crossing to exactly 45 degrees.</desc>
   <g id="word-tok" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="wave" d="M3.5 40C14.1 18.8 19.4 18.8 30 40C40.6 61.2 45.9 61.2 56.5 40" />
+    <g transform="translate(-6.1363636 -8.1818182) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M8 40C16.8 22.4 21.2 22.4 30 40C38.8 57.6 43.2 57.6 52 40" />
+    </g>
     <path d="M3.5 66.5 56.5 13.5" />
   </g>
 </svg>

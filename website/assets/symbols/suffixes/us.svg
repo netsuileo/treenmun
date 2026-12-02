@@ -2,7 +2,7 @@
   <title id="title">Treenmun suffix: -us</title>
   <desc id="description">Revised after the reading test: two straight 45-degree strokes form the intention peak above the common ring.</desc>
   <g id="word-us" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <circle data-radical="suffix-ring" cx="30" cy="45" r="11" />
+    <circle cx="30" cy="45" r="11" />
     <path d="M19 30.75 L30 19.75 L41 30.75" />
   </g>
 </svg>

@@ -2,8 +2,12 @@
   <title id="title">Treenmun root: ves</title>
   <desc id="description">Five detached rays fan out above an open ring.</desc>
   <g id="word-ves" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="three-rays" d="M11.5652 20.413 18.4783 27.3261M30 18.1087V27.3261M48.4348 20.413 41.5217 27.3261" />
-    <path data-radical="small-ring" d="M19.6304 51.5217C19.6304 57.2487 24.273 61.8913 30 61.8913C35.727 61.8913 40.3696 57.2487 40.3696 51.5217C40.3696 45.7948 35.727 41.1522 30 41.1522C24.273 41.1522 19.6304 45.7948 19.6304 51.5217Z" />
+    <g transform="translate(-1.4229289 -19.179855) scale(1.047431)" stroke-width="2.86415">
+      <path d="M12.4 37.8 19 44.4M30 35.6V44.4M47.6 37.8 41 44.4" />
+    </g>
+    <g transform="translate(-17.13442 -11.324153) scale(1.5711473)" stroke-width="1.90943">
+      <path d="M23.4 40C23.4 43.6451 26.3549 46.6 30 46.6C33.6451 46.6 36.6 43.6451 36.6 40C36.6 36.3549 33.6451 33.4 30 33.4C26.3549 33.4 23.4 36.3549 23.4 40Z" />
+    </g>
     <path d="M3.5 34.2391 11.5652 38.2717M56.5 34.2391 48.4348 38.2717" />
   </g>
 </svg>

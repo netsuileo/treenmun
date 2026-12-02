@@ -2,7 +2,11 @@
   <title id="title">Treenmun root: lum</title>
   <desc id="description">Keeps a compact flowing stroke above the same symmetric vessel curve used for mok and saam.</desc>
   <g id="word-lum" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="bowl" d="M3.5 32.05C3.5 53.25 14.1 69.15 30 69.15C45.9 69.15 56.5 53.25 56.5 32.05" />
-    <path data-radical="pour" d="M35.3 10.85C19.4 10.85 19.4 18.8 30 21.45C40.6 24.1 40.6 32.05 24.7 32.05" />
+    <g transform="translate(-6.1363636 2.4181818) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M8 24.6C8 42.2 16.8 55.4 30 55.4C43.2 55.4 52 42.2 52 24.6" />
+    </g>
+    <g transform="translate(-6.1363636 -26.731818) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M34.4 31.2C21.2 31.2 21.2 37.8 30 40C38.8 42.2 38.8 48.8 25.6 48.8" />
+    </g>
   </g>
 </svg>

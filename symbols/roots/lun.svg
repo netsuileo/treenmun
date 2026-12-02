@@ -8,6 +8,8 @@
     <g transform="translate(0 -8)">
       <path d="M64 24 V40" />
     </g>
-    <path d="M16 102 H112" />
+    <g transform="translate(64 102) scale(1.818181818) translate(-30 -40)" stroke-width="3.52">
+      <path d="M3.6 40H56.4" />
+    </g>
   </g>
 </svg>

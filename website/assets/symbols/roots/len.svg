@@ -2,6 +2,8 @@
   <title id="title">Treenmun root: len</title>
   <desc id="description">Keeps the single S-shaped movement stroke; makes the two turns rotationally balanced.</desc>
   <g id="word-len" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="flow" d="M56.5 13.5C3.5 13.5 3.5 34.7 30 40C56.5 45.3 56.5 66.5 3.5 66.5" />
+    <g transform="translate(-6.1363636 -8.1818182) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M52 18C8 18 8 35.6 30 40C52 44.4 52 62 8 62" />
+    </g>
   </g>
 </svg>

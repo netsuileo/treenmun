@@ -137,7 +137,7 @@ Descriptions follow the visible forms in [`symbols/roots/`](symbols/roots/) and 
 | ves | Five detached rays fan out above an open ring. |
 | zim | A tall open vessel surrounds a smaller top-right corner. |
 
-Root designs are maintained in `symbols/designs/roots.json`, with reusable components in `symbols/designs/radicals.json`. The generator uses the fitted geometry in `symbols/designs/fitted.json` where available instead of scaling a draft layout. Compound spellings such as `treenmun`, `munrang`, `tokkren`, `passaam`, and `sotsaam` place unchanged root signs side by side in pronunciation order.
+Root designs are maintained in `symbols/designs/roots.json`, with reusable components in `symbols/designs/radicals.json`. Each sign places shared radicals with optional transforms and defines any sign-specific strokes or dots directly in its category inventory. Uniform scaling of a radical is compensated so that it does not change the stroke weight. Compound spellings such as `treenmun`, `munrang`, `tokkren`, `passaam`, and `sotsaam` place unchanged root signs side by side in pronunciation order.
 
 ### Suffix and bracket signs
 

@@ -37,7 +37,7 @@ def geometry(markup):
     return ET.fromstring(f'<g xmlns="{SVG}">{markup}</g>')
 
 
-def render_design(name, design, radicals, title, width, height, transform, unit_scale, fitted):
+def render_design(name, design, radicals, title, width, height):
     width, height = design.get("size", (width, height))
     root = svg_element("svg", {
         "width": str(width),
@@ -53,46 +53,42 @@ def render_design(name, design, radicals, title, width, height, transform, unit_
         text for text in (design.get("meaning"), design.get("note")) if text
     )
 
+    local_scale = design.get("unit_scale", 1)
     attrs = {
         "id": "word-" + name.lstrip("-"),
         "fill": "none",
         "stroke": "currentColor",
-        "stroke-width": str(STROKE_WIDTH),
+        "stroke-width": f"{STROKE_WIDTH / local_scale:g}",
         "stroke-linecap": "round",
         "stroke-linejoin": "round",
     }
-    if fitted:
-        if "transform" in fitted:
-            attrs["transform"] = fitted["transform"]
-        group = ET.SubElement(root, f"{{{SVG}}}g", attrs)
-        group.extend(geometry(fitted["geometry"]))
-    else:
-        # Explicit transforms place artwork already drawn in the output cell.
-        local_scale = 1 if "transform" in design else unit_scale
-        attrs["transform"] = design.get("transform", transform)
-        attrs["stroke-width"] = f"{STROKE_WIDTH / local_scale:g}"
-        group = ET.SubElement(root, f"{{{SVG}}}g", attrs)
+    if "transform" in design:
+        attrs["transform"] = design["transform"]
+    group = ET.SubElement(root, f"{{{SVG}}}g", attrs)
 
-        for use in design.get("uses", []):
-            radical_name = use["radical"]
-            if radical_name not in radicals:
-                raise ValueError(f"Unknown radical {radical_name!r} in {name!r}")
-            radical_group = geometry(radicals[radical_name])
-            radical_transform = use.get("transform")
-            target = ET.SubElement(group, f"{{{SVG}}}g", {"transform": radical_transform}) if radical_transform else group
-            for element in radical_group:
-                target.append(element)
+    for use in design.get("uses", []):
+        radical_name = use["radical"]
+        if radical_name not in radicals:
+            raise ValueError(f"Unknown radical {radical_name!r} in {name!r}")
+        placement = {}
+        if "transform" in use:
+            placement["transform"] = use["transform"]
+        # Keep the stroke weight when a placement resizes a radical.
+        if "stroke_scale" in use:
+            placement["stroke-width"] = f"{STROKE_WIDTH / (local_scale * use['stroke_scale']):g}"
+        target = ET.SubElement(group, f"{{{SVG}}}g", placement) if placement else group
+        target.extend(geometry(radicals[radical_name]["geometry"]))
 
-        for path_data in design.get("paths", []):
-            ET.SubElement(group, f"{{{SVG}}}path", {"d": path_data})
-        for x, y in design.get("dots", []):
-            ET.SubElement(group, f"{{{SVG}}}circle", {
-                "cx": str(x),
-                "cy": str(y),
-                "r": f"{design.get('dot_radius', DOT_RADIUS) / local_scale:g}",
-                "fill": "currentColor",
-                "stroke": "none",
-            })
+    for path_data in design.get("paths", []):
+        ET.SubElement(group, f"{{{SVG}}}path", {"d": path_data})
+    for x, y in design.get("dots", []):
+        ET.SubElement(group, f"{{{SVG}}}circle", {
+            "cx": str(x),
+            "cy": str(y),
+            "r": f"{design.get('dot_radius', DOT_RADIUS) / local_scale:g}",
+            "fill": "currentColor",
+            "stroke": "none",
+        })
 
     if design.get("proposed"):
         description.text += " Upper-right star marks this sign as proposed."
@@ -115,7 +111,7 @@ def write_tree(tree, target):
     target.write_text(ET.tostring(tree.getroot(), encoding="unicode") + "\n", encoding="utf-8")
 
 
-def render_category(category, radicals, fitted, width, height, transform, unit_scale, filename_for=lambda name: name):
+def render_category(category, radicals, width, height, filename_for=lambda name: name):
     designs = load_inventory(category)
     output = output_directory(category)
     expected = set()
@@ -129,7 +125,7 @@ def render_category(category, radicals, fitted, width, height, transform, unit_s
             continue
         filename = f"{filename_for(name)}.svg"
         write_tree(
-            render_design(name, design, radicals, f"Treenmun {labels[category]}: {name}", width, height, transform, unit_scale, fitted.get(name)),
+            render_design(name, design, radicals, f"Treenmun {labels[category]}: {name}", width, height),
             output / filename,
         )
         expected.add(filename)
@@ -138,11 +134,10 @@ def render_category(category, radicals, fitted, width, height, transform, unit_s
     print(f"Generated {len(expected)} {category} SVGs")
 
 
-def generate_radicals(radicals, fitted):
+def generate_radicals(radicals):
     output = output_directory("radicals")
     expected = set()
-    for name, markup in radicals.items():
-        drawing = fitted.get(name, {})
+    for name, drawing in radicals.items():
         width, height = drawing.get("size", (128, 128))
         root = svg_element("svg", {
             "width": str(width),
@@ -162,7 +157,7 @@ def generate_radicals(radicals, fitted):
         })
         if "transform" in drawing:
             group.set("transform", drawing["transform"])
-        group.extend(geometry(drawing.get("geometry", markup)))
+        group.extend(geometry(drawing["geometry"]))
         filename = f"{name}.svg"
         write_tree(ET.ElementTree(root), output / filename)
         expected.add(filename)
@@ -172,12 +167,11 @@ def generate_radicals(radicals, fitted):
 
 def main():
     radicals = load_inventory("radicals")
-    fitted = load_inventory("fitted")
-    generate_radicals(radicals, fitted["radicals"])
-    render_category("roots", radicals, fitted["roots"], 60, 80, "translate(0 10) scale(0.46875)", 0.46875)
-    render_category("suffixes", radicals, fitted["suffixes"], 60, 60, "scale(0.46875)", 0.46875, lambda name: name.lstrip("-"))
-    render_category("selectors", radicals, fitted["selectors"], 60, 60, "scale(0.46875)", 0.46875)
-    render_category("grouping", radicals, fitted["grouping"], 40, 80, "translate(0 20) scale(0.3125)", 0.3125)
+    generate_radicals(radicals)
+    render_category("roots", radicals, 60, 80)
+    render_category("suffixes", radicals, 60, 60, lambda name: name.lstrip("-"))
+    render_category("selectors", radicals, 60, 60)
+    render_category("grouping", radicals, 40, 80)
 
 
 if __name__ == "__main__":

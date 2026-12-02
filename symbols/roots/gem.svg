@@ -2,8 +2,12 @@
   <title id="title">Treenmun root: gem</title>
   <desc id="description">Three rays above a rounded arch with short descending sides.</desc>
   <g id="word-gem" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="three-rays" d="M8.8 17.475 16.75 25.425M30 14.825V25.425M51.2 17.475 43.25 25.425" />
-    <path data-radical="arch" d="M3.5 58.55C3.5 43.9145 15.3645 32.05 30 32.05C44.6355 32.05 56.5 43.9145 56.5 58.55" />
+    <g transform="translate(-6.1363636 -28.056818) scale(1.2045455)" stroke-width="2.49057">
+      <path d="M12.4 37.8 19 44.4M30 35.6V44.4M47.6 37.8 41 44.4" />
+    </g>
+    <g transform="translate(-6.1363421 -2.8817655) scale(1.2045447)" stroke-width="2.49057">
+      <path d="M8 51C8 38.8497 17.8497 29 30 29C42.1503 29 52 38.8497 52 51" />
+    </g>
     <path d="M3.5 58.55V65.175M56.5 58.55V65.175" />
   </g>
 </svg>

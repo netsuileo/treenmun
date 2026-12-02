@@ -2,7 +2,9 @@
   <title id="title">Treenmun root: lang</title>
   <desc id="description">Left-pointing speech wedge with two detached 45-degree strokes on its left side, mirrored above and below.</desc>
   <g id="word-lang" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path data-radical="speech-wedge" d="M47.2895 5.4211 12.7105 40 47.2895 74.5789" />
+    <g transform="translate(-17.153067 -22.870773) scale(1.5717693)" stroke-width="1.90868">
+      <path d="M41 18 19 40 41 62" />
+    </g>
     <path d="M16.5526 3.5 28.0789 15.0263M16.5526 76.5 28.0789 64.9737" />
   </g>
 </svg>

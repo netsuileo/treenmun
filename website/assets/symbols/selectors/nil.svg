@@ -2,7 +2,9 @@
   <title id="title">Treenmun selector: nil</title>
   <desc id="description" />
   <g id="word-nil" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M21 38 L39 20" />
-    <path data-radical="selector-base" d="M9 46 H51 M12 46 V54 M48 46 V54" />
+    <g transform="translate(-0.68181818 8.0340909) scale(1.0227273)" stroke-width="2.93333">
+      <path d="M21.2 29.3 L38.8 11.7" />
+    </g>
+    <path d="M9 46 H51 M12 46 V54 M48 46 V54" />
   </g>
 </svg>

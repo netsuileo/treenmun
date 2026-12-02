@@ -1,96 +1,32 @@
 {
   "sab": {
-    "uses": [
-      {
-        "radical": "selector-base",
-        "transform": "scale(2.1333333333)"
-      }
-    ],
-    "dots": [
-      [
-        42,
-        26
-      ],
-      [
-        64,
-        26
-      ],
-      [
-        86,
-        26
-      ]
-    ]
+    "uses": [{"radical": "selector-base"}],
+    "dots": [[12.0, 35.0], [30.0, 35.0], [48.0, 35.0]]
   },
   "nil": {
     "uses": [
-      {
-        "radical": "selector-base",
-        "transform": "scale(2.1333333333)"
-      },
-      {
-        "radical": "suffix-slash",
-        "transform": "translate(0 16)"
-      }
+      {"radical": "suffix-slash", "transform": "translate(-0.68181818 8.0340909) scale(1.0227273)", "stroke_scale": 1.0227273},
+      {"radical": "selector-base"}
     ]
   },
   "jom": {
-    "uses": [
-      {
-        "radical": "selector-base",
-        "transform": "scale(2.1333333333)"
-      },
-      {
-        "radical": "suffix-cap",
-        "transform": "translate(0 18)"
-      }
-    ]
+    "uses": [{"radical": "selector-base"}],
+    "paths": ["M12 36 A18 18 0 0 1 48 36"]
   },
   "kush": {
-    "uses": [
-      {
-        "radical": "selector-base",
-        "transform": "scale(2.1333333333)"
-      }
-    ],
-    "paths": [
-      "M44 30 L64 10 L84 30"
-    ],
-    "dots": [
-      [
-        64,
-        8
-      ]
-    ]
+    "uses": [{"radical": "selector-base"}],
+    "paths": ["M17 35 L28 24"],
+    "dots": [[39.0, 35.0]]
   },
   "mer": {
     "uses": [
-      {
-        "radical": "selector-base",
-        "transform": "scale(2.1333333333)"
-      }
+      {"radical": "open-dot", "transform": "translate(8 -5)"},
+      {"radical": "selector-base"}
     ],
-    "paths": [
-      "M74 26 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z"
-    ],
-    "dots": [
-      [
-        47,
-        26
-      ]
-    ]
+    "dots": [[22.0, 35.0]]
   },
   "yek": {
-    "uses": [
-      {
-        "radical": "selector-base",
-        "transform": "scale(2.1333333333)"
-      }
-    ],
-    "dots": [
-      [
-        64,
-        20
-      ]
-    ]
+    "uses": [{"radical": "selector-base"}],
+    "dots": [[30.0, 35.0]]
   }
 }
