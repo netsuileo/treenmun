@@ -3,6 +3,7 @@
 
 The built site itself needs no Python, server, framework, or build step.
 """
+from datetime import date
 import json
 import re
 import shutil
@@ -15,7 +16,9 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 SYMBOLS = BASE.parent / "symbols"
 LEGACY_SVG = BASE.parent / "svg"
-TITLE = "Treenmun, version 26.11.2026"
+VERSION_DATE = date(2026, 12, 2)
+VERSION = VERSION_DATE.strftime("%d.%m.%Y")
+TITLE = f"Treenmun, version {VERSION}"
 ROOT_DESIGNS = json.loads((SYMBOLS / "designs" / "roots.json").read_text(encoding="utf-8"))
 PUNCTUATION = {"ey", "ye"}
 MARKERS = {"[": "ka", "]": "tu", "(": "sha", ")": "lo"}
@@ -460,7 +463,7 @@ def index_page(sources, reading):
     return f'''<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Treenmun, version 26.11.2026: a small language for thinking with awareness. Explore the script, {len(ROOTS)} roots, grammar, and a long reading sample.">
+<meta name="description" content="{TITLE}: a small language for thinking with awareness. Explore the script, {len(ROOTS)} roots, grammar, and a long reading sample.">
 <meta name="theme-color" content="#f5f1e7">
 <title>{TITLE}</title>
 <link rel="icon" href="assets/glyphs/treenmun.svg" type="image/svg+xml">
@@ -470,13 +473,13 @@ def index_page(sources, reading):
 <a class="skip-link" href="#main">Skip to content</a>
 <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false"><defs>{sprite(sources)}</defs></svg>
 <header class="site-header"><div class="container header-inner">
-<a class="brand" href="#top" aria-label="Treenmun, version 26.11.2026 — home"><svg class="brand-mark" viewBox="0 0 120 80" aria-hidden="true"><use href="#tm-word-treen"></use><use href="#tm-word-mun" x="60"></use></svg><span>Treenmun<small>version 26.11.2026</small></span></a>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#reading">Reading</a><a href="#vocabulary">Vocabulary</a><a href="#grammar">Grammar</a><a href="training.html">Training</a></nav>
+<a class="brand" href="#top" aria-label="{TITLE} — home"><svg class="brand-mark" viewBox="0 0 120 80" aria-hidden="true"><use href="#tm-word-treen"></use><use href="#tm-word-mun" x="60"></use></svg><span>Treenmun<small>version {VERSION}</small></span></a>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#reading">Reading</a><a href="#vocabulary">Vocabulary</a><a href="#grammar">Grammar</a><a href="training.html">Training</a><a href="changelog.html">Changelog</a><a href="https://github.com/netsuileo/treenmun">GitHub</a></nav>
 </div></header>
 <main id="main" class="container">
 <section class="hero" aria-labelledby="page-title"><div>
 <p class="eyebrow">A small language for mindful reflection</p>
-<h1 id="page-title">Treenmun, <span>version 26.11.2026</span></h1>
+<h1 id="page-title">Treenmun, <span>version {VERSION}</span></h1>
 <p class="hero-tagline">Thinking with awareness.</p>
 <p class="hero-copy">A few roots for the things that happen. A place for any word you need. A language for noticing experience, expressing intention, and speaking with care.</p>
 <div class="actions"><a class="button" href="#about">Meet the language</a><a class="button secondary" href="reading.html">Read the script →</a></div>
@@ -512,6 +515,8 @@ def index_page(sources, reading):
 
 
 def write_page(filename, content, sources):
+    content = (content.replace("{{SITE_TITLE}}", TITLE)
+               .replace("{{VERSION}}", VERSION))
     (BASE / filename).write_text(rewrite_asset_urls(content, sources), encoding="utf-8")
 
 
@@ -529,7 +534,9 @@ def main():
     write_page("index.html", index, sources)
     write_page("reading.html", reading, sources)
     write_page("training.html", training_page(), sources)
-    print(f'Built {TITLE}: index.html, reading.html, training.html, and {len(sources)} local SVG assets.')
+    changelog = (BASE / "content" / "changelog.html").read_text(encoding="utf-8")
+    write_page("changelog.html", changelog, sources)
+    print(f"Built {TITLE}: index.html, reading.html, training.html, changelog.html, and {len(sources)} local SVG assets.")
 
 
 if __name__ == "__main__":

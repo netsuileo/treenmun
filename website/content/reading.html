@@ -2,7 +2,7 @@
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A graded Treenmun reader in {{CHAPTER_COUNT}} chapters, with new roots, grammar notes and English readings for every chapter.">
-<title>Reading sample — Treenmun, version 26.11.2026</title>
+<title>Reading sample — {{SITE_TITLE}}</title>
 <link rel="icon" href="assets/glyphs/treenmun.svg" type="image/svg+xml">
 <style>
 :root { color-scheme: light; --paper: #f5f1e7; --ink: #25362f; --muted: #687469; --rule: #d5d9c9; --panel: #faf8f0; --accent: #637451; --reading-size: 20px; }
@@ -83,14 +83,14 @@ summary { cursor: pointer; font-weight: 600; }
 </style></head>
 <body data-theme="paper" data-roman="false">
 <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false"><defs>{{DEFINITIONS}}</defs></svg>
-<div class="toolbar"><div class="toolbar-inner"><a class="site-return" href="index.html">← Treenmun, version 26.11.2026</a>
+<div class="toolbar"><div class="toolbar-inner"><a class="site-return" href="index.html">← {{SITE_TITLE}}</a>
 <div class="controls"><label for="size">Text size <input id="size" type="range" min="16" max="28" value="20"><output id="size-output" for="size">20</output></label>
 <label for="roman"><input id="roman" type="checkbox">Romanization</label><button id="theme" type="button" aria-pressed="false">Night paper</button></div></div></div>
-<header><p class="eyebrow">Treenmun, version 26.11.2026 · Reading sample</p><h1>{{text:[The seed packet]}}</h1>
+<header><p class="eyebrow">{{SITE_TITLE}} · Reading sample</p><h1>{{text:[The seed packet]}}</h1>
 <p class="deck">At breakfast, a baker asks Mara, a traveler, to carry a packet of seeds across the river. Follow her from the inn to the garden and find out what comes back to the baker that night. Each chapter introduces new roots and one layer of grammar, then reuses what you have learned. Read the reference first, try the passage, and open the English reading to check yourself.</p>
 <nav aria-label="Chapters" class="contents">{{CONTENTS}}</nav></header>
 <main>{{CHAPTERS}}</main>
-<footer><p><a href="index.html#reading">← Back to the language guide</a> · <a href="training.html">Practice the signs and grammar</a></p><p>{{CHAPTER_COUNT}} chapters · {{PARAGRAPH_COUNT}} paragraphs · {{NATIVE_COUNT}} native words · {{GLYPH_COUNT}} glyph instances · {{SENTENCE_COUNT}} sentence endings</p>
+<footer><p><a href="index.html#reading">← Back to the language guide</a> · <a href="training.html">Practice the signs and grammar</a> · <a href="changelog.html">Changelog</a> · <a href="https://github.com/netsuileo/treenmun">GitHub</a></p><p>{{CHAPTER_COUNT}} chapters · {{PARAGRAPH_COUNT}} paragraphs · {{NATIVE_COUNT}} native words · {{GLYPH_COUNT}} glyph instances · {{SENTENCE_COUNT}} sentence endings</p>
 <p>The current core has {{MORPHEME_COUNT}} morphemes: {{ROOT_COUNT}} roots, {{SELECTOR_COUNT}} selectors, {{SUFFIX_COUNT}} endings, and {{MARKER_COUNT}} bracket markers. Its {{SIGN_COUNT}} signs comprise {{ROOT_SIGN_COUNT}} root signs, {{SELECTOR_COUNT}} selector signs, {{SUFFIX_COUNT}} endings, and {{MARKER_COUNT}} bracket markers. Hover over a native word for its reading and morpheme meanings.</p>
 <p>Roots, selectors, and bracket markers use 60 × 80 cells, suffixes use centered 60 × 60 cells, and two-root compounds span 120 × 80; a centered dot marks each sentence end.</p>
 <p>Self-contained artwork · No external fonts, images, scripts, or network requests · A graded reader for the current core language</p></footer>

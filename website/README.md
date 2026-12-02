@@ -1,6 +1,6 @@
 # Treenmun website
 
-Open `index.html` in a browser, or publish this folder on a static host with its paths intact. The site works offline. The [reading sample](reading.html) follows Mara’s day in 21 chapters with text-size, romanization, and night-paper controls.
+Open `index.html` in a browser, or publish this folder on a static host with its paths intact. The site works offline. The [reading sample](reading.html) follows Mara’s day in 21 chapters with text-size, romanization, and night-paper controls. The [changelog](changelog.html) records vocabulary and grammar changes from Git history.
 
 ## Rebuild
 
@@ -18,3 +18,5 @@ Requires Python 3.9+ and no packages. The builder reads the language tables, `..
 - [Training](training.html): guided lessons, a visual atlas, and shuffled practice with missed-question review. `content/training.html` supplies the layout; `content/training-grammar.json` supplies the grammar questions and explanations. The builder embeds the current inventory so the exercises work without a server.
 - `content/reading-chapters.json`: ordered lessons with grammar notes, Treenmun paragraphs, and matching English readings. The builder uses the signs actually rendered in each passage to list new roots, endings, selectors, and bracket markers. It rejects chapters without a new root and readers that omit any core form.
 - `content/reading.html`: layout, chapter navigation, and offline reading controls.
+
+The release date is set in `build.py`. Update `content/changelog.html` when recording a new release.
