@@ -6,6 +6,14 @@ Suffixes are optional and have the form **VC**. Their signs share a lower ring. 
 
 ## Suffixes
 
+### Process formation
+
+| Sign | Form | Function | Example |
+|---|---|---|---|
+| ![-in](symbols/suffixes/in.svg) | `-in` | what the stem names arises, appears, or begins | `munin` — a thought arises |
+| ![-os](symbols/suffixes/os.svg) | `-os` | what the stem names ceases or ends | `sotos` — sound stops |
+| ![-ok](symbols/suffixes/ok.svg) | `-ok` | produce or bring about what the stem names, without implying intention | `sotok` — produce sound; `langsotok` — speak |
+
 ### Relationships and perspective
 
 | Sign | Form | Function | Example |
@@ -17,8 +25,8 @@ Suffixes are optional and have the form **VC**. Their signs share a lower ring. 
 
 | Sign | Form | Function | Example |
 |---|---|---|---|
-| ![-er](symbols/suffixes/er.svg) | `-er` | semantic opposite | `ranger` — opposite of arising, where defined |
-| ![-ov](symbols/suffixes/ov.svg) | `-ov` | counteract or prevent | `rangov` — prevent arising |
+| ![-er](symbols/suffixes/er.svg) | `-er` | semantic opposite | `numer` — be awake, where defined as the opposite of sleeping |
+| ![-ov](symbols/suffixes/ov.svg) | `-ov` | counteract or prevent | `sotinov` — prevent sound from starting |
 | ![-ul](symbols/suffixes/ul.svg) | `-ul` | undo effects | `drekul` — repair the effects of harm |
 
 ### Aspect
@@ -46,8 +54,8 @@ Suffixes are optional and have the form **VC**. Their signs share a lower ring. 
 
 | Sign | Form | Function | Example |
 |---|---|---|---|
-| ![-ed](symbols/suffixes/ed.svg) | `-ed` | direct observation | `ranged` — arising, directly observed |
-| ![-ir](symbols/suffixes/ir.svg) | `-ir` | inference | `rangir` — arising, inferred |
+| ![-ed](symbols/suffixes/ed.svg) | `-ed` | direct observation | `sotined` — sound starting, directly observed |
+| ![-ir](symbols/suffixes/ir.svg) | `-ir` | inference | `sotinir` — sound starting, inferred |
 
 ### Questions
 
@@ -59,6 +67,6 @@ See the grammar for [relationships with `-en`](grammar.md#relationships-instead-
 
 ## Combining suffixes
 
-Default predicate order: **root → derivation → aspect → negation → modality → evidence → question**. `-en` and `-an` have separate relational and perspectival functions, outside this predicate template; `-am` may instead mark another element.
+Default predicate order: **stem → process formation → other derivation → aspect → negation → modality → evidence → question**. `-en` and `-an` have separate relational and perspectival functions, outside this predicate template; `-am` may instead mark another element.
 
-`rangilomir` — inferred to be possibly arising now. Aspect is not tense; evidence is not certainty. A semantic opposite is not necessarily the logical complement, and not every root has one.
+`sotinilomir` — inferred that a sound may be starting now. Process formation says what happens; aspect says how the event is presented (e.g. ongoing or completed). Aspect is not tense; evidence is not certainty. A semantic opposite is not necessarily the logical complement, and not every root has one.

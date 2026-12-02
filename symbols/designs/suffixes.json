@@ -1,4 +1,19 @@
 {
+  "-in": {
+    "note": "An upward arrow above the common ring marks arising or beginning.",
+    "uses": [{"radical": "suffix-ring"}],
+    "paths": ["M30 30V12 M22 20L30 12L38 20"]
+  },
+  "-os": {
+    "note": "A downward arrow above the common ring marks ceasing or ending.",
+    "uses": [{"radical": "suffix-ring"}],
+    "paths": ["M30 12V30 M22 22L30 30L38 22"]
+  },
+  "-ok": {
+    "note": "A right-pointing arrow above the common ring marks bringing something about.",
+    "uses": [{"radical": "suffix-ring"}],
+    "paths": ["M18 22H42 M34 14L42 22L34 30"]
+  },
   "-en": {
     "note": "Retains the single horizontal stroke above the shared lower ring; removes only the hand-drawn drift.",
     "uses": [

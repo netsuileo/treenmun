@@ -12,11 +12,17 @@ Treenmun has no native personal pronouns, grammatical gender, person agreement, 
 
 Compounds are head-final: earlier roots specify the last. A native form can serve as a participant or a process without a nominalizer: `mun` can mean “thought” or “think” in context. See [phonology](treenmun.md#3-phonology) for word shape and [suffixes](suffixes.md#combining-suffixes) for optional predicate endings and their order.
 
+## Building processes from stems
+
+A stem names the core of a process. Choose one [process ending](suffixes.md#process-formation): `sotin` — a sound starts; `sotos` — a sound stops; `sotok` — something produces sound. With `-in` and `-os`, the stem names what begins or ends, so it need not be repeated as a subject. With `-ok`, a subject names the producer: `[the wind] sotok.` does not imply intention. A separate object can specify the result, as in `[Anna] langsotok [hello].`
+
+Use a root, compound, or borrowing as the stem. On a borrowing, attach the ending directly to `]`: `[a bell]in.` — A bell appears; `[Anna] [a paper flag]okat.` — Anna made a paper flag. In speech, say the closing marker with its ending (`tuin`, `tuokat`). Add aspect after process formation: `lang-sot-ok-il` is written `langsotokil` (“is speaking”).
+
 ## Word and sentence boundaries
 
-Spaces mark word boundaries in writing; pauses and intonation signal boundaries in speech. Say `ye` to separate words explicitly when the break would otherwise be unclear: `mun ye rang` makes clear that `mun rang` is two words, not the compound `munrang`. If a space alone is insufficient in writing, the rare explicit form is ` | `, as in `mun | rang`. The script uses the same [vertical stroke](symbols/grouping/ye.svg).
+Spaces mark word boundaries in writing; pauses and intonation signal boundaries in speech. Say `ye` to separate words explicitly when the break would otherwise be unclear: `mun ye tsen` makes clear that `mun tsen` is two words, not the compound `muntsen`. If a space alone is insufficient in writing, the rare explicit form is ` | `, as in `mun | tsen`. The script uses the same [vertical stroke](symbols/grouping/ye.svg).
 
-The ordinary [sentence dot](symbols/grouping/ey.svg) `.` may be voiced as `ey` (short `e` followed by the glide `y`): `Mun rang.` can end with spoken `ey`. Keep romanized punctuation where needed (for example, `?` in `Sotsaamilam sot?`); `ey` voices the dot, not other sentence punctuation. `ey` and `ye` are punctuation, not roots, suffixes, or part-of-speech markers.
+The ordinary [sentence dot](symbols/grouping/ey.svg) `.` may be voiced as `ey` (short `e` followed by the glide `y`): `Munin.` can end with spoken `ey`. Keep romanized punctuation where needed (for example, `?` in `Sotsaamilam sot?`); `ey` voices the dot, not other sentence punctuation. `ey` and `ye` are punctuation, not roots, suffixes, or part-of-speech markers.
 
 ## Borrowing and grouping
 
@@ -79,7 +85,7 @@ To use `muul` or `hat` as a predicate rather than a role marker, place an explic
 
 **`EXPRESSION ROOT-an PERSPECTIVE-FOCUS`** considers a concept, process, or relationship through the root’s lens. A sentence boundary ends a simple perspective; parentheses mark nested scope.
 
-- `Duuk shenil sulan [Anna].` — Distress is ceasing, viewed through staying with Anna.
+- `Duukosil sulan [Anna].` — Distress is ceasing, viewed through staying with Anna.
 - `Mun tsenil muulan (huum treenen).` — Thought is changing, viewed through mindful attention to the breath as a source.
 
 Perspectives can coexist. `muulan` (through the source) can translate as “because” or “because of” in context, but `-an` itself does not assert cause, means, or consequence. `hatan` (through the affected) does not inherently mean “therefore.”

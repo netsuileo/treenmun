@@ -25,6 +25,7 @@ MARKERS = {"[": "ka", "]": "tu", "(": "sha", ")": "lo"}
 ROOTS_WITHOUT_SOUND = {name for name, design in ROOT_DESIGNS.items() if design.get("sound", name) is None}
 ROOT_SIGNS = set(ROOT_DESIGNS) - set(MARKERS.values())
 SUFFIXES = json.loads((SYMBOLS / "designs" / "suffixes.json").read_text(encoding="utf-8"))
+PROCESS_ENDINGS = {"in", "os", "ok"}
 SELECTOR_DESIGNS = json.loads((SYMBOLS / "designs" / "selectors.json").read_text(encoding="utf-8"))
 VOCABULARY = {}
 ROOT_THEMES = {}
@@ -129,27 +130,27 @@ def sprite(sources):
     return "".join(definitions)
 
 
+def split_endings(form):
+    if not form:
+        return ()
+    for suffix in SUFFIX_MEANINGS:
+        if form.startswith(suffix):
+            result = split_endings(form[len(suffix):])
+            if result is not None:
+                return (suffix,) + result
+    return None
+
+
 @lru_cache(maxsize=None)
 def split_word(form):
     """Split a native word into roots and suffixes."""
     roots = sorted(ROOT_SIGNS, key=len, reverse=True)
-    suffixes = [key.lstrip("-") for key in SUFFIXES]
-
-    def endings(rest):
-        if not rest:
-            return ()
-        for suffix in suffixes:
-            if rest.startswith(suffix):
-                result = endings(rest[len(suffix):])
-                if result is not None:
-                    return (suffix,) + result
-        return None
 
     def stem(rest):
         for root in roots:
             if rest.startswith(root):
                 tail = rest[len(root):]
-                result = endings(tail)
+                result = split_endings(tail)
                 if result is None:
                     result = stem(tail)
                 if result is not None:
@@ -191,10 +192,17 @@ def bracket(written):
     form = MARKERS[written[0]]
     meaning = VOCABULARY[form]["meaning"]
     signs = glyph(form, "bracket")
-    if written.endswith("am"):
-        form += "am"
-        meaning += "; " + SUFFIX_MEANINGS["am"]
-        signs += glyph("am", "suffix")
+    tail = written[1:]
+    endings = split_endings(tail)
+    if tail and tail != "am" and (
+        written[0] != "]" or not endings or endings[0] not in PROCESS_ENDINGS
+        or any(ending in PROCESS_ENDINGS | {"an", "en"} for ending in endings[1:])
+    ):
+        raise ValueError(f"Invalid endings on closing delimiter: {written!r}")
+    form += tail
+    for ending in endings:
+        meaning += "; " + SUFFIX_MEANINGS[ending]
+        signs += glyph(ending, "suffix")
     label = escape(f"{written} — {form}, {meaning}", quote=True)
     return (f'<span class="word bracket-word" role="img" aria-label="{label}" title="{label}">'
             f'<span class="signs">{signs}</span><span class="roman" aria-hidden="true">{written}</span></span>')
@@ -206,11 +214,11 @@ def render_text(text):
                  'aria-label="Word boundary, spoken ye" focusable="false"><title>Word boundary · ye</title>'
                  '<use href="#tm-word-ye"></use></svg>')
     depth = 0
-    for match in re.finditer(r"\[([^\[\]]*)\](am\b)?|\)am\b|[A-Za-z]+|[^\w\s]", text):
+    for match in re.finditer(r"\[([^\[\]]*)\]([a-z]+)?|\)am\b|[A-Za-z]+|[^\w\s]", text):
         token = match[0]
         borrowed, ending = match.groups()
         if borrowed is not None:
-            closing = bracket("]am" if ending else "]")
+            closing = bracket("]" + (ending or ""))
             rendered.append(f'<span class="loan" aria-label="{escape(token, quote=True)}">{bracket("[")}'
                             f'<span class="english" lang="en">{escape(borrowed)}</span>{closing}</span>')
         elif token in ("(", ")", ")am"):
@@ -461,8 +469,10 @@ def reading_excerpt(reading):
 def index_page(sources, reading):
     grammar = fill_examples((BASE / "content" / "grammar.html").read_text(encoding="utf-8"))
     grammar = grammar.replace("{{SOUND_INVENTORY}}", sound_inventory())
-    trio = ''.join(f'<figure>{glyph(word)}<figcaption>{word}<span>{meaning}</span></figcaption></figure>'
-                   for word, meaning in [("rang", "Arise."), ("tsen", "Change."), ("shen", "Cease.")])
+    trio = ''.join(f'<figure>{glyph(form, kind)}<figcaption>{label}<span>{meaning}</span></figcaption></figure>'
+                   for form, kind, label, meaning in [("in", "suffix", "-in", "Arise."),
+                                                      ("tsen", "root", "tsen", "Change."),
+                                                      ("os", "suffix", "-os", "Cease.")])
     excerpt = reading_excerpt(reading)
     brackets = ''.join(
         f'<article class="borrowing-card">{glyph(form, "bracket")}<div>'
@@ -477,7 +487,7 @@ def index_page(sources, reading):
         f'<td>{markdown_inline(VOCABULARY[form]["etymology"])}</td></tr>' for form in SELECTORS
     )
     grammar = grammar.replace('{{SELECTOR_ROWS}}', selector_rows)
-    intro_text = '[fear] rang. [fear] tsen. [fear] shen.'
+    intro_text = '[fear]in. [fear] tsen. [fear]os.'
     introduction = example(intro_text, intro_text, 'Fear arises. Fear changes. Fear ceases.')
     return f'''<!doctype html>
 <html lang="en">
@@ -515,7 +525,7 @@ def index_page(sources, reading):
 <section id="reading" class="section"><header class="section-heading"><p class="eyebrow">02 / Reading</p><h2>The seed packet</h2><p class="lede">Borrowing corners enclose English words; rounded brackets group native expressions. Turn on romanization in the reader to see <code>[ ]</code> and <code>( )</code> alongside the glyphs.</p></header>
 <div class="reading-excerpt">{excerpt}</div>
 <p class="small">Boundary signs: <a href="assets/glyphs/ey.svg">the sentence dot (<code>ey</code>)</a> and <a href="assets/glyphs/ye.svg">the explicit word separator (<code>ye</code>)</a>. These are punctuation, outside the core inventory.</p>
-<p class="small">Travel with Mara from the baker’s kitchen to a garden across the river. Each lesson adds two to four roots and puts familiar ones back to work. Each chapter introduces roots and grammar before the passage and offers an English reading afterward. Hover over native words for their readings and morpheme meanings.</p>
+<p class="small">Travel with Mara from the baker’s kitchen to a garden across the river. Each lesson adds new roots and puts familiar ones back to work. Each chapter introduces roots and grammar before the passage and offers an English reading afterward. Hover over native words for their readings and morpheme meanings.</p>
 <div class="actions"><a class="button" href="reading.html">Open the full reading sample →</a><a class="button secondary" href="#grammar">Understand the structure</a></div></section>
 <section id="vocabulary" class="section"><header class="section-heading"><p class="eyebrow">03 / Vocabulary</p><h2>{len(ROOTS)} roots. Many possibilities.</h2><p class="lede">Roots name concepts, experiences, modalities, and processes and can serve flexible grammatical roles. Compounds are head-final: earlier roots describe the final root. {len(ROOT_SIGNS)} roots have signs. Select a linked root name to open its SVG. The <a href="#selectors">selectors</a> have a separate sign table in the grammar guide.</p></header>
 <div class="vocab-tools" role="search" aria-label="Filter vocabulary"><div class="field search"><label for="vocab-search">Find a root or meaning</label><input id="vocab-search" type="search" placeholder="Try “think”, “change”, or “mun”…" autocomplete="off" aria-controls="root-list"></div><button class="button secondary" id="reset-search" type="button">Reset</button></div>
@@ -524,7 +534,7 @@ def index_page(sources, reading):
 
 <h3>Reading related signs</h3><p>{native("mol")} (give) and {native("lom")} (receive) mirror the chevron and dot above the same baseline. {native("gos")} (meet) and {native("sul")} (accompany) share an open diamond: look for the solid dot in the first and the open ring in the second. These shared shapes are called radicals; they are not pronounced separately.</p>
 <h3 style="margin-top:32px">Borrowing and grouping brackets</h3><div class="borrowing-cards">{brackets}</div>
-<p class="small" style="margin-top:18px"><code>shen</code> means cease; <code>suun</code> means relieve suffering. They are distinct roots. Native roots are monosyllabic; native words stress the first syllable and distinguish long from short vowels. See <a href="#sound-inventory">the sound inventory</a>.</p></section>
+<p class="small" style="margin-top:18px"><code>-os</code> means cease; <code>suun</code> remains the root for relieving suffering. Native roots are monosyllabic; native words stress the first syllable and distinguish long from short vowels. See <a href="#sound-inventory">the sound inventory</a>.</p></section>
 {grammar}
 <section id="training" class="section"><p class="eyebrow">05 / Training</p><h2>Put the guide away</h2><p>Can you tell giving from receiving by the sign alone? Read a glyph, recall a meaning, or test what changes when you move a question ending. Practice one topic at a time or mix them in a shuffled round.</p><a class="button" href="training.html">Open the practice desk →</a></section>
 </main>

@@ -41,9 +41,9 @@ The current native inventory has five short vowels, their five long counterparts
 | Short vowels | `a`, `e`, `i`, `o`, `u` | `hat`, `len`, `rin`, `mol`, `lun` |
 | Long vowels | `aa`, `ee`, `ii`, `oo`, `uu` | `jaan`, `steel`, `siid`, `sool`, `luun` |
 | Stops | `p`, `t`, `k`, `b`, `d`, `g` | `pel`, `tiik`, `kum`, `sab`, `dom`, `gang` |
-| Fricatives | `s`, `z`, `sh`, `h`, `v` | `sot`, `zer`, `shen`, `huum`, `voy` |
+| Fricatives | `s`, `z`, `sh`, `h`, `v` | `sot`, `zer`, `shech`, `huum`, `voy` |
 | Affricates | `ts`, `ch`, `j` | `tsen`, `chuk`, `jom` |
-| Nasals | `m`, `n`, `ng` | `mun`, `nek`, `rang` |
+| Nasals | `m`, `n`, `ng` | `mun`, `nek`, `gang` |
 | Liquids | `l`, `r` | `lom`, `rin` |
 | Approximant | `y` | `yum`, `yek` (initial); `noy`, `voy`, `ey` (final) |
 
@@ -55,13 +55,13 @@ Initial clusters attested in roots include `kr` in `kren`, `tr` in `treen`, `dr`
 
 Compounds are head-final: earlier roots specify the final root. Native words contain one or more roots followed by optional VC suffixes: `ROOT + ROOT + … + SUFFIX + …`.
 
-Suffixes introduce no adjacent consonants (`rangilomir`). Compounds can create consonant sequences (`munrang`, `tokkren`); no linking vowel, simplification or compound restriction has been adopted.
+Suffixes introduce no adjacent consonants (`sotinilomir`). Compounds can create consonant sequences (`muntsen`, `tokkren`); no linking vowel, simplification or compound restriction has been adopted.
 
-Spaces signal written word boundaries; pauses and intonation signal spoken ones. If a spoken word break would be unclear, say `ye` (as in `mun ye rang`, not `munrang`). The ordinary sentence dot may be voiced as `ey`, pronounced with short `e` followed by the glide `y`. Neither form is a root, suffix, or part-of-speech marker.
+Spaces signal written word boundaries; pauses and intonation signal spoken ones. If a spoken word break would be unclear, say `ye` (as in `mun ye tsen`, not `muntsen`). The ordinary sentence dot may be voiced as `ey`, pronounced with short `e` followed by the glide `y`. Neither form is a root, suffix, or part-of-speech marker.
 
 ## 4. Vocabulary
 
-**Core inventory: 62 roots + 6 selectors + 14 suffixes + 4 bracket markers = 86 entries, with 86 signs (3 proposed).** Punctuation, including the [boundary marks](vocabulary.md#boundary-signs) voiced as `ey` and `ye`, is not counted. The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
+**Core inventory: 58 roots + 6 selectors + 17 suffixes + 4 bracket markers = 85 entries, with 85 signs (3 proposed).** Punctuation, including the [boundary marks](vocabulary.md#boundary-signs) voiced as `ey` and `ye`, is not counted. The [selectors](selectors.md) are independent monosyllables with the same sound shape as roots; they introduce participant groups and share a two-legged base in the script. See [vocabulary](vocabulary.md) for root meanings, compounds and etymologies, and [suffixes](suffixes.md) for ending functions and combinations.
 
 ## 5. Grammar
 
@@ -69,7 +69,7 @@ Clauses default to **Subject – Process – Object**; an omitted participant le
 
 See the [grammar reference](grammar.md) for rules and examples, including [spoken chaining](grammar.md#nested-expressions-and-spoken-chaining) and [perspectives](grammar.md#perspectives-with--an).
 
-There is no nominalizer. Roots and compounds can serve as participants without a change of form, and grouping can make a whole expression one unit without turning it into a noun.
+A root, compound, or borrowing can name the core of a process. `-in` marks its arising, `-os` its ceasing, and `-ok` its production. For example, `lang` + `sot` names speech sound, and `lang` + `sot` + `-ok` means “speak.” For a borrowing, write the ending after `]` and pronounce it on `tu`. There is no nominalizer. Roots and compounds can serve as participants without a change of form, and grouping can make a whole expression one unit without turning it into a noun.
 
 Still open: argument structure; participant selection and larger relationships; suffix stacking and question scope; location, quantity, and time reference; escaping or nesting borrowing delimiters; precise designation and ethical vocabulary.
 
@@ -84,7 +84,7 @@ Treenmun supports logographic signs for roots and endings alongside phonetic not
 | Element | Rule |
 |---|---|
 | Roots | Distinctive, preferably one to three simple strokes |
-| Suffixes | Share a lower ring and occupy the next cell after what they attach to; `-am` may follow a closing delimiter |
+| Suffixes | Share a lower ring and occupy the next cell after what they attach to; `-am` may follow a closing delimiter, and process endings may follow `]` |
 | Related meanings | Reuse graphical elements |
 | Overall design | Prioritize handwriting over ornament |
 
@@ -98,8 +98,6 @@ Descriptions follow the visible forms in [`symbols/roots/`](symbols/roots/) and 
 
 | Root | Glyph description |
 |---|---|
-| rang | Rounded arch, open below, with a detached centered dot above |
-| shen | Upward-opening arc with a detached centered dot below; vertical reflection of rang |
 | tsen | Two identical horizontal waves, one above the other |
 | tok | Horizontal wave crossed by a rising diagonal |
 | zum | Broad right-side hook with a small closed loop at its lower-left end |
@@ -112,9 +110,8 @@ Descriptions follow the visible forms in [`symbols/roots/`](symbols/roots/) and 
 | lum | Compact S-shaped pouring stroke above the shared mok/saam vessel curve |
 | num | Closed lower eyelid with three downward lashes; outer lashes diagonal |
 | pas | Two reflected eyelid arcs, open at both ends, with a centered dot |
-| sot | Sideways arc with interior dot; reuses rang/shen arc |
-| vak | Left-pointing mouth chevron with three separate sound rays to the right |
-| kon | Two offset opposing chevrons with unjoined tips; rotationally symmetric pair |
+| sot | Sideways arc with interior dot |
+
 | sel | Rising curved reach ending in a small closed upper-right loop, shared with zum |
 | drek | Tall continuous jagged stroke with two sharp horizontal reversals and diagonals |
 | suun | Open bowl with two short diagonal release strokes extending outward and upward from its upper ends; no dot |
@@ -141,7 +138,7 @@ Descriptions follow the visible forms in [`symbols/roots/`](symbols/roots/) and 
 | ves | Five detached rays fan out above an open ring. |
 | zim | A tall open vessel surrounds a smaller top-right corner. |
 
-Root designs are maintained in `symbols/designs/roots.json`, with reusable components in `symbols/designs/radicals.json`. Each sign places shared radicals with optional transforms and defines any sign-specific strokes or dots directly in its category inventory. Uniform scaling of a radical is compensated so that it does not change the stroke weight. Compound spellings such as `treenmun`, `munrang`, `tokkren`, `passaam`, and `sotsaam` place unchanged root signs side by side in pronunciation order.
+Root designs are maintained in `symbols/designs/roots.json`, with reusable components in `symbols/designs/radicals.json`. Each sign places shared radicals with optional transforms and defines any sign-specific strokes or dots directly in its category inventory. Uniform scaling of a radical is compensated so that it does not change the stroke weight. Compound spellings such as `treenmun`, `muntsen`, `tokkren`, `passaam`, and `sotsaam` place unchanged root signs side by side in pronunciation order.
 
 ### Suffix and bracket signs
 
@@ -149,6 +146,9 @@ Suffix glyphs include a **common lower ring**; descriptions below specify the di
 
 | Form | Glyph description |
 |---|---|
+| -in | Upward-pointing arrow |
+| -os | Downward-pointing arrow |
+| -ok | Right-pointing arrow |
 | -en | One horizontal stroke |
 | -an | One detached centered dot; no horizontal stroke |
 | -il | One horizontal stroke with a centered dot above |

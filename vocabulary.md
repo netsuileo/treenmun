@@ -14,12 +14,12 @@ A small star in the upper-right corner marks a proposed sign.
 |---|---|---|---|
 | ![vad](symbols/roots/vad.svg) | `vad` | unfold, develop | Pali **vaḍḍhati** — grows, increases; adapted as `vad`. |
 | ![hat](symbols/roots/hat.svg) | `hat` | affected, undergo an influence or effect | Pali **āhata** — affected, stricken; initial/final vowels dropped |
-| ![kon](symbols/roots/kon.svg) | `kon` | make, create | International; from *construct*, shortened to `kon` with a short `o`. |
+
 | ![kren](symbols/roots/kren.svg) | `kren` | condition, contribute to | invented from scratch |
 | ![muul](symbols/roots/muul.svg) | `muul` | source, origin of an influence | Pali **mūla** — source; `ū → uu`, final vowel dropped |
-| ![rang](symbols/roots/rang.svg) | `rang` | arise, emerge | invented from scratch |
+
 | ![siid](symbols/roots/siid.svg) | `siid` | potential growth | English **seed** — adapted as `siid`. |
-| ![shen](symbols/roots/shen.svg) | `shen` | cease, end | invented from scratch |
+
 | ![tsen](symbols/roots/tsen.svg) | `tsen` | change, transform | invented from scratch |
 
 ### Time and recurrence
@@ -80,7 +80,7 @@ A small star in the upper-right corner marks a proposed sign.
 |---|---|---|---|
 | ![lang](symbols/roots/lang.svg) | `lang` | language, sign system | International; compare English *language* and French *langue*. |
 | ![nam](symbols/roots/nam.svg) | `nam` | name, designation | Proto-Germanic **namô** |
-| ![vak](symbols/roots/vak.svg) | `vak` | speak | invented from scratch |
+
 
 ### Relationships, care, and exchange
 
@@ -147,11 +147,12 @@ Compounds are head-final: earlier roots specify the final root. Their signs are 
 | Signs | Compound | Meaning | Etymology |
 |---|---|---|---|
 | — | `treenmun` | mindful thinking; the language’s name | invented from scratch; `treen` + `mun` |
-| — | `munrang` | thought-arising | invented from scratch; `mun` + `rang` |
+| — | `muntsen` | change in thought | `mun` (thought) + `tsen` (change) |
 | — | `tokkren` | action-conditioning | invented from scratch; `tok` + `kren` |
 | — | `passaam` | perceive visually, see | `pas` (Pali-derived) + `saam` (invented from scratch) |
 | — | `sotsaam` | hear, without implying intentional listening | `sot` (Pali-derived) + `saam` (invented from scratch) |
 | — | `gangsot` | sound of water | `gang` (water) + `sot` (sound) |
+| — | `langsot` | speech sound | `lang` (language) + `sot` (sound); add [`-ok`](suffixes.md#process-formation) to form `langsotok` (speak) |
 | — | `siidtram` | seed transport | `siid` (seed) + `tram` (transport) |
 | — | `siidter` | seedbed, ground for seeds | `siid` (seed) + `ter` (ground) |
 

@@ -39,10 +39,10 @@
     "explanation": "Omitting the object leaves subject–process. Sotsaamil sot omits the listener instead, while Sotsaamil alone names neither participant."
   },
   {
-    "prompt": "What timing does the bare predicate in ‘Mun rang.’ specify on its own?",
+    "prompt": "What timing does the predicate in ‘Munin.’ specify on its own?",
     "answer": "Neither tense nor aspect is specified.",
     "distractors": ["The arising is necessarily ongoing.", "The arising is necessarily complete.", "The arising is necessarily in the future."],
-    "explanation": "Rang names the process of arising. Context can locate it in time; a speaker can add -il or -at to make aspect explicit."
+    "explanation": "The ending -in forms the process of arising. Context can locate it in time; a speaker can add -il or -at to make aspect explicit."
   },
   {
     "prompt": "Which pronunciation of treenmun preserves both its vowel length and its stress?",
@@ -51,10 +51,10 @@
     "explanation": "The doubled ee is one long vowel. Primary stress falls on the first syllable even though mun is the compound’s head."
   },
   {
-    "prompt": "Why does rang satisfy the single-final-consonant rule?",
+    "prompt": "Why does gang satisfy the single-final-consonant rule?",
     "answer": "Final ng represents one consonant.",
     "distractors": ["Every native root may end in a nasal plus a stop.", "Final g is a silent marker of vowel length.", "The letters ng form a suffix outside the root."],
-    "explanation": "Count sounds rather than letters: ng is one consonant, as are sh in shen and ts in tsen. Initial clusters are allowed, but final clusters are not."
+    "explanation": "Count sounds rather than letters: ng is one consonant, as are sh in shech and ts in tsen. Initial clusters are allowed, but final clusters are not."
   },
   {
     "prompt": "Which pair contains an independent spoken bracket marker followed by a suffix?",
@@ -63,15 +63,21 @@
     "explanation": "Ka opens a borrowing and has consonant–vowel shape. The completed-aspect suffix -at attaches to a word and has the reverse shape: vowel–consonant."
   },
   {
-    "prompt": "Which form says ‘inferred to be possibly arising now’?",
-    "answer": "rangilomir",
-    "distractors": ["rangilomed", "rangatomir", "rangilusir"],
-    "explanation": "Read rang-il-om-ir as arise + ongoing + possible + inferred. Changing just the last suffix to -ed would mark direct observation instead."
+    "prompt": "How do you say ‘Mara made a paper flag’ using a borrowing as the stem?",
+    "answer": "[Mara] [a paper flag]okat.",
+    "distractors": ["[Mara] [a paper flag]inat.", "[Mara] [a paper flag]osat.", "[Mara] [a paper flag okat]."],
+    "explanation": "-ok marks production and -at completion. Both attach outside the borrowing. -in and -os instead mark what begins or ends."
   },
   {
-    "prompt": "Starting with rang, which sequence puts ongoing aspect, negation, possibility, inference, and inquiry in their default slots?",
-    "answer": "rang-il-ek-om-ir-am",
-    "distractors": ["rang-ek-il-om-ir-am", "rang-il-om-ek-ir-am", "rang-il-ek-om-am-ir"],
+    "prompt": "Which form says ‘inferred that a sound may be starting now’?",
+    "answer": "sotinilomir",
+    "distractors": ["sotinilomed", "sotinatomir", "sotinilusir"],
+    "explanation": "Read sot-in-il-om-ir as sound + begin + ongoing + possible + inferred. Changing just the last suffix to -ed would mark direct observation instead."
+  },
+  {
+    "prompt": "Starting with sotin, which sequence puts ongoing aspect, negation, possibility, inference, and inquiry in their default slots?",
+    "answer": "sot-in-il-ek-om-ir-am",
+    "distractors": ["sot-in-ek-il-om-ir-am", "sot-in-il-om-ek-ir-am", "sot-in-il-ek-om-am-ir"],
     "explanation": "Aspect precedes negation, negation precedes modality, and evidence precedes the final predicate question marker. The hyphens here show the boundaries."
   },
   {
@@ -81,7 +87,7 @@
     "explanation": "First add -ul to drek to mean undoing harm’s effects, then -at for completion. In drekovat the completed work is counteraction or prevention, not repair."
   },
   {
-    "prompt": "Two reports say ranged and rangir. What changes when the speaker switches from the first to the second?",
+    "prompt": "Two reports say sotined and sotinir. What changes when the speaker switches from the first to the second?",
     "answer": "The speaker presents arising as inferred rather than directly observed.",
     "distractors": ["Arising changes from completed to ongoing.", "Arising changes from certain to impossible.", "The speaker asks about arising instead of reporting it."],
     "explanation": "-ed and -ir distinguish the basis for the report. Neither places the event in time or guarantees a particular degree of certainty."
@@ -177,7 +183,7 @@
     "explanation": "End the first statement immediately after muul to use it as a predicate. Within a relationship, muul immediately before [smoking] instead marks smoking as a source."
   },
   {
-    "prompt": "Complete ‘[hunger] shenil ___ [bread].’ to view the ceasing of hunger through eating bread.",
+    "prompt": "Complete ‘[hunger]osil ___ [bread].’ to view the ceasing of hunger through eating bread.",
     "answer": "mokan",
     "distractors": ["moken", "mokil", "mokam"],
     "explanation": "Mok-an introduces eating as the lens, followed by bread as its focus. Mok-en would construct a relationship rather than introduce a perspective."
@@ -201,10 +207,10 @@
     "explanation": "Saam is experience or perception in both compounds. Pas specifies sight and sot sound; sotsaam need not imply deliberate listening."
   },
   {
-    "prompt": "Which analysis of munrang follows the same head rule as treenmun?",
-    "answer": "A kind of arising, specified by thought.",
-    "distractors": ["A kind of thinking, specified by arising.", "A question about whether thought is arising.", "An assertion that thought causes all arising."],
-    "explanation": "The last root supplies the head: rang in munrang (‘thought-arising’), but mun in treenmun (‘mindful thinking’). Neither compounding nor stress marks a question."
+    "prompt": "Which analysis of muntsen follows the same head rule as treenmun?",
+    "answer": "A kind of change, specified by thought.",
+    "distractors": ["A kind of thinking, specified by change.", "A question about whether thought is changing.", "An assertion that thought causes all change."],
+    "explanation": "The last root supplies the head: tsen in muntsen (‘change in thought’), but mun in treenmun (‘mindful thinking’). Neither compounding nor stress marks a question."
   },
   {
     "prompt": "No consent was given; you do not know whether anyone was asked. Which form states just the non-consent?",
@@ -231,25 +237,25 @@
     "explanation": "Suun names relief of suffering. Helping with a task (hep) may bring relief, but does not itself say that distress is eased."
   },
   {
-    "prompt": "How can you say ‘Mun rang. Mun shen.’ aloud without pausing between the sentences?",
-    "answer": "mun rang ey mun shen",
-    "distractors": ["mun rang ye mun shen", "mun ye rang mun shen", "mun rang lo mun shen"],
+    "prompt": "How can you say ‘Munin. Munos.’ aloud without pausing between the sentences?",
+    "answer": "munin ey munos",
+    "distractors": ["munin ye munos", "mun ey in munos", "munin lo munos"],
     "explanation": "Optional ey, a short e followed by a y glide, can be said at the sentence dot instead of pausing. The dot stays a dot in writing."
   },
   {
-    "prompt": "You mean ‘A thought arises’, not the compound munrang. Pauses or intonation aren’t enough to make the word break clear. What can you say?",
-    "answer": "mun ye rang",
-    "distractors": ["mun ey rang", "munrang", "mun lo rang"],
-    "explanation": "Ye separates native words without ending the sentence or turning mun into a noun. The single compound munrang means ‘thought-arising’."
+    "prompt": "You mean ‘A thought changes’, not the compound muntsen. Pauses or intonation aren’t enough to make the word break clear. What can you say?",
+    "answer": "mun ye tsen",
+    "distractors": ["mun ey tsen", "muntsen", "mun lo tsen"],
+    "explanation": "Ye separates native words without ending the sentence or turning mun into a noun. The single compound muntsen means ‘change in thought’."
   },
   {
-    "prompt": "If you need to show the spoken word break in ‘mun ye rang’ in writing, which form uses the rare written separator?",
-    "answer": "Mun | rang.",
-    "distractors": ["Mun. Rang.", "Mun ye rang.", "Mun-rang."],
+    "prompt": "If you need to show the spoken word break in ‘mun ye tsen’ in writing, which form uses the rare written separator?",
+    "answer": "Mun | tsen.",
+    "distractors": ["Mun. Tsen.", "Mun ye tsen.", "Mun-tsen."],
     "explanation": "The romanized separator is a spaced vertical stroke, and the script uses the same single stroke. A dot ends a sentence instead."
   },
   {
-    "prompt": "In ‘Mun rang.’, what makes mun a participant?",
+    "prompt": "In ‘Mun tsen.’, what makes mun a participant?",
     "answer": "Its position and the context; no noun marker is required.",
     "distractors": ["An unspoken ye marks it as a noun.", "The sentence dot makes the first word a noun.", "An optional ey must follow it to mark its part of speech."],
     "explanation": "A bare root can be a participant or a process. Ye and ey clarify boundaries; neither marks part of speech or is a core morpheme."

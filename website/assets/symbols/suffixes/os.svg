@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-labelledby="title description">
+  <title id="title">Treenmun suffix: -os</title>
+  <desc id="description">A downward arrow above the common ring marks ceasing or ending.</desc>
+  <g id="word-os" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="30" cy="45" r="11" />
+    <path d="M30 12V30 M22 22L30 30L38 22" />
+  </g>
+</svg>

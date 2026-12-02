@@ -2,16 +2,16 @@
   {
     "title": "A stripe on the quilt",
     "grammar": [
-      "Four roots open the story: lun means ‘day’, rang ‘arise’ or ‘appear’, dom ‘be at a place’, and nim ‘notice’. In lun rang, day is what arises. The bare root does not say when; the story supplies the time.",
+      "Three roots open the story: lun means ‘day’, dom ‘be at a place’, and nim ‘notice’. The ending -in means ‘arise, appear, or begin’: lunin means ‘day begins’. Attach it to a borrowing after the closing bracket: [a stripe of light]in. Neither form specifies tense.",
       "Brackets fence off a borrowed name or label, not a native word. Read [Mara] as one name and [the inn] as one place. When the edges need to be clear aloud, say ka to open and tu to close: ka Mara tu.",
       "Look for who or what comes before the process, then what follows it: [Mara] dom [the inn] tells where Mara is; [Mara] nim [the quilt] tells what she notices. Once Mara is clear, nim can begin the next sentence: English puts ‘she’ back in."
     ],
     "paragraphs": [
-      "lun rang. [Mara] dom [the inn]. [a stripe of light] rang.",
+      "lunin. [Mara] dom [the inn]. [a stripe of light]in.",
       "[the stripe] dom [the quilt]. [Mara] nim [the stripe]. nim [the red stitches].",
       "[Mara] nim [the ceiling beams]. nim [the unfamiliar room]. [the travel bag] dom [the stool].",
       "[Mara] nim [the bag]. nim [the road dust]. [one dusty boot] dom [the doorway].",
-      "[Mara] nim [the empty boot]. [a red bird] rang. [the bird] dom [the boot]."
+      "[Mara] nim [the empty boot]. [a red bird]in. [the bird] dom [the boot]."
     ],
     "guide": [
       "Day breaks. Mara is at the inn. A stripe of light appears.",
@@ -30,7 +30,7 @@
     ],
     "paragraphs": [
       "[Mara] kumil. [the bird] lenil. [Mara] nim [one red feather].",
-      "[the feather] lenil. sool rang. [the feather] dom sool.",
+      "[the feather] lenil. soolin. [the feather] dom sool.",
       "[Mara] dom [the inn]. nim [the red stitches]. rin kum.",
       "[Mara] rin [the feather]. nim sool. [the stripe of light] dom [the empty boot].",
       "[Mara] len. [the travel bag] dom [the stool]. [Mara] lenil [the kitchen]."
@@ -51,7 +51,7 @@
       "In lumat, the final m of lum belongs to the root. Read lum plus at, not lu plus mat. As with bare nim, an understood subject need not be repeated just because an ending changes."
     ],
     "paragraphs": [
-      "[Mara] dom [the kitchen]. [the baker] dom [the oven]. [the smell of bread] rang.",
+      "[Mara] dom [the kitchen]. [the baker] dom [the oven]. [the smell of bread]in.",
       "[Mara] nim [a red crust]. rin [the feather]. mok [the crust].",
       "[Mara] mokil [the warm bread]. [the baker] lumil [tea]. [a second cup] dom [the table].",
       "[Mara] mokat. lumil [tea]. nim [a crumb in the cup].",
@@ -117,10 +117,10 @@
       "Endings go on the whole compound. In sotsaamil the hearing is in progress, not the thing heard. In sotsaamilam? the added -am asks whether that hearing is happening."
     ],
     "paragraphs": [
-      "[Mara] lenil [the river road]. zer rang. [Mara] nim [a spot on the sketch].",
+      "[Mara] lenil [the river road]. zerin. [Mara] nim [a spot on the sketch].",
       "[Mara] dom [the awning]. sotsaamil zer. [the sketch] dom [the travel bag].",
       "[Mara] huumil. saam huum. siid dom [the dry packet].",
-      "sot rang. [Mara] nim sot. sotsaam [a bell]. rin [the pencil line].",
+      "sotin. [Mara] nim sot. sotsaam [a bell]. rin [the pencil line].",
       "[Mara] lenil. sotsaam [the bell]. saam zer. [the awning] dom [the bend in the road]."
     ],
     "guide": [
@@ -203,12 +203,12 @@
     "title": "Listen for the knock",
     "grammar": [
       "Saam is perception or experience. Put sot (sound) before it for sotsaam, ‘hear’; put pas (sight) there for passaam, ‘see’. The final root stays the same while the first tells which sense is involved. Neither compound requires deliberate attention.",
-      "Vak means ‘speak’; tek means ‘choose’. The imperative reading of a bare process can come from the exchange: the ferryman speaks, then gives the instruction zum [the near ring].",
+      "The ending -ok means ‘produce what the stem names’: langsotok (lang + sot + -ok) means ‘speak’. Tek means ‘choose’. The imperative reading of a bare process can come from the exchange: the ferryman speaks, then gives the instruction zum [the near ring].",
       "-ek negates the process it follows. Lenek says the float does not move; tekat says the choice was made. Do not read the absence of motion as an intention to stay."
     ],
     "paragraphs": [
       "[Mara] sotsaam [a hollow knock]. [the float] dom [the ferry rail].",
-      "[Mara] passaam [two iron rings]. [the ferryman] vak. Zum [the near ring].",
+      "[Mara] passaam [two iron rings]. [the ferryman] langsotok. Zum [the near ring].",
       "[Mara] tekat [the near ring]. [Mara] zum [the ring and line].",
       "[the float] lenek. [the porter] pel [the plank]. [Mara] mol [the plank].",
       "[the plank] dom [the steady float]. [the porter] len [onto the ferry]. [Mara] sotsaam [two firm footsteps]."
@@ -224,15 +224,15 @@
   {
     "title": "Two corners of a coat",
     "grammar": [
-      "Lang is a language or sign system; vak is speaking. A raised palm can belong to a lang even if nobody speaks. Dap means actually declining a proposal. Gemek only says there is no consent; it need not describe a refusal.",
+      "Lang is a language or sign system; langsotok is speaking. A raised palm can belong to a lang even if nobody speaks. Dap means actually declining a proposal. Gemek only says there is no consent; it need not describe a refusal.",
       "Nil at the start of a group means the claim holds for none of its listed members. With nil the process stays positive: neither traveler chooses the wet boards. That says nothing about the ferryman.",
-      "Kon means ‘make’. Compare the earlier sab with jom: (jom …) kon means the members make something together, not merely that each makes something. The same joint subject can carry a load."
+      "The ending -ok forms ‘make’ from the result: [a sling from the coat]ok means ‘make a sling from the coat’. The jom group makes it together, not one sling per person. The same joint subject can carry a load."
     ],
     "paragraphs": [
       "[the ferryman] pel [the sacks on the wet boards]. [the porter] dap. [Mara] passaam [the raised palm].",
       "[Mara] rin [the hand signs at the market]. [Mara] zum lang.",
       "(nil [Mara] [the porter]) tek [the wet boards]. [Mara] mol [a dry coat].",
-      "(jom [Mara] [the porter]) kon [a sling from the coat]. [the porter] gem [one sack at a time].",
+      "(jom [Mara] [the porter]) [a sling from the coat]ok. [the porter] gem [one sack at a time].",
       "(jom [Mara] [the porter]) tram [the first sack aboard]. (jom [Mara] [the porter]) tram [the second sack aboard].",
       "[the ferry] len. [the packet] dom [Mara’s pocket]."
     ],
@@ -253,7 +253,7 @@
       "The sack can come first and still be affected. Read hat [the sack] as one marked participant before krenen. Then return to ordinary actor–process–object order for Mara’s choice."
     ],
     "paragraphs": [
-      "[Mara] mok [a crust]. [the porter] lum gang. sool rang [between clouds].",
+      "[Mara] mok [a crust]. [the porter] lum gang. soolin [between clouds].",
       "[Mara] nim [a thumb-sized damp patch]. [Mara] rin zer.",
       "zer kren [a damp patch]. muul zer krenen hat [the sack].",
       "hat [the sack] krenen muul [a drip from the rail]. [Mara] sotsaam [another drop].",
@@ -277,9 +277,9 @@
     "paragraphs": [
       "[the ferry] dom [the far landing]. [the porter] lom [the sling].",
       "[Mara] passaam [a red line on the porter’s hand]. [the red line] tseniled.",
-      "[the porter] vak. [my hand] duuked. [Mara] nim [the thin strap].",
+      "[the porter] langsotok. [my hand] duuked. [Mara] nim [the thin strap].",
       "muul [the thin strap] dreken hat [the hand]. [Mara] tek [a fold of the coat].",
-      "[Mara] kon [a wide grip]. [the porter] zum [the wide grip]. (jom [Mara] [the porter]) tram [the seeds ashore]."
+      "[Mara] [a wide grip]ok. [the porter] zum [the wide grip]. (jom [Mara] [the porter]) tram [the seeds ashore]."
     ],
     "guide": [
       "The ferry is at the far landing. The porter takes the sling.",
@@ -294,7 +294,7 @@
     "grammar": [
       "Suun means ‘relieve suffering’. Contrast duuk (hurt), drek (cause harm), and suun (bring relief). Suunil describes relief underway without claiming that the pain has gone.",
       "Nek means ‘need’, not just sel, ‘want’. The grouped (jom …) subject after the drink resumes their shared work. Its whole process is siidtram: the seeds are already named inside that compound.",
-      "Shech means ‘expressed or exchanged’. Here a greeting is shech; an earlier vak named the act of speaking. In the last line -ed belongs to tiik: Mara sees the gardener waiting. It does not mark the entire afternoon as observed."
+      "Shech means ‘expressed or exchanged’. Here a greeting is shech; an earlier langsotok named the act of speaking. In the last line -ed belongs to tiik: Mara sees the gardener waiting. It does not mark the entire afternoon as observed."
     ],
     "paragraphs": [
       "[the wide grip] suunil [the porter]. [Mara] huumil. [the porter] nek gang.",
@@ -318,14 +318,14 @@
     "grammar": [
       "ter is ground or earth. In siidter, siid (seed, potential growth) specifies ter: a seedbed is a kind of ground, not a kind of seed. Compare siid dom ter: three separate words say that seed is in the ground.",
       "mol is the handover seen from the giving side; lom is receiving. The object stays the packet in both clauses. The completed ending -at does not tell us who now owns it.",
-      "nam is a name or designation. pel nam asks for a name; vak [Mara] supplies it. The brackets keep the personal name distinct from the native root nam."
+      "nam is a name or designation. pel nam asks for a name; langsotok [Mara] supplies it. The brackets keep the personal name distinct from the native root nam."
     ],
     "paragraphs": [
       "[Mara] dom [the garden gate]. [the shadow of the gate] lenil [across the path]. [Mara] sotsaamil [a hoe on stones].",
-      "[the gardener] lenat [the gate]. (jom [Mara] [the gardener]) gos. [the gardener] pel nam. [Mara] vak [Mara].",
+      "[the gardener] lenat [the gate]. (jom [Mara] [the gardener]) gos. [the gardener] pel nam. [Mara] langsotok [Mara].",
       "[Mara] molat [the folded packet]. [the gardener] lomat [the packet]. [a white thumbprint] dom [the fold].",
-      "[the gardener] vak. [the baker] molatam [the packet]? [Mara] vak. Tok! tramat [the packet across the river].",
-      "[the gardener] lenat [inside the gate]. [Mara] sul [the gardener]. [the gardener] vak. siid nek ter. konom siidter."
+      "[the gardener] langsotok. [the baker] molatam [the packet]? [Mara] langsotok. Tok! tramat [the packet across the river].",
+      "[the gardener] lenat [inside the gate]. [Mara] sul [the gardener]. [the gardener] langsotok. siid nek ter. siidterokom."
     ],
     "guide": [
       "Mara is at the garden gate. Its shadow is creeping across the path. She can hear a hoe striking stones.",
@@ -344,10 +344,10 @@
     ],
     "paragraphs": [
       "[the gardener] ves [the white thumbprint]. zim [flour]. [Mara] rin [the baker's hands].",
-      "[Mara] passaam [two patches beside the wall]. [the gardener] vak. (kush [the upper patch] [the lower patch]) nek gang. ves ter.",
+      "[Mara] passaam [two patches beside the wall]. [the gardener] langsotok. (kush [the upper patch] [the lower patch]) nek gang. ves ter.",
       "[Mara] ves [the upper soil]. saam [dust between her fingers]. ves [the lower soil]. saam [cool mud].",
       "[the gardener] pel [a choice]. [Mara] tekat (yek [the upper patch] [the lower patch]). lenat [the upper patch].",
-      "[Mara] vak. noyter nek gang. tramom gang. [the gardener] gem. molat [the hoe]."
+      "[Mara] langsotok. noyter nek gang. tramom gang. [the gardener] gem. molat [the hoe]."
     ],
     "guide": [
       "The gardener touches the white thumbprint and recognizes flour. Mara remembers the baker’s hands.",
@@ -365,8 +365,8 @@
       "mer selects some but not all: of three stones at least one goes to the edge and at least one stays out. Compare kush, which leaves open all three. -ov adds counteraction or prevention: drekov is preventing harm, stronger than drekek, simply not harming."
     ],
     "paragraphs": [
-      "[Mara] zumil [the hoe]. [three flat stones] rang. [Mara] chukat [the stones]. [a worm] lenil [under the last stone].",
-      "[the gardener] nim [the worm]. vak. sat nek ter. [Mara] zumek [the hoe]. ves [the loose soil beside the worm].",
+      "[Mara] zumil [the hoe]. [three flat stones]in. [Mara] chukat [the stones]. [a worm] lenil [under the last stone].",
+      "[the gardener] nim [the worm]. langsotok. sat nek ter. [Mara] zumek [the hoe]. ves [the loose soil beside the worm].",
       "[Mara] molat [a handful of earth]. [the gardener] lomat ter. [the worm] lenat [into the handful].",
       "[the gardener] yumil sat. tramat sat. [the worm] dom [the cool soil by the wall].",
       "[Mara] tramat (mer [the white stone] [the striped stone] [the black stone]). [the white stone] dom [the edge of the bed]. [the black stone] dom [the path]. [the white stone] drekov sat."
@@ -382,15 +382,15 @@
   {
     "title": "A row no one can see",
     "grammar": [
-      "vad is develop or unfold. The seed can vad without yet emerging (rang). -ir marks an inference; -ed marks a direct observation. Neither is a tense. In nekir (nek + ir), what is inferred is a need, not a sighting of growth.",
+      "vad is develop or unfold. The seed can vad without yet coming into view (siidin). -ir marks an inference; -ed marks a direct observation. Neither is a tense. In nekir (nek + ir), what is inferred is a need, not a sighting of growth.",
       "mun can be a thought or the process of thinking. In munan siid, -an offers a lens: consider the preceding claim from the perspective of thinking about the seed. It does not say that thinking caused anything.",
       "Read vadom as a whole predicate: -om leaves development possible. Do not translate it as vadat, development already accomplished."
     ],
     "paragraphs": [
       "[the gardener] ves [the fold]. [Mara] chuk siid. [the empty paper] dom [the black stone].",
-      "[the gardener] konat [a shallow furrow]. [Mara] molat siid. siid lenat [from her palm into the furrow].",
+      "[the gardener] [a shallow furrow]okat. [Mara] molat siid. siid lenat [from her palm into the furrow].",
       "(jom [Mara] [the gardener]) tramat ter. siid dom ter. [Mara] passaamek siid. passaam [a bare row].",
-      "[Mara] vak. ter nekam gang? [the gardener] ves ter. vak. ter nekir gang. siid vadom.",
+      "[Mara] langsotok. ter nekam gang? [the gardener] ves ter. langsotok. ter nekir gang. siid vadom.",
       "[Mara] munil. [the bare row] tsenil munan siid. [Mara] lenat [the water barrel]. lomat [a small cup]."
     ],
     "guide": [
@@ -409,10 +409,10 @@
       "-ul undoes effects. drekulat is drek + ul + at: they repaired damage already done. Compare the earlier drekov, preventing damage before it happens."
     ],
     "paragraphs": [
-      "[Mara] tramat gang. [the gardener] treenil sot. [the first cupful] ves ter. [a little channel] rangat.",
-      "siid dom [the open channel]. [Mara] passaamed siid. [Mara] vak. [the water] drekat siidter.",
+      "[Mara] tramat gang. [the gardener] treenil sot. [the first cupful] ves ter. [a little channel]inat.",
+      "siid dom [the open channel]. [Mara] passaamed siid. [Mara] langsotok. [the water] drekat siidter.",
       "[the gardener] molat [loose earth]. (jom [Mara] [the gardener]) drekulat siidter. siid dom ter. [Mara] tekat [the white stone].",
-      "[the next cupful] ves [the white stone]. gang lenil [in drops from the stone]. [Mara] treenil sot. [a channel] rangek.",
+      "[the next cupful] ves [the white stone]. gang lenil [in drops from the stone]. [Mara] treenil sot. [a channel]inek.",
       "[Mara] jaanil. sotsaamil [the last drops]. vekat [the sound of water on stone]. [the gardener] sul [Mara]."
     ],
     "guide": [
@@ -426,16 +426,16 @@
   {
     "title": "A sign for the gate",
     "grammar": [
-      "shen means cease or end; voy is night. The completed shenat marks the end of the dripping, while rangil presents night as coming on.",
-      "-er gives a semantic opposite where one makes sense. For the sun’s apparent motion, ranger is the opposite of rising: setting. rangek would merely deny rising; rangov would actively counteract it.",
+      "The ending -os means ‘cease’ or ‘end’; voy is night. In [the dripping]osat, -at marks the stopping as complete. In voyinil, -il presents the onset of night as underway.",
+      "Here soolosil describes the sun disappearing from view, not ceasing to exist. Contrast soolinek: that would just deny that the sun appears, not describe it disappearing.",
       "-um presents absence. namum describes the bed as without a name; it does not negate an act of naming. Contrast siidter namum (‘the bed is without a name’) with [Mara] namek siidter (‘Mara does not name the bed’). The second leaves open whether someone else named it."
     ],
     "paragraphs": [
-      "[the dripping] shenat. sool rangeril. [Mara] passaam [the black stone on the path]. [the empty packet] dom [the stone].",
-      "[the gardener] vak. siidter namum. namusam siidter? [Mara] ves [the paper]. zim [the white thumbprint].",
-      "[Mara] vak. [the baker] molat siid. [the baker] passaamek siidter. [Mara] tekat [the name Flour Row].",
-      "[the gardener] tramat [a thin stick]. [Mara] zumat [the stick]. konat [a paper flag]. [the thumbprint] dom [the flag].",
-      "voy rangil. [the flag] dom [the gate]. [Mara] tiikil [the baker]. [the gardener] tramat [a lamp]."
+      "[the dripping]osat. soolosil. [Mara] passaam [the black stone on the path]. [the empty packet] dom [the stone].",
+      "[the gardener] langsotok. siidter namum. namusam siidter? [Mara] ves [the paper]. zim [the white thumbprint].",
+      "[Mara] langsotok. [the baker] molat siid. [the baker] passaamek siidter. [Mara] tekat [the name Flour Row].",
+      "[the gardener] tramat [a thin stick]. [Mara] zumat [the stick]. [a paper flag]okat. [the thumbprint] dom [the flag].",
+      "voyinil. [the flag] dom [the gate]. [Mara] tiikil [the baker]. [the gardener] tramat [a lamp]."
     ],
     "guide": [
       "The dripping has stopped. The sun is setting. Mara spots the black stone on the path. The empty packet is still on it.",
@@ -448,19 +448,19 @@
   {
     "title": "The hand that fits",
     "grammar": [
-      "luun is moon (compare lun, day); steel is star. num is sleep or rest. numus is an intention to rest; numat at the end tells us that Mara actually did.",
+      "luun is moon (compare lun, day); steel is star. num is sleep or rest. With -er for a semantic opposite, numer means ‘be awake’ here. Numus is an intention to rest; numat at the end tells us that Mara actually did.",
       "In zimilam [the mark]? the question targets recognition in progress. The reply switches to direct evidence and a concrete action. No pronoun is needed: the preceding speaker and action supply the missing participant.",
       "Keep the scopes apart in siid vadom. … vekat … : possible growth belongs to the seeds, completed retention to Mara. The story ends with something she can carry away even though no shoot has emerged."
     ],
     "paragraphs": [
-      "luun rangat. steel dom [above the wall]. [Mara] numus. sotsaamat [footsteps outside the gate].",
-      "[the baker] dom [the lamp]. treenil [the paper flag]. [Mara] vak. zimilam [the mark]? [the baker] ves [the print with a floury thumb].",
-      "[the baker] vak. zimed [the packet]. siid domam [the garden]? [Mara] lenat siidter. [the baker] sul [Mara].",
-      "[Mara] vak. [Flour Row]. siid dom ter. siid vadom. [the baker] pel [the cup]. [the last cupful] ves [the white stone].",
-      "[Mara] zim [the sound of drops]. (jom [the baker] [the gardener]) tiikil [the last drop]. [Mara] vekat sot. [Mara] numat [beside the garden wall]. gangsot shen."
+      "luuninat. steel dom [above the wall]. [Mara] numus. numer. sotsaamat [footsteps outside the gate].",
+      "[the baker] dom [the lamp]. treenil [the paper flag]. [Mara] langsotok. zimilam [the mark]? [the baker] ves [the print with a floury thumb].",
+      "[the baker] langsotok. zimed [the packet]. siid domam [the garden]? [Mara] lenat siidter. [the baker] sul [Mara].",
+      "[Mara] langsotok. [Flour Row]. siid dom ter. siid vadom. [the baker] pel [the cup]. [the last cupful] ves [the white stone].",
+      "[Mara] zim [the sound of drops]. (jom [the baker] [the gardener]) tiikil [the last drop]. [Mara] vekat sot. [Mara] numat [beside the garden wall]. gangsotos."
     ],
     "guide": [
-      "The moon has risen. A star hangs above the wall. Mara means to rest, but hears footsteps outside the gate.",
+      "The moon has risen. A star hangs above the wall. Mara means to rest, but stays awake and hears footsteps outside the gate.",
       "The baker stands by the lamp, studying the paper flag. ‘Do you recognize the mark?’ asks Mara. The baker touches the print with a floury thumb.",
       "‘I recognize the packet. Are the seeds in the garden?’ Mara walks to the seedbed and the baker goes with her.",
       "‘Flour Row,’ says Mara. ‘The seeds are in the ground. They may grow.’ The baker asks for the cup. The last cupful lands on the white stone.",

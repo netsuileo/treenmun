@@ -1,14 +1,5 @@
 {
-  "rang": {
-    "note": "Keeps the upper arc with a detached centered dot above; the arc is shared with the setting and auditory-modality signs.",
-    "uses": [{"radical": "arch", "transform": "translate(-6.1363421 -1.6817655) scale(1.2045447)", "stroke_scale": 1.2045447}],
-    "dots": [[30.0, 22.25]]
-  },
-  "shen": {
-    "note": "A precise vertical reflection of rang, keeping the lower arc and the dot below.",
-    "uses": [{"radical": "arch", "transform": "translate(66.136342 81.681765) rotate(180) scale(1.2045447)", "stroke_scale": 1.2045447}],
-    "dots": [[30.0, 57.75]]
-  },
+
   "tsen": {
     "note": "Keeps two separate flowing strokes; both reuse the identical wave at fixed vertical spacing.",
     "uses": [
@@ -83,18 +74,8 @@
     "uses": [{"radical": "arch", "transform": "translate(96.363605 -9.7727146) rotate(90) scale(1.6590905)", "stroke_scale": 1.6590905}],
     "dots": [[26.35, 40.0]]
   },
-  "vak": {
-    "note": "Keeps the left-facing open mouth and three separate rightward sound rays; makes all straight segments axial or 45 degrees.",
-    "uses": [{"radical": "speech-wedge", "transform": "translate(-21.329545 -12.272727) scale(1.3068182)", "stroke_scale": 1.3068182}],
-    "paths": ["M39.25 22.75 50.75 11.25M39.25 40H56.5M39.25 57.25 50.75 68.75"]
-  },
-  "kon": {
-    "note": "Keeps the two offset opposing chevrons without joining their tips; makes the pair rotationally symmetric with 45-degree strokes.",
-    "uses": [
-      {"radical": "joining-chevron", "transform": "translate(-19.386364 -2.8818182) scale(1.2045455)", "stroke_scale": 1.2045455},
-      {"radical": "joining-chevron", "transform": "translate(79.386364 82.881818) rotate(180) scale(1.2045455)", "stroke_scale": 1.2045455}
-    ]
-  },
+
+
   "sel": {
     "note": "Keeps the rising curved reach ending in a closed upper-right loop; shares the small loop with zum.",
     "uses": [{"radical": "small-ring", "transform": "translate(12.413622 -28.056838) scale(1.2045459)", "stroke_scale": 1.2045459}],

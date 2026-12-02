@@ -6,7 +6,7 @@ Treenmun is a Buddhist-inspired constructed language for reflection, meditation,
 
 ## Core ideas
 
-- Describe processes rather than fixed identities, and relationships rather than ownership.
+- Describe processes rather than fixed identities, and relationships rather than ownership. Build processes from shared roots: `langsot` is speech sound; `langsotok` is speaking.
 - Distinguish observation from inference, and use `-an` to consider a phenomenon from different perspectives.
 - Borrow words from any language inside `[ … ]` (`ka … tu`), and group Treenmun expressions with `( … )` (`sha … lo`). Say the bracket words only when needed for clarity.
 - Use subject–process–object (SVO) as the default clause order, with regular grammatical endings.
@@ -16,9 +16,9 @@ Treenmun is a Buddhist-inspired constructed language for reflection, meditation,
 ## A small example
 
 ```text
-Mun rang.    A thought arises.
+Munin.       A thought arises.
 Mun tsen.    The thought changes.
-Mun shen.    The thought ceases.
+Munos.       The thought ceases.
 ```
 
 `[Anna] huumil.` means “Anna is breathing.” The [sign for `huum`](symbols/roots/huum.svg) means “breathe”; the ending `-il` marks the process as ongoing.
@@ -27,7 +27,7 @@ Mun shen.    The thought ceases.
 
 - [Vocabulary](vocabulary.md) — roots, selectors, bracket markers, and compounds.
 - [Selectors](selectors.md) — six signs for how a claim applies to a group.
-- [Suffixes](suffixes.md) — all fourteen endings, their meanings, available signs, and examples.
+- [Suffixes](suffixes.md) — all seventeen endings, their meanings, available signs, and examples.
 - [Grammar](grammar.md) — clause structure, grouping, relationships, and examples.
 - [Language specification](treenmun.md) — complete working specification and design discussion.
 - [Symbol SVGs](symbols/) — categorized roots, suffixes, selectors, grouping signs, and radicals.
