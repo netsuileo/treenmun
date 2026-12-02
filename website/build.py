@@ -319,6 +319,24 @@ def markdown_inline(text):
     return re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
 
 
+def sound_inventory():
+    specification = (BASE.parent / "treenmun.md").read_text(encoding="utf-8")
+    section = specification.split("### Sound inventory\n", 1)[1].split("\n### ", 1)[0].strip()
+    blocks = []
+    for block in section.split("\n\n"):
+        if not block.startswith("|"):
+            blocks.append(f"<p>{markdown_inline(block)}</p>")
+            continue
+        header, _, *rows = [line.strip("|").split("|") for line in block.splitlines()]
+        headings = "".join(f'<th scope="col">{markdown_inline(cell.strip())}</th>' for cell in header)
+        body = "".join(
+            "<tr>" + "".join(f"<td>{markdown_inline(cell.strip())}</td>" for cell in row) + "</tr>"
+            for row in rows
+        )
+        blocks.append(f"<table><thead><tr>{headings}</tr></thead><tbody>{body}</tbody></table>")
+    return "\n".join(blocks)
+
+
 def example(text, roman, english):
     return (f'<div class="example"><div class="example-glyphs">{render_text(text)}</div>'
             f'<p class="example-roman"><code>{escape(roman)}</code></p>'
@@ -442,6 +460,7 @@ def reading_excerpt(reading):
 
 def index_page(sources, reading):
     grammar = fill_examples((BASE / "content" / "grammar.html").read_text(encoding="utf-8"))
+    grammar = grammar.replace("{{SOUND_INVENTORY}}", sound_inventory())
     trio = ''.join(f'<figure>{glyph(word)}<figcaption>{word}<span>{meaning}</span></figcaption></figure>'
                    for word, meaning in [("rang", "Arise."), ("tsen", "Change."), ("shen", "Cease.")])
     excerpt = reading_excerpt(reading)
@@ -505,7 +524,7 @@ def index_page(sources, reading):
 
 <h3>Reading related signs</h3><p>{native("mol")} (give) and {native("lom")} (receive) mirror the chevron and dot above the same baseline. {native("gos")} (meet) and {native("sul")} (accompany) share an open diamond: look for the solid dot in the first and the open ring in the second. These shared shapes are called radicals; they are not pronounced separately.</p>
 <h3 style="margin-top:32px">Borrowing and grouping brackets</h3><div class="borrowing-cards">{brackets}</div>
-<p class="small" style="margin-top:18px"><code>shen</code> means cease; <code>suun</code> means relieve suffering. They are distinct roots. Native roots are monosyllabic; native words stress the first syllable and distinguish long from short vowels. See <a href="#grammar-pronunciation">word shape</a>.</p></section>
+<p class="small" style="margin-top:18px"><code>shen</code> means cease; <code>suun</code> means relieve suffering. They are distinct roots. Native roots are monosyllabic; native words stress the first syllable and distinguish long from short vowels. See <a href="#sound-inventory">the sound inventory</a>.</p></section>
 {grammar}
 <section id="training" class="section"><p class="eyebrow">05 / Training</p><h2>Put the guide away</h2><p>Can you tell giving from receiving by the sign alone? Read a glyph, recall a meaning, or test what changes when you move a question ending. Practice one topic at a time or mix them in a shuffled round.</p><a class="button" href="training.html">Open the practice desk →</a></section>
 </main>

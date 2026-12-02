@@ -34,18 +34,22 @@ Karma primarily concerns intentional action, not everything pleasant or benefici
 
 ### Sound inventory
 
-| Class | Romanization |
-|---|---|
-| Short vowels | a, e, i, o, u |
-| Long vowels | aa, ee, ii, oo, uu |
-| Stops | p, t, k, b, d, g |
-| Fricatives | s, z, sh, h, v |
-| Affricates | ts, ch |
-| Nasals | m, n, ng |
-| Liquids | l, r |
-| Approximants | w, y |
+The current native inventory has five short vowels, their five long counterparts, and 20 attested consonants. The examples below include spoken markers and suffixes as well as roots.
 
-The inventory remains open to refinement; not every sound must occur. `sh`, `ts` and `ng` each denote one consonant, not a cluster; doubled vowels denote length, not separate syllables. `/v/` occurs in `-ov`. Aspirated and unaspirated stops need not contrast; accent variation is welcome if distinctions remain intelligible.
+| Class | Romanization | Examples |
+|---|---|---|
+| Short vowels | `a`, `e`, `i`, `o`, `u` | `hat`, `len`, `rin`, `mol`, `lun` |
+| Long vowels | `aa`, `ee`, `ii`, `oo`, `uu` | `jaan`, `steel`, `siid`, `sool`, `luun` |
+| Stops | `p`, `t`, `k`, `b`, `d`, `g` | `pel`, `tiik`, `kum`, `sab`, `dom`, `gang` |
+| Fricatives | `s`, `z`, `sh`, `h`, `v` | `sot`, `zer`, `shen`, `huum`, `voy` |
+| Affricates | `ts`, `ch`, `j` | `tsen`, `chuk`, `jom` |
+| Nasals | `m`, `n`, `ng` | `mun`, `nek`, `rang` |
+| Liquids | `l`, `r` | `lom`, `rin` |
+| Approximant | `y` | `yum`, `yek` (initial); `noy`, `voy`, `ey` (final) |
+
+`sh`, `ts`, `ch`, and `ng` each represent one consonant. Romanized `j` is the voiced affricate /dʒ/ in `jaan` and `jom`; it is distinct from the glide /j/ written `y`. The final `y` in `noy`, `voy`, and the spoken sentence dot `ey` is a glide, not a second syllable. Doubled vowels mark length, not two syllables: compare `lun` (day) with `luun` (moon).
+
+Initial clusters attested in roots include `kr` in `kren`, `tr` in `treen`, `dr` in `drek`, and `st` in `steel`. The inventory remains open to refinement: `w` was listed as a possible approximant but is not attested in the current native vocabulary. Aspirated and unaspirated stops need not contrast; accent variation is welcome if distinctions remain intelligible.
 
 ### Compounds and boundaries
 
